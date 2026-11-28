@@ -11833,6 +11833,7 @@ INSERT INTO "milestone_designations" VALUES('augustus-first-emperor','legacy_def
 INSERT INTO "milestone_designations" VALUES('world-war-one','legacy_default',13,1,'WWI begins');
 INSERT INTO "milestone_designations" VALUES('internet-invented','legacy_default',14,1,'World Wide Web');
 INSERT INTO "milestone_designations" VALUES('newton-laws-of-motion','legacy_default',15,1,'Newton''s Principia');
+INSERT INTO "milestone_designations" VALUES('steam-engine-watt','legacy_default',3,1,'Watt''s steam engine');
 CREATE TABLE missing_entities (
   id          INTEGER PRIMARY KEY,
   kind        TEXT NOT NULL CHECK (kind IN ('event', 'span')),
@@ -14886,6 +14887,7 @@ INSERT INTO "review_log" VALUES(2314,'2026-11-24 23:28:27','set-milestone-label'
 INSERT INTO "review_log" VALUES(2315,'2026-11-24 23:28:28','set-milestone-label','newton-laws-of-motion','None → Newton''s Principia','cli');
 INSERT INTO "review_log" VALUES(2316,'2026-11-28 04:31:23','rename-event','first-portable-watches','''Peter Henlein Makes the First Portable Watch'' → ''Peter Henlein Makes Early Portable Watches''; new description','cli');
 INSERT INTO "review_log" VALUES(2317,'2026-11-28 04:31:24','remove-event','industrial-revolution-textile','removed event ''Industrial Revolution Begins in Britain'' (1760), 1 link(s), its milestone: A gradual process pinned to one year (1760); the Industrial Revolution span (c. 1760–1840) covers it (Ram, 2026-11-27)','cli');
+INSERT INTO "review_log" VALUES(2318,'2026-11-28 18:30:52','add-milestone','steam-engine-watt','''James Watt Improves the Steam Engine'' (1769) at rank 3, tag "Watt''s steam engine"','cli');
 CREATE TABLE sources (
   id         INTEGER PRIMARY KEY,
   kind       TEXT NOT NULL DEFAULT 'wikipedia' CHECK (kind IN ('wikipedia', 'web', 'book')),

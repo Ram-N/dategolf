@@ -63,7 +63,7 @@
 | warning | Link runs backwards in time (cause or sequence after its target) | pass |
 | warning | part_of link outside the target's years | pass |
 | warning | began / ended link not at the start / end of its target | pass |
-| info | Counts changed since the legacy import | 6 |
+| info | Counts changed since the legacy import | 5 |
 
 ## Counts
 
@@ -73,7 +73,7 @@
 - datelinks_keys: 28
 - datelinks_groups: 91
 - datelinks_items: 218
-- milestones: 15
+- milestones: 16
 - daily_challenge_dates: 366
 - csv_rows: 310
 - significance_reviewed: 260
@@ -173,4 +173,3 @@
 - `datelinks_keys` — 26 at import -> 28 now
 - `datelinks_groups` — 83 at import -> 91 now
 - `datelinks_items` — 198 at import -> 218 now
-- `milestones` — 16 at import -> 15 now
