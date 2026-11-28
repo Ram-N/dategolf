@@ -214,6 +214,12 @@ def main():
     p.add_argument("kind", choices=["state", "period"])
     p.set_defaults(fn=lambda a: edit.set_span_kind(a.id, a.kind))
 
+    p = sub.add_parser("add-milestone", help="Make an event a DateFlow milestone (a section line through every lane)")
+    p.add_argument("id")
+    p.add_argument("--label", help='a few words for its tag, e.g. "Printing press"')
+    p.add_argument("--order", type=int, help="its rank when tags compete for space (0 first; default last)")
+    p.set_defaults(fn=lambda a: edit.add_milestone(a.id, a.label, a.order))
+
     p = sub.add_parser("set-milestone-label", help="Give a milestone a short name for its DateFlow tag")
     p.add_argument("id")
     p.add_argument("label", help='a few words, e.g. "Printing press" ("" clears it)')

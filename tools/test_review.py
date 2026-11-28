@@ -128,6 +128,14 @@ class TestRename(unittest.TestCase):
         self.assertEqual(quiet(edit.set_span_kind, "mongol-conquests", "era", via="test"), 1)
         self.assertEqual(quiet(edit.set_span_kind, "no-such-id", "period", via="test"), 1)
 
+    def test_add_milestone(self):
+        self.assertEqual(quiet(edit.add_milestone, "steam-engine-watt", "Watt's engine", via="test"), 0)
+        self.assertEqual(db().execute("SELECT short_label FROM milestone_designations "
+                                      "WHERE entity_id = 'steam-engine-watt'").fetchone()[0], "Watt's engine")
+        self.assertEqual(quiet(edit.add_milestone, "steam-engine-watt", via="test"), 1)  # already one
+        self.assertEqual(quiet(edit.add_milestone, "first-steam-railway", order=0, via="test"), 1)  # rank taken
+        self.assertEqual(quiet(edit.add_milestone, "no-such-id", via="test"), 1)
+
     def test_set_milestone_label(self):
         self.assertEqual(quiet(edit.set_milestone_label, "moon-landing", "Moon landing", via="test"), 0)
         self.assertEqual(db().execute("SELECT short_label FROM milestone_designations "
@@ -184,14 +192,23 @@ class TestAccuracyTools(unittest.TestCase):
         self.assertEqual(quiet(edit.set_dateflow_only, "fall-of-troy", " ", via="test"), 1)
 
     def test_remove_event(self):
-        self.assertEqual(quiet(edit.remove_event, "industrial-revolution-textile", " ", via="test"), 1)
-        self.assertEqual(quiet(edit.remove_event, "industrial-revolution", "test", via="test"), 1)  # a span
-        self.assertEqual(quiet(edit.remove_event, "industrial-revolution-textile", "test reason", via="test"), 0)
         con = db()
+        # A milestone event with links and nothing that blocks removal (looked up: the data changes)
+        victim = con.execute(
+            "SELECT m.entity_id FROM milestone_designations m JOIN events e ON e.entity_id = m.entity_id "
+            "WHERE m.entity_id IN (SELECT source_entity_id FROM relationships) "
+            "AND m.entity_id NOT IN (SELECT entity_id FROM time_spans) "
+            "AND m.entity_id NOT IN (SELECT entity_id FROM learning_content_groups) "
+            "AND m.entity_id NOT IN (SELECT entity_id FROM journey_stop_items) "
+            "AND m.entity_id NOT IN (SELECT start_event_id FROM entity_phases WHERE start_event_id IS NOT NULL) "
+            "LIMIT 1").fetchone()[0]
+        self.assertEqual(quiet(edit.remove_event, victim, " ", via="test"), 1)
+        self.assertEqual(quiet(edit.remove_event, "industrial-revolution", "test", via="test"), 1)  # a span
+        self.assertEqual(quiet(edit.remove_event, victim, "test reason", via="test"), 0)
         for sql in ("SELECT 1 FROM entities WHERE id = ?", "SELECT 1 FROM milestone_designations WHERE entity_id = ?",
                     "SELECT 1 FROM relationships WHERE ? IN (source_entity_id, target_entity_id)"):
-            self.assertIsNone(con.execute(sql, ("industrial-revolution-textile",)).fetchone())
-        self.assertEqual(log_rows("industrial-revolution-textile")[-1][0], "remove-event")
+            self.assertIsNone(con.execute(sql, (victim,)).fetchone())
+        self.assertEqual(log_rows(victim)[-1][0], "remove-event")
         stop = con.execute("SELECT entity_id FROM journey_stop_items WHERE entity_id IN "
                            "(SELECT entity_id FROM events) LIMIT 1").fetchone()[0]
         self.assertEqual(quiet(edit.remove_event, stop, "test", via="test"), 1)  # a journey stop

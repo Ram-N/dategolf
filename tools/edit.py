@@ -103,6 +103,42 @@ def set_span_kind(entity_id, kind, via="cli"):
     return 0
 
 
+def add_milestone(entity_id, label=None, order=None, via="cli"):
+    """Make an event a DateFlow milestone (a section line through every lane).
+
+    order is its rank when tags compete for space (0 first); by default it goes last.
+    """
+    conn = connect()
+    ensure_schema(conn)
+    event = conn.execute("SELECT name, year FROM events WHERE entity_id = ?", (entity_id,)).fetchone()
+    if event is None:
+        print(f"  ✗ no event with id {entity_id}")
+        conn.close()
+        return 1
+    if conn.execute("SELECT 1 FROM milestone_designations WHERE milestone_set = 'legacy_default' "
+                    "AND entity_id = ?", (entity_id,)).fetchone():
+        print(f"  ✗ {entity_id} is already a milestone")
+        conn.close()
+        return 1
+    if order is None:
+        order = conn.execute("SELECT coalesce(max(display_order), -1) + 1 FROM milestone_designations "
+                             "WHERE milestone_set = 'legacy_default'").fetchone()[0]
+    elif conn.execute("SELECT 1 FROM milestone_designations WHERE milestone_set = 'legacy_default' "
+                      "AND display_order = ?", (order,)).fetchone():
+        print(f"  ✗ rank {order} is taken")
+        conn.close()
+        return 1
+    label = (label or "").strip() or None
+    conn.execute("INSERT INTO milestone_designations (entity_id, display_order, short_label) VALUES (?, ?, ?)",
+                 (entity_id, order, label))
+    detail = f"{event['name']!r} ({event['year']}) at rank {order}" + (f", tag {label!r}" if label else "")
+    log(conn, "add-milestone", entity_id, detail, via=via)
+    conn.commit()
+    conn.close()
+    print(f"  ✓ {entity_id}: {detail}")
+    return 0
+
+
 def set_milestone_label(entity_id, label, via="cli"):
     """Give a milestone a short name for its DateFlow tag ("" clears it)."""
     conn = connect()
