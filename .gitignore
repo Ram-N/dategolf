@@ -52,3 +52,6 @@ data/backup/
 .venv/
 data/drafts/ai_reference.md
 data/drafts/ai_prompt.txt
+
+# Windows download markers (WSL copies of files from Windows)
+*:Zone.Identifier
