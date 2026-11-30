@@ -1061,7 +1061,7 @@
     ],
     "description": "Qin Shi Huangdi defeats all rival Warring States and unifies China for the first time under a single emperor, establishing the Qin dynasty. He standardizes weights, measures, writing, and currency across the empire.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "great-wall-china",
@@ -1779,7 +1779,7 @@
     ],
     "description": "The last Western Roman Emperor, Romulus Augustulus, is deposed by the Germanic chieftain Odoacer, marking the conventional end of the Western Roman Empire and the beginning of the Middle Ages. The fall reshapes Europe into a mosaic of Germanic kingdoms with profound consequences for civilization.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 4
   },
   {
     "id": "aryabhata-heliocentric",
@@ -3014,7 +3014,7 @@
     ],
     "description": "The bubonic plague arrives in Sicily from Crimea and rapidly spreads across Europe, killing an estimated one-third to one-half of the European population within a few years. The catastrophic loss reshapes European society by disrupting feudal systems, labor markets, and the Church's authority.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 4
   },
   {
     "id": "ayutthaya-founded",
@@ -3072,7 +3072,7 @@
     ],
     "description": "The Moroccan traveller Ibn Battuta crosses the Sahara with a caravan and spends months in the Mali Empire, at the court of Mansa Sulayman. His account praises the kingdom's safety for travellers and its devotion to Islamic learning, while criticising customs that he, a strict jurist, disapproved of.",
     "difficulty": "hard",
-    "importance": 4,
+    "importance": 3,
     "significance": "Ibn Battuta's Rihla is one of the few eyewitness descriptions of the Mali Empire at its height, and a key source for historians of West Africa. It shows Mali as part of a wider Islamic world linked by trade, scholarship and pilgrimage."
   },
   {
@@ -3254,7 +3254,8 @@
     ],
     "description": "Johannes Gutenberg develops the movable-type printing press in Mainz, Germany, enabling the mass production of books for the first time in Europe. The invention revolutionizes the spread of knowledge, fuels the Renaissance and Reformation, and is considered one of the most transformative technologies in history.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 8,
+    "approximate": true
   },
   {
     "id": "aztec-empire-peak",
@@ -5826,7 +5827,7 @@
     ],
     "description": "Edwin Drake strikes oil near Titusville, Pennsylvania, at a depth of 21 meters, setting off an oil rush across the region. Oil had already been drilled or dug commercially in Baku, Poland and Ontario, but Drake's success launches the American oil boom that grows into the modern petroleum industry. Cheap petroleum powers the second Industrial Revolution, fuels the age of automobiles and aviation, and makes oil the central commodity of the global economy and of geopolitics throughout the twentieth century.",
     "difficulty": "medium",
-    "importance": 8,
+    "importance": 6,
     "significance": "Drake's success set off the Pennsylvania oil rush that grew into the modern petroleum industry: kerosene soon replaced whale oil for lighting, and oil later fuelled cars, aircraft and twentieth-century geopolitics."
   },
   {
@@ -8267,7 +8268,7 @@
     ],
     "description": "President John F. Kennedy is shot and killed while riding in a motorcade through Dealey Plaza in Dallas, Texas, on November 22. The Warren Commission concludes that Lee Harvey Oswald acted alone, though the assassination generates enduring conspiracy theories that have never fully been resolved. Kennedy's death shocks the world and marks the end of a period of post-war American optimism, transforming American political culture and leaving an indelible mark on the collective memory of a generation.",
     "difficulty": "easy",
-    "importance": 8,
+    "importance": 5,
     "significance": "Made Lyndon B. Johnson president; he used the national mood to pass the Civil Rights Act and Great Society laws, and later escalated the Vietnam War. Doubts about the official investigation also fed a lasting distrust of government."
   },
   {

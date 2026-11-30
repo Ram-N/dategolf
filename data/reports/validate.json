@@ -10,7 +10,7 @@
     "daily_challenge_dates": 366,
     "csv_rows": 310,
     "significance_reviewed": 260,
-    "significance_proposed": 0
+    "significance_proposed": 6
   },
   "checks": [
     {
@@ -406,8 +406,13 @@
     {
       "severity": "warning",
       "check": "Approximate event with no range (set-event-date --display): students see \"c.\" with nothing to explain it",
-      "count": 0,
-      "rows": []
+      "count": 1,
+      "rows": [
+        [
+          "gutenberg-printing-press",
+          "1440 · Gutenberg Develops His Printing Press"
+        ]
+      ]
     },
     {
       "severity": "warning",

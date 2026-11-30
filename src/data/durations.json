@@ -363,7 +363,7 @@
       "Religion"
     ],
     "region": "South Asia",
-    "importance": 4,
+    "importance": 8,
     "kind": "period",
     "approximate": true,
     "dateDisplay": "traditionally 563–483 BCE; many scholars c. 480–400 BCE",
@@ -1330,7 +1330,7 @@
       "War"
     ],
     "region": "East Asia",
-    "importance": 5,
+    "importance": 8,
     "kind": "state"
   },
   {
@@ -1585,7 +1585,7 @@
       "Culture"
     ],
     "region": "Europe",
-    "importance": 5,
+    "importance": 8,
     "kind": "period"
   },
   {
@@ -1944,7 +1944,7 @@
       "Science"
     ],
     "region": "Europe",
-    "importance": 5,
+    "importance": 7,
     "kind": "period",
     "current": true
   },

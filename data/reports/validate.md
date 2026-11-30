@@ -36,7 +36,7 @@
 | review | Proposed events awaiting approval (not exported; manage.py approve <id>) | pass |
 | review | CSV rows triaged as duplicate / not recommended (incl. date conflicts) | 39 |
 | info | DateFlow-only events (excluded from DatePick and DateGolf) | 7 |
-| warning | Approximate event with no range (set-event-date --display): students see "c." with nothing to explain it | pass |
+| warning | Approximate event with no range (set-event-date --display): students see "c." with nothing to explain it | 1 |
 | warning | Event with a range but not marked approximate (the range is then not exported) | pass |
 | warning | Span with a date note but not marked approximate (the note is then not exported) | pass |
 | warning | Published event or span with no country tag | pass |
@@ -77,7 +77,7 @@
 - daily_challenge_dates: 366
 - csv_rows: 310
 - significance_reviewed: 260
-- significance_proposed: 0
+- significance_proposed: 6
 
 ## [review] CSV rows triaged as duplicate / not recommended (incl. date conflicts)
 
@@ -130,6 +130,10 @@
 - `lapita-voyagers-settle-remote-oceania` — -1000 · Lapita Voyagers Settle Remote Oceania — A process over two or three centuries (c. 1100–800 BCE)
 - `stonehenge-sarsen-circle-raised` — -2500 · Stonehenge's Sarsen Circle Raised — Sarsen phase c. 2600–2400 BCE; no single year
 - `polynesians-reach-rapa-nui` — 1200 · Polynesians Reach Rapa Nui — Radiocarbon range c. 1150–1250; no single year
+
+## [warning] Approximate event with no range (set-event-date --display): students see "c." with nothing to explain it
+
+- `gutenberg-printing-press` — 1440 · Gutenberg Develops His Printing Press
 
 ## [info] Entities with an actor but no location (e.g. events on the Moon or Mars)
 

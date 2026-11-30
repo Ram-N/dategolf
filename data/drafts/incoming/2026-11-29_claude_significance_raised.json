@@ -1,0 +1,39 @@
+{
+  "origin": "ai_drafted:claude-opus-5-5",
+  "about": "Significance for the six items raised to importance 7+ in the round-2 importance calibration (2026-11-29), so every 7+ item keeps a 'Why it matters'.",
+  "events": [],
+  "spans": [],
+  "links": [],
+  "significance": [
+    {
+      "id": "mongol-conquests",
+      "text": "Joined much of Eurasia under one rule, making overland trade and travel safer for a time and moving goods, ideas and technologies between China, Persia and Europe. The conquests also killed millions and destroyed cities such as Baghdad, and the khanates shaped the later states of Russia, Iran and China.",
+      "note": "Death tolls are very uncertain, so 'millions' rather than a figure. 'Safer for a time' instead of the contested 'Pax Mongolica'. Baghdad's sack has its own text; mentioned only as an example."
+    },
+    {
+      "id": "black-death",
+      "text": "Killed perhaps a third or more of the people of Europe and the Middle East. The labour shortage that followed raised wages and helped weaken serfdom in western Europe; port cities such as Ragusa and Venice pioneered quarantine, and plague kept returning for centuries.",
+      "note": "Estimates for Europe run from 30% to 60%, so 'perhaps a third or more'. Ragusa's 30-day isolation rule dates to 1377. 'Helped weaken' because serfdom's decline had several causes and differed east and west."
+    },
+    {
+      "id": "qin-unification-china",
+      "text": "Ended over two centuries of war between the Warring States, and Qin's king became the first ruler to call himself huangdi, 'emperor', a title Chinese rulers kept until 1912. The standard script imposed afterwards helped one written language serve speakers of many dialects across China.",
+      "note": "Its own angle: the Qin Dynasty span's text already covers the lasting imperial institutions the Han kept."
+    },
+    {
+      "id": "gutenberg-printing-press",
+      "text": "Printing spread to more than two hundred European towns by 1500, making books far cheaper and texts more uniform. It helped Protestant ideas spread quickly, made it easier to share scientific results, and encouraged literacy and standard written languages. Movable type had existed earlier in China and Korea.",
+      "note": "Avoids 'invented printing' (a myth on the lessons list): the last sentence keeps the East Asian priority. Usual count is about 250 to 270 printing towns by 1500, so 'more than two hundred'."
+    },
+    {
+      "id": "scientific-revolution",
+      "text": "Shifted European natural philosophy from the authority of ancient texts towards observation, experiment and mathematics. Its methods, and new institutions such as scientific societies and journals, became the basis of modern science, and its picture of a law-governed universe influenced the Enlightenment.",
+      "note": "Scoped to Europe; the label 'Scientific Revolution' itself is debated by historians but standard. The Royal Society (1660) and the first journals (1665) fall inside the span."
+    },
+    {
+      "id": "life-of-the-buddha",
+      "text": "His teaching of the Four Noble Truths and the Eightfold Path gave rise to Buddhism, which spread with monks and traders from India to Sri Lanka, Central Asia, Tibet, China, Korea, Japan and Southeast Asia, shaping their religion, art, philosophy and monastic learning for over two thousand years.",
+      "note": "His teachings were passed on orally and written down centuries later; the text attributes the core teachings to him as the tradition does, without claiming exact words."
+    }
+  ]
+}
