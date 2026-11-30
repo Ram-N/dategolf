@@ -503,7 +503,7 @@
     {
       "severity": "review",
       "check": "Missing events and spans to decide (dashboard Review → Missing)",
-      "count": 4,
+      "count": 7,
       "rows": [
         [
           149,
@@ -520,6 +520,18 @@
         [
           155,
           "event · Jamestown Founded (1607) · wanted"
+        ],
+        [
+          158,
+          "span · Emergence of Writing (-3400) · open"
+        ],
+        [
+          157,
+          "span · Columbian Exchange (1492) · open"
+        ],
+        [
+          156,
+          "span · Atlantic Slave Trade (1500) · open"
         ]
       ]
     },

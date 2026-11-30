@@ -1,0 +1,38 @@
+{
+  "found_while": "2026-11-29: importance calibration round 2 (notes-dev importance-rubric-v2); items the models scored 9–10 have no span in the db",
+  "items": [
+    {
+      "kind": "span",
+      "name": "Atlantic Slave Trade",
+      "year": 1500,
+      "end_year": 1867,
+      "approximate": true,
+      "region": "Global",
+      "why": "The forced transatlantic migration of about 12.5 million Africans; all three models put it among the most significant items (W10 94). The db has only the 'Peak' and 'Britain Abolishes' events. Start is c. (early 1500s); 1867 is the last recorded voyage to Cuba.",
+      "related_ids": ["trans-atlantic-slave-trade-peak"],
+      "url": "https://en.wikipedia.org/wiki/Atlantic_slave_trade"
+    },
+    {
+      "kind": "span",
+      "name": "Columbian Exchange",
+      "year": 1492,
+      "end_year": 1800,
+      "approximate": true,
+      "region": "Global",
+      "why": "Transfer of crops, animals, diseases and people between the Americas and the Old World (models: W10 98). The process has no agreed end: 1800 is a placeholder for its main phase, to decide at drafting (Crosby treats it as ongoing).",
+      "related_ids": ["columbus-reaches-americas"],
+      "url": "https://en.wikipedia.org/wiki/Columbian_exchange"
+    },
+    {
+      "kind": "span",
+      "name": "Emergence of Writing",
+      "year": -3400,
+      "end_year": -1200,
+      "approximate": true,
+      "region": "Global",
+      "why": "Independent and early writing systems: Mesopotamia, Egypt, China (models: W10 87). The db has the separate first-writing events but no span tying them together.",
+      "related_ids": ["sumerian-writing", "oracle-bone-writing"],
+      "url": "https://en.wikipedia.org/wiki/History_of_writing"
+    }
+  ]
+}
