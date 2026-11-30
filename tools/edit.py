@@ -301,6 +301,32 @@ def remove_event(entity_id, reason, via="cli"):
     return 0
 
 
+def set_importance(entity_id, importance, reason, facet="event", via="cli"):
+    """Change an event's or span's importance (1–10), logged with the old value and a reason."""
+    if not 1 <= importance <= 10:
+        print("  ✗ importance must be 1 to 10")
+        return 1
+    if not (reason or "").strip():
+        print("  ✗ a reason is required")
+        return 1
+    table = {"event": "events", "span": "time_spans"}[facet]
+    conn = connect()
+    ensure_schema(conn)
+    row = conn.execute(f"SELECT name, importance FROM {table} WHERE entity_id = ?", (entity_id,)).fetchone()
+    if row is None:
+        print(f"  ✗ no {facet} with id {entity_id}")
+        conn.close()
+        return 1
+    conn.execute(f"UPDATE {table} SET importance = ? WHERE entity_id = ?", (importance, entity_id))
+    conn.execute("UPDATE entities SET updated_at = datetime('now') WHERE id = ?", (entity_id,))
+    detail = f"{row['name']!r}: {row['importance']} → {importance}: {reason.strip()}"
+    log(conn, f"set-importance-{facet}", entity_id, detail, via=via)
+    conn.commit()
+    conn.close()
+    print(f"  ✓ {entity_id}: {detail}")
+    return 0
+
+
 def set_dateflow_only(entity_id, reason=None, remove=False, via="cli"):
     """Show an event only in DateFlow (not DatePick or DateGolf): for dates too disputed to guess fairly."""
     conn = connect()

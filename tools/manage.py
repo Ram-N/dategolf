@@ -244,6 +244,14 @@ def main():
     p.add_argument("--reason", required=True)
     p.set_defaults(fn=lambda a: edit.remove_event(a.id, a.reason))
 
+    p = sub.add_parser("set-importance", help="Change an event's or span's importance, 1–10 (logged, with a reason)")
+    p.add_argument("id")
+    p.add_argument("importance", type=int)
+    p.add_argument("--reason", required=True)
+    p.add_argument("--span", action="store_const", const="span", default="event", dest="facet",
+                   help="Set the span's importance, not the event's")
+    p.set_defaults(fn=lambda a: edit.set_importance(a.id, a.importance, a.reason, a.facet))
+
     p = sub.add_parser("dateflow-only", help="Keep an event out of DatePick and DateGolf (disputed date)")
     p.add_argument("id")
     p.add_argument("--reason", help="Why its date can't be guessed fairly")

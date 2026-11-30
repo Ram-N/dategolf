@@ -129,11 +129,16 @@ class TestRename(unittest.TestCase):
         self.assertEqual(quiet(edit.set_span_kind, "no-such-id", "period", via="test"), 1)
 
     def test_add_milestone(self):
-        self.assertEqual(quiet(edit.add_milestone, "steam-engine-watt", "Watt's engine", via="test"), 0)
-        self.assertEqual(db().execute("SELECT short_label FROM milestone_designations "
-                                      "WHERE entity_id = 'steam-engine-watt'").fetchone()[0], "Watt's engine")
-        self.assertEqual(quiet(edit.add_milestone, "steam-engine-watt", via="test"), 1)  # already one
-        self.assertEqual(quiet(edit.add_milestone, "first-steam-railway", order=0, via="test"), 1)  # rank taken
+        # Any event that isn't a milestone yet (looked up: the data changes)
+        event = db().execute("SELECT entity_id FROM events WHERE entity_id NOT IN "
+                             "(SELECT entity_id FROM milestone_designations) LIMIT 1").fetchone()[0]
+        self.assertEqual(quiet(edit.add_milestone, event, "Test tag", via="test"), 0)
+        self.assertEqual(db().execute("SELECT short_label FROM milestone_designations WHERE entity_id = ?",
+                                      (event,)).fetchone()[0], "Test tag")
+        self.assertEqual(quiet(edit.add_milestone, event, via="test"), 1)  # already one
+        other = db().execute("SELECT entity_id FROM events WHERE entity_id NOT IN "
+                             "(SELECT entity_id FROM milestone_designations) LIMIT 1").fetchone()[0]
+        self.assertEqual(quiet(edit.add_milestone, other, order=0, via="test"), 1)  # rank taken
         self.assertEqual(quiet(edit.add_milestone, "no-such-id", via="test"), 1)
 
     def test_set_milestone_label(self):
@@ -190,6 +195,17 @@ class TestAccuracyTools(unittest.TestCase):
         self.assertIsNone(db().execute("SELECT 1 FROM dateflow_only_events WHERE entity_id = 'fall-of-troy'"
                                        ).fetchone())
         self.assertEqual(quiet(edit.set_dateflow_only, "fall-of-troy", " ", via="test"), 1)
+
+    def test_set_importance(self):
+        self.assertEqual(quiet(edit.set_importance, "fall-of-troy", 2, "test reason", via="test"), 0)
+        self.assertEqual(db().execute("SELECT importance FROM events WHERE entity_id = 'fall-of-troy'").fetchone()[0], 2)
+        self.assertEqual(log_rows("fall-of-troy")[-1][0], "set-importance-event")
+        self.assertEqual(quiet(edit.set_importance, "industrial-revolution", 7, "test", "span", via="test"), 0)
+        self.assertEqual(db().execute("SELECT importance FROM time_spans WHERE entity_id = 'industrial-revolution'"
+                                      ).fetchone()[0], 7)
+        self.assertEqual(quiet(edit.set_importance, "fall-of-troy", 11, "test", via="test"), 1)
+        self.assertEqual(quiet(edit.set_importance, "fall-of-troy", 3, " ", via="test"), 1)
+        self.assertEqual(quiet(edit.set_importance, "industrial-revolution", 7, "test", via="test"), 1)  # not an event
 
     def test_remove_event(self):
         con = db()
