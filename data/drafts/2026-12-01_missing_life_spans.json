@@ -1,0 +1,20 @@
+{
+  "found_while": "2026-12-01: importance rescore v3; births now score as births, so these people need a life span to carry their significance",
+  "items": [
+    {"kind": "span", "name": "William Shakespeare", "year": 1564, "end_year": 1616, "approximate": false, "region": "Europe",
+     "why": "A person's life (People row) for the playwright; his birth event drops to importance 3 under the births-as-births rule, and 'Shakespeare Writes Hamlet' covers one play.",
+     "related_ids": ["shakespeare-born", "renaissance-shakespeare"], "url": "https://en.wikipedia.org/wiki/William_Shakespeare"},
+    {"kind": "span", "name": "Jesus of Nazareth", "year": -4, "end_year": 30, "approximate": true, "region": "Middle East",
+     "why": "A person's life for the founder figure of Christianity; dates are approximate (born c. 6–4 BCE, crucified c. 30–33 CE). The birth and crucifixion events exist; nothing carries the life.",
+     "related_ids": ["birth-of-jesus", "crucifixion-of-jesus"], "url": "https://en.wikipedia.org/wiki/Jesus"},
+    {"kind": "span", "name": "Guru Nanak", "year": 1469, "end_year": 1539, "approximate": false, "region": "South Asia",
+     "why": "A person's life for the founder of Sikhism; only his birth exists, which drops to importance 3.",
+     "related_ids": ["guru-nanak-born"], "url": "https://en.wikipedia.org/wiki/Guru_Nanak"},
+    {"kind": "span", "name": "Shivaji", "year": 1630, "end_year": 1680, "approximate": false, "region": "South Asia",
+     "why": "A person's life for the founder of the Maratha kingdom; his birth, coronation and death exist as events. His birth year is given as 1630 (some sources 1627).",
+     "related_ids": ["birth-of-shivaji", "shivaji-crowned-chhatrapati", "death-of-shivaji"], "url": "https://en.wikipedia.org/wiki/Shivaji"},
+    {"kind": "span", "name": "Srinivasa Ramanujan", "year": 1887, "end_year": 1920, "approximate": false, "region": "South Asia",
+     "why": "A person's life for the mathematician; only his birth exists, which stays at importance 3.",
+     "related_ids": ["ramanujan-born"], "url": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan"}
+  ]
+}

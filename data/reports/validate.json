@@ -508,7 +508,7 @@
     {
       "severity": "review",
       "check": "Missing events and spans to decide (dashboard Review → Missing)",
-      "count": 4,
+      "count": 9,
       "rows": [
         [
           149,
@@ -525,6 +525,26 @@
         [
           155,
           "event · Jamestown Founded (1607) · wanted"
+        ],
+        [
+          160,
+          "span · Jesus of Nazareth (-4) · open"
+        ],
+        [
+          161,
+          "span · Guru Nanak (1469) · open"
+        ],
+        [
+          159,
+          "span · William Shakespeare (1564) · open"
+        ],
+        [
+          162,
+          "span · Shivaji (1630) · open"
+        ],
+        [
+          163,
+          "span · Srinivasa Ramanujan (1887) · open"
         ]
       ]
     },

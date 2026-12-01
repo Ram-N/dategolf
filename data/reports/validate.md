@@ -50,7 +50,7 @@
 | review | Event → state ties awaiting approval (not exported; dashboard Review → States) | pass |
 | warning | Approved event → state tie not exported: its state is still proposed (approve the span) | pass |
 | review | Memory aids awaiting approval (not exported; dashboard Review → Memory aids) | pass |
-| review | Missing events and spans to decide (dashboard Review → Missing) | 4 |
+| review | Missing events and spans to decide (dashboard Review → Missing) | 9 |
 | review | Shared ids flagged for a split (Step 3a; do the split with Claude) | pass |
 | review | Country tags awaiting review (manage.py approve-countries) | pass |
 | info | Region labels in use, with their DateFlow lane | 13 |
@@ -147,6 +147,11 @@
 - `148` — event · Fall of Nineveh (-612) · wanted
 - `154` — span · Hellenistic Kingdoms (-323) · wanted
 - `155` — event · Jamestown Founded (1607) · wanted
+- `160` — span · Jesus of Nazareth (-4) · open
+- `161` — span · Guru Nanak (1469) · open
+- `159` — span · William Shakespeare (1564) · open
+- `162` — span · Shivaji (1630) · open
+- `163` — span · Srinivasa Ramanujan (1887) · open
 
 ## [info] Region labels in use, with their DateFlow lane
 
