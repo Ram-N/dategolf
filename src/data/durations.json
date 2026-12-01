@@ -365,6 +365,7 @@
     "region": "South Asia",
     "importance": 8,
     "kind": "period",
+    "significance": "His teaching of the Four Noble Truths and the Eightfold Path gave rise to Buddhism, which spread with monks and traders from India to Sri Lanka, Central Asia, Tibet, China, Korea, Japan and Southeast Asia, shaping their religion, art, philosophy and monastic learning for over two thousand years.",
     "approximate": true,
     "dateDisplay": "traditionally 563–483 BCE; many scholars c. 480–400 BCE",
     "person": true,
@@ -1331,7 +1332,8 @@
     ],
     "region": "East Asia",
     "importance": 8,
-    "kind": "state"
+    "kind": "state",
+    "significance": "Joined much of Eurasia under one rule, making overland trade and travel safer for a time and moving goods, ideas and technologies between China, Persia and Europe. The conquests also killed millions and destroyed cities such as Baghdad, and the khanates shaped the later states of Russia, Iran and China."
   },
   {
     "id": "delhi-sultanate",
@@ -1586,7 +1588,8 @@
     ],
     "region": "Europe",
     "importance": 8,
-    "kind": "period"
+    "kind": "period",
+    "significance": "Killed perhaps a third or more of the people of Europe and the Middle East. The labour shortage that followed raised wages and helped weaken serfdom in western Europe; port cities such as Ragusa and Venice pioneered quarantine, and plague kept returning for centuries."
   },
   {
     "id": "ming-dynasty",
@@ -1946,6 +1949,7 @@
     "region": "Europe",
     "importance": 7,
     "kind": "period",
+    "significance": "Shifted European natural philosophy from the authority of ancient texts towards observation, experiment and mathematics. Its methods, and new institutions such as scientific societies and journals, became the basis of modern science, and its picture of a law-governed universe influenced the Enlightenment.",
     "current": true
   },
   {

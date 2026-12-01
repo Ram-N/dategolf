@@ -1061,7 +1061,8 @@
     ],
     "description": "Qin Shi Huangdi defeats all rival Warring States and unifies China for the first time under a single emperor, establishing the Qin dynasty. He standardizes weights, measures, writing, and currency across the empire.",
     "difficulty": "medium",
-    "importance": 7
+    "importance": 7,
+    "significance": "Ended over two centuries of war between the Warring States, and Qin's king became the first ruler to call himself huangdi, 'emperor', a title Chinese rulers kept until 1912. The standard script imposed afterwards helped one written language serve speakers of many dialects across China."
   },
   {
     "id": "great-wall-china",
@@ -3255,6 +3256,7 @@
     "description": "Johannes Gutenberg, a metalworker from Mainz, begins developing a printing system while living in Strasbourg and completes it back in Mainz: metal type cast in a hand mould, an oil-based ink and an adapted screw press. His workshop later prints the Latin Gutenberg Bible in many identical copies.",
     "difficulty": "easy",
     "importance": 8,
+    "significance": "Printing spread to more than two hundred European towns by 1500, making books far cheaper and texts more uniform. It helped Protestant ideas spread quickly, made it easier to share scientific results, and encouraged literacy and standard written languages. Movable type had existed earlier in China and Korea.",
     "approximate": true
   },
   {

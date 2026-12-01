@@ -76,8 +76,8 @@
 - milestones: 16
 - daily_challenge_dates: 366
 - csv_rows: 310
-- significance_reviewed: 260
-- significance_proposed: 6
+- significance_reviewed: 266
+- significance_proposed: 0
 
 ## [review] CSV rows triaged as duplicate / not recommended (incl. date conflicts)
 
@@ -143,13 +143,13 @@
 
 ## [review] Missing events and spans to decide (dashboard Review → Missing)
 
+- `158` — span · Emergence of Writing (-3400) · wanted
 - `149` — event · Egyptian–Hittite Peace Treaty (-1259) · wanted
 - `148` — event · Fall of Nineveh (-612) · wanted
 - `154` — span · Hellenistic Kingdoms (-323) · wanted
+- `157` — span · Columbian Exchange (1492) · wanted
+- `156` — span · Atlantic Slave Trade (1500) · wanted
 - `155` — event · Jamestown Founded (1607) · wanted
-- `158` — span · Emergence of Writing (-3400) · open
-- `157` — span · Columbian Exchange (1492) · open
-- `156` — span · Atlantic Slave Trade (1500) · open
 
 ## [info] Region labels in use, with their DateFlow lane
 
