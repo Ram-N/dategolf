@@ -3511,6 +3511,48 @@
       "target": "nazi-germany",
       "why": "Germany's unconditional surrender ended the Nazi state.",
       "confidence": "high"
+    },
+    {
+      "source": "trans-atlantic-slave-trade-peak",
+      "type": "part_of",
+      "target": "atlantic-slave-trade",
+      "why": "The decades when the most enslaved Africans were carried across the Atlantic.",
+      "confidence": "high"
+    },
+    {
+      "source": "columbian-exchange",
+      "type": "contributed_to",
+      "target": "atlantic-slave-trade",
+      "why": "Epidemics collapsed Indigenous labour forces, one reason planters turned to enslaved Africans.",
+      "confidence": "medium"
+    },
+    {
+      "source": "columbus-reaches-americas",
+      "type": "began",
+      "target": "columbian-exchange",
+      "why": "Columbus's voyages reconnected the hemispheres, starting the transfer of crops, animals and diseases.",
+      "confidence": "high"
+    },
+    {
+      "source": "sumerian-writing",
+      "type": "part_of",
+      "target": "emergence-of-writing",
+      "why": "Sumerian cuneiform, growing out of temple accounts, is among the earliest known writing.",
+      "confidence": "high"
+    },
+    {
+      "source": "oracle-bone-writing",
+      "type": "part_of",
+      "target": "emergence-of-writing",
+      "why": "Chinese writing, invented independently, first appears on Shang oracle bones.",
+      "confidence": "high"
+    },
+    {
+      "source": "emergence-of-writing",
+      "type": "influenced",
+      "target": "phoenician-alphabet-invented",
+      "why": "Phoenician letters descend, through Proto-Sinaitic script, from Egyptian hieroglyphic signs.",
+      "confidence": "high"
     }
   ]
 }

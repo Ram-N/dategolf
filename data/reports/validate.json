@@ -9,8 +9,8 @@
     "milestones": 16,
     "daily_challenge_dates": 366,
     "csv_rows": 310,
-    "significance_reviewed": 266,
-    "significance_proposed": 3
+    "significance_reviewed": 269,
+    "significance_proposed": 0
   },
   "checks": [
     {
@@ -160,33 +160,8 @@
     {
       "severity": "warning",
       "check": "Link touches a proposed (unpublished) entity",
-      "count": 6,
-      "rows": [
-        [
-          535,
-          "columbian-exchange contributed_to atlantic-slave-trade"
-        ],
-        [
-          536,
-          "columbus-reaches-americas began columbian-exchange"
-        ],
-        [
-          539,
-          "emergence-of-writing influenced phoenician-alphabet-invented"
-        ],
-        [
-          538,
-          "oracle-bone-writing part_of emergence-of-writing"
-        ],
-        [
-          537,
-          "sumerian-writing part_of emergence-of-writing"
-        ],
-        [
-          534,
-          "trans-atlantic-slave-trade-peak part_of atlantic-slave-trade"
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "warning",
@@ -479,33 +454,8 @@
     {
       "severity": "review",
       "check": "Links awaiting review (dashboard Review → Links, or approve-links / reject-links)",
-      "count": 6,
-      "rows": [
-        [
-          534,
-          "trans-atlantic-slave-trade-peak part_of atlantic-slave-trade — The decades when the most enslaved Africans were carried across the Atlantic."
-        ],
-        [
-          535,
-          "columbian-exchange contributed_to atlantic-slave-trade — Epidemics collapsed Indigenous labour forces, one reason planters turned to enslaved Africans."
-        ],
-        [
-          536,
-          "columbus-reaches-americas began columbian-exchange — Columbus's voyages reconnected the hemispheres, starting the transfer of crops, animals and diseases."
-        ],
-        [
-          537,
-          "sumerian-writing part_of emergence-of-writing — Sumerian cuneiform, growing out of temple accounts, is among the earliest known writing."
-        ],
-        [
-          538,
-          "oracle-bone-writing part_of emergence-of-writing — Chinese writing, invented independently, first appears on Shang oracle bones."
-        ],
-        [
-          539,
-          "emergence-of-writing influenced phoenician-alphabet-invented — Phoenician letters descend, through Proto-Sinaitic script, from Egyptian hieroglyphic signs."
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "warning",
@@ -587,21 +537,8 @@
     {
       "severity": "review",
       "check": "Country tags awaiting review (manage.py approve-countries)",
-      "count": 3,
-      "rows": [
-        [
-          "atlantic-slave-trade",
-          "high"
-        ],
-        [
-          "columbian-exchange",
-          "high"
-        ],
-        [
-          "emergence-of-writing",
-          "high"
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "info",

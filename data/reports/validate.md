@@ -26,7 +26,7 @@
 | error | Contradictory links (A→B and B→A of the same one-way type) | pass |
 | error | Symmetric link not stored in id order | pass |
 | warning | DateLinks 'Year of' label doesn't match the event's year (rename-memory-aid-group) | pass |
-| warning | Link touches a proposed (unpublished) entity | 6 |
+| warning | Link touches a proposed (unpublished) entity | pass |
 | warning | Time spans with the same normalised name | pass |
 | warning | Event names that differ only in case or spacing | pass |
 | warning | Event with no aliases (search falls back to name only) | pass |
@@ -41,7 +41,7 @@
 | warning | Span with a date note but not marked approximate (the note is then not exported) | pass |
 | warning | Published event or span with no country tag | pass |
 | info | Entities with an actor but no location (e.g. events on the Moon or Mars) | 3 |
-| review | Links awaiting review (dashboard Review → Links, or approve-links / reject-links) | 6 |
+| review | Links awaiting review (dashboard Review → Links, or approve-links / reject-links) | pass |
 | warning | A span is part_of a person's life (a reign is its own span; only events go inside a life) | pass |
 | review | Life-cycle phases awaiting approval (not exported; dashboard Review → Life cycles) | pass |
 | warning | Life-cycle phases no longer cover their span (its years changed): fix with remove-phases + load-phases | pass |
@@ -52,7 +52,7 @@
 | review | Memory aids awaiting approval (not exported; dashboard Review → Memory aids) | pass |
 | review | Missing events and spans to decide (dashboard Review → Missing) | 4 |
 | review | Shared ids flagged for a split (Step 3a; do the split with Claude) | pass |
-| review | Country tags awaiting review (manage.py approve-countries) | 3 |
+| review | Country tags awaiting review (manage.py approve-countries) | pass |
 | info | Region labels in use, with their DateFlow lane | 13 |
 | warning | Description mentions a year near the answer (DatePick shows it before the guess) | pass |
 | warning | Alias mentions a year near the answer (DateGolf search would reveal it) | pass |
@@ -76,17 +76,8 @@
 - milestones: 16
 - daily_challenge_dates: 366
 - csv_rows: 310
-- significance_reviewed: 266
-- significance_proposed: 3
-
-## [warning] Link touches a proposed (unpublished) entity
-
-- `535` — columbian-exchange contributed_to atlantic-slave-trade
-- `536` — columbus-reaches-americas began columbian-exchange
-- `539` — emergence-of-writing influenced phoenician-alphabet-invented
-- `538` — oracle-bone-writing part_of emergence-of-writing
-- `537` — sumerian-writing part_of emergence-of-writing
-- `534` — trans-atlantic-slave-trade-peak part_of atlantic-slave-trade
+- significance_reviewed: 269
+- significance_proposed: 0
 
 ## [review] CSV rows triaged as duplicate / not recommended (incl. date conflicts)
 
@@ -150,27 +141,12 @@
 - `moon-landing` — actors only
 - `viking-1-mars` — actors only
 
-## [review] Links awaiting review (dashboard Review → Links, or approve-links / reject-links)
-
-- `534` — trans-atlantic-slave-trade-peak part_of atlantic-slave-trade — The decades when the most enslaved Africans were carried across the Atlantic.
-- `535` — columbian-exchange contributed_to atlantic-slave-trade — Epidemics collapsed Indigenous labour forces, one reason planters turned to enslaved Africans.
-- `536` — columbus-reaches-americas began columbian-exchange — Columbus's voyages reconnected the hemispheres, starting the transfer of crops, animals and diseases.
-- `537` — sumerian-writing part_of emergence-of-writing — Sumerian cuneiform, growing out of temple accounts, is among the earliest known writing.
-- `538` — oracle-bone-writing part_of emergence-of-writing — Chinese writing, invented independently, first appears on Shang oracle bones.
-- `539` — emergence-of-writing influenced phoenician-alphabet-invented — Phoenician letters descend, through Proto-Sinaitic script, from Egyptian hieroglyphic signs.
-
 ## [review] Missing events and spans to decide (dashboard Review → Missing)
 
 - `149` — event · Egyptian–Hittite Peace Treaty (-1259) · wanted
 - `148` — event · Fall of Nineveh (-612) · wanted
 - `154` — span · Hellenistic Kingdoms (-323) · wanted
 - `155` — event · Jamestown Founded (1607) · wanted
-
-## [review] Country tags awaiting review (manage.py approve-countries)
-
-- `atlantic-slave-trade` — high
-- `columbian-exchange` — high
-- `emergence-of-writing` — high
 
 ## [info] Region labels in use, with their DateFlow lane
 

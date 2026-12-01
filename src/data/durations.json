@@ -1,5 +1,22 @@
 [
   {
+    "id": "emergence-of-writing",
+    "name": "Emergence of Writing",
+    "startYear": -3400,
+    "endYear": -1200,
+    "description": "Writing develops from record-keeping and royal display: cuneiform in Mesopotamia, hieroglyphs in Egypt (whether independently is debated), and oracle-bone script in Shang China. Mesoamerica later invented writing again on its own.",
+    "categories": [
+      "Culture",
+      "Technology"
+    ],
+    "region": "Global",
+    "importance": 8,
+    "kind": "period",
+    "significance": "Let societies keep accounts, laws and records beyond living memory, which helped run large states and temples. Writing also made literature, history and accumulated learning possible, and the Egyptian and Chinese scripts are ancestors of the alphabet and of the characters still used in China and Japan.",
+    "approximate": true,
+    "dateDisplay": "c. 3400–1200 BCE (proto-cuneiform c. 3400–3200 BCE; Egyptian hieroglyphs c. 3250 BCE; Chinese oracle-bone script c. 1250 BCE)"
+  },
+  {
     "id": "caral-supe-civilization",
     "name": "Caral–Supe Civilization (Norte Chico)",
     "startYear": -3000,
@@ -1767,6 +1784,24 @@
     "current": true
   },
   {
+    "id": "columbian-exchange",
+    "name": "Columbian Exchange",
+    "startYear": 1492,
+    "endYear": 1800,
+    "description": "The transfer of crops, animals, diseases and people between the Americas and Africa, Europe and Asia after Columbus's voyages. Maize, potatoes and cassava spread across the Old World, while horses, cattle, wheat and sugar reached the Americas, along with smallpox and measles.",
+    "categories": [
+      "Exploration",
+      "Economy",
+      "Social"
+    ],
+    "region": "Global",
+    "importance": 8,
+    "kind": "period",
+    "significance": "Old World diseases, together with conquest and forced labour, caused a population collapse among Indigenous Americans, estimated at 50 to 90 percent in many regions. American crops such as maize, potatoes and cassava later helped feed population growth in Europe, Africa and China.",
+    "approximate": true,
+    "dateDisplay": "from 1492; the main transfers by c. 1800, though the exchange continues"
+  },
+  {
     "id": "spanish-empire",
     "name": "Spanish Empire",
     "startYear": 1492,
@@ -1795,6 +1830,23 @@
     "region": "Middle East",
     "importance": 5,
     "kind": "state"
+  },
+  {
+    "id": "atlantic-slave-trade",
+    "name": "Atlantic Slave Trade",
+    "startYear": 1501,
+    "endYear": 1867,
+    "description": "The forced shipping of about 12.5 million enslaved Africans across the Atlantic by European and American traders, mostly to plantations in Brazil and the Caribbean. About 10.7 million survived the crossing.",
+    "categories": [
+      "Economy",
+      "Social"
+    ],
+    "region": "Global",
+    "importance": 8,
+    "kind": "period",
+    "significance": "Built the plantation economies of Brazil, the Caribbean and the American South, and helped enrich European ports and merchants. It devastated many West and Central African societies, created the African diaspora of the Americas, and left racial hierarchies whose legacies remain today.",
+    "approximate": true,
+    "dateDisplay": "c. 1501–1867 (first enslaved Africans brought to Hispaniola c. 1501; last recorded voyage, to Cuba, 1867)"
   },
   {
     "id": "protestant-reformation",
