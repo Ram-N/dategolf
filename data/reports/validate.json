@@ -1,7 +1,7 @@
 {
   "counts": {
     "events": 521,
-    "time_spans": 193,
+    "time_spans": 196,
     "eras": 5,
     "datelinks_keys": 28,
     "datelinks_groups": 91,
@@ -10,7 +10,7 @@
     "daily_challenge_dates": 366,
     "csv_rows": 310,
     "significance_reviewed": 266,
-    "significance_proposed": 0
+    "significance_proposed": 3
   },
   "checks": [
     {
@@ -160,8 +160,33 @@
     {
       "severity": "warning",
       "check": "Link touches a proposed (unpublished) entity",
-      "count": 0,
-      "rows": []
+      "count": 6,
+      "rows": [
+        [
+          535,
+          "columbian-exchange contributed_to atlantic-slave-trade"
+        ],
+        [
+          536,
+          "columbus-reaches-americas began columbian-exchange"
+        ],
+        [
+          539,
+          "emergence-of-writing influenced phoenician-alphabet-invented"
+        ],
+        [
+          538,
+          "oracle-bone-writing part_of emergence-of-writing"
+        ],
+        [
+          537,
+          "sumerian-writing part_of emergence-of-writing"
+        ],
+        [
+          534,
+          "trans-atlantic-slave-trade-peak part_of atlantic-slave-trade"
+        ]
+      ]
     },
     {
       "severity": "warning",
@@ -454,8 +479,33 @@
     {
       "severity": "review",
       "check": "Links awaiting review (dashboard Review → Links, or approve-links / reject-links)",
-      "count": 0,
-      "rows": []
+      "count": 6,
+      "rows": [
+        [
+          534,
+          "trans-atlantic-slave-trade-peak part_of atlantic-slave-trade — The decades when the most enslaved Africans were carried across the Atlantic."
+        ],
+        [
+          535,
+          "columbian-exchange contributed_to atlantic-slave-trade — Epidemics collapsed Indigenous labour forces, one reason planters turned to enslaved Africans."
+        ],
+        [
+          536,
+          "columbus-reaches-americas began columbian-exchange — Columbus's voyages reconnected the hemispheres, starting the transfer of crops, animals and diseases."
+        ],
+        [
+          537,
+          "sumerian-writing part_of emergence-of-writing — Sumerian cuneiform, growing out of temple accounts, is among the earliest known writing."
+        ],
+        [
+          538,
+          "oracle-bone-writing part_of emergence-of-writing — Chinese writing, invented independently, first appears on Shang oracle bones."
+        ],
+        [
+          539,
+          "emergence-of-writing influenced phoenician-alphabet-invented — Phoenician letters descend, through Proto-Sinaitic script, from Egyptian hieroglyphic signs."
+        ]
+      ]
     },
     {
       "severity": "warning",
@@ -508,12 +558,8 @@
     {
       "severity": "review",
       "check": "Missing events and spans to decide (dashboard Review → Missing)",
-      "count": 7,
+      "count": 4,
       "rows": [
-        [
-          158,
-          "span · Emergence of Writing (-3400) · wanted"
-        ],
         [
           149,
           "event · Egyptian–Hittite Peace Treaty (-1259) · wanted"
@@ -525,14 +571,6 @@
         [
           154,
           "span · Hellenistic Kingdoms (-323) · wanted"
-        ],
-        [
-          157,
-          "span · Columbian Exchange (1492) · wanted"
-        ],
-        [
-          156,
-          "span · Atlantic Slave Trade (1500) · wanted"
         ],
         [
           155,
@@ -549,8 +587,21 @@
     {
       "severity": "review",
       "check": "Country tags awaiting review (manage.py approve-countries)",
-      "count": 0,
-      "rows": []
+      "count": 3,
+      "rows": [
+        [
+          "atlantic-slave-trade",
+          "high"
+        ],
+        [
+          "columbian-exchange",
+          "high"
+        ],
+        [
+          "emergence-of-writing",
+          "high"
+        ]
+      ]
     },
     {
       "severity": "info",
@@ -583,7 +634,7 @@
         ],
         [
           "Global",
-          "global · 38 records"
+          "global · 41 records"
         ],
         [
           "Southeast Asia",
@@ -689,7 +740,7 @@
         ],
         [
           "time_spans",
-          "98 at import -> 193 now"
+          "98 at import -> 196 now"
         ],
         [
           "datelinks_keys",

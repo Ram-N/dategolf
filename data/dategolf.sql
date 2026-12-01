@@ -2706,6 +2706,9 @@ INSERT INTO "entities" VALUES('empire-of-japan','state','reviewed','2026-11-23 1
 INSERT INTO "entities" VALUES('german-empire','state','reviewed','2026-11-23 19:33:39','2026-11-23 23:59:51');
 INSERT INTO "entities" VALUES('austria-hungary','state','reviewed','2026-11-23 19:33:39','2026-11-24 00:00:32');
 INSERT INTO "entities" VALUES('nazi-germany','state','reviewed','2026-11-23 19:33:39','2026-11-23 23:59:51');
+INSERT INTO "entities" VALUES('atlantic-slave-trade','period','proposed','2026-12-01 03:49:01',NULL);
+INSERT INTO "entities" VALUES('columbian-exchange','period','proposed','2026-12-01 03:49:01',NULL);
+INSERT INTO "entities" VALUES('emergence-of-writing','period','proposed','2026-12-01 03:49:01',NULL);
 CREATE TABLE entity_categories (
   entity_id TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,
   facet     TEXT NOT NULL CHECK (facet IN ('event', 'span')),
@@ -3928,6 +3931,13 @@ INSERT INTO "entity_categories" VALUES('german-empire','span',0,'Politics');
 INSERT INTO "entity_categories" VALUES('austria-hungary','span',0,'Politics');
 INSERT INTO "entity_categories" VALUES('nazi-germany','span',0,'Politics');
 INSERT INTO "entity_categories" VALUES('nazi-germany','span',1,'War');
+INSERT INTO "entity_categories" VALUES('atlantic-slave-trade','span',0,'Economy');
+INSERT INTO "entity_categories" VALUES('atlantic-slave-trade','span',1,'Social');
+INSERT INTO "entity_categories" VALUES('columbian-exchange','span',0,'Exploration');
+INSERT INTO "entity_categories" VALUES('columbian-exchange','span',1,'Economy');
+INSERT INTO "entity_categories" VALUES('columbian-exchange','span',2,'Social');
+INSERT INTO "entity_categories" VALUES('emergence-of-writing','span',0,'Culture');
+INSERT INTO "entity_categories" VALUES('emergence-of-writing','span',1,'Technology');
 CREATE TABLE entity_countries (
   entity_id  TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,
   position   INTEGER NOT NULL,
@@ -4985,6 +4995,26 @@ INSERT INTO "entity_countries" VALUES('austria-hungary',1,'HU','high','reviewed'
 INSERT INTO "entity_countries" VALUES('austria-hungary',2,'CZ','high','reviewed',NULL,'location');
 INSERT INTO "entity_countries" VALUES('austria-hungary',3,'BA','high','reviewed',NULL,'location');
 INSERT INTO "entity_countries" VALUES('nazi-germany',0,'DE','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',0,'NG','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',1,'BJ','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',2,'GH','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',3,'AO','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',4,'BR','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',5,'HT','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',6,'CU','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',7,'US','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',8,'PT','high','proposed',NULL,'actor');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',9,'GB','high','proposed',NULL,'actor');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',10,'ES','high','proposed',NULL,'actor');
+INSERT INTO "entity_countries" VALUES('atlantic-slave-trade',11,'FR','high','proposed',NULL,'actor');
+INSERT INTO "entity_countries" VALUES('columbian-exchange',0,'MX','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('columbian-exchange',1,'PE','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('columbian-exchange',2,'BR','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('columbian-exchange',3,'ES','high','proposed',NULL,'actor');
+INSERT INTO "entity_countries" VALUES('columbian-exchange',4,'PT','high','proposed',NULL,'actor');
+INSERT INTO "entity_countries" VALUES('emergence-of-writing',0,'IQ','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('emergence-of-writing',1,'EG','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('emergence-of-writing',2,'CN','high','proposed',NULL,'location');
 CREATE TABLE entity_phases (
   id             INTEGER PRIMARY KEY,
   entity_id      TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,  -- the span
@@ -5310,6 +5340,9 @@ INSERT INTO "entity_provenance" VALUES('empire-of-japan','ai_drafted:claude-opus
 INSERT INTO "entity_provenance" VALUES('german-empire','ai_drafted:claude-opus-5-5',NULL,NULL);
 INSERT INTO "entity_provenance" VALUES('austria-hungary','ai_drafted:claude-opus-5-5',NULL,NULL);
 INSERT INTO "entity_provenance" VALUES('nazi-germany','ai_drafted:claude-opus-5-5',NULL,NULL);
+INSERT INTO "entity_provenance" VALUES('atlantic-slave-trade','ai_drafted:claude-opus-5-5',NULL,'Figures from the SlaveVoyages database (12.5 million embarked, 10.7 million landed). The first Africans reached Hispaniola via Spain c. 1501; the first direct voyage from Africa was 1525. 1867 is the commonly given last voyage; a few sources say 1866. Importance 8, not 9: the models scored it with WWII (8), and 9 stays very rare.');
+INSERT INTO "entity_provenance" VALUES('columbian-exchange','ai_drafted:claude-opus-5-5',NULL,'The process has no agreed end (Crosby, who named it, treats it as ongoing). c. 1800 marks its main phase so the bar doesn''t run across the whole Modern era; Ram can change it at review. Population-collapse estimates vary widely by region.');
+INSERT INTO "entity_provenance" VALUES('emergence-of-writing','ai_drafted:claude-opus-5-5',NULL,'Mesopotamia, China and Mesoamerica are the generally accepted independent inventions; Egypt is debated (independent or stimulus diffusion). The Indus script is left out: whether it is writing is itself debated. Importance 8, as for the other two.');
 CREATE TABLE entity_significance (
   entity_id  TEXT PRIMARY KEY REFERENCES entities(id) ON DELETE CASCADE,
   text       TEXT NOT NULL CHECK (trim(text) <> ''),
@@ -5585,6 +5618,9 @@ INSERT INTO "entity_significance" VALUES('qin-unification-china','Ended over two
 INSERT INTO "entity_significance" VALUES('gutenberg-printing-press','Printing spread to more than two hundred European towns by 1500, making books far cheaper and texts more uniform. It helped Protestant ideas spread quickly, made it easier to share scientific results, and encouraged literacy and standard written languages. Movable type had existed earlier in China and Korea.','reviewed','ai_drafted:claude-opus-5-5','Avoids ''invented printing'' (a myth on the lessons list): the last sentence keeps the East Asian priority. Usual count is about 250 to 270 printing towns by 1500, so ''more than two hundred''.','2026-11-30 04:01:28','2026-11-30 22:02:31');
 INSERT INTO "entity_significance" VALUES('scientific-revolution','Shifted European natural philosophy from the authority of ancient texts towards observation, experiment and mathematics. Its methods, and new institutions such as scientific societies and journals, became the basis of modern science, and its picture of a law-governed universe influenced the Enlightenment.','reviewed','ai_drafted:claude-opus-5-5','Scoped to Europe; the label ''Scientific Revolution'' itself is debated by historians but standard. The Royal Society (1660) and the first journals (1665) fall inside the span.','2026-11-30 04:01:28','2026-11-30 22:02:31');
 INSERT INTO "entity_significance" VALUES('life-of-the-buddha','His teaching of the Four Noble Truths and the Eightfold Path gave rise to Buddhism, which spread with monks and traders from India to Sri Lanka, Central Asia, Tibet, China, Korea, Japan and Southeast Asia, shaping their religion, art, philosophy and monastic learning for over two thousand years.','reviewed','ai_drafted:claude-opus-5-5','His teachings were passed on orally and written down centuries later; the text attributes the core teachings to him as the tradition does, without claiming exact words.','2026-11-30 04:01:28','2026-11-30 22:02:31');
+INSERT INTO "entity_significance" VALUES('atlantic-slave-trade','Built the plantation economies of Brazil, the Caribbean and the American South, and helped enrich European ports and merchants. It devastated many West and Central African societies, created the African diaspora of the Americas, and left racial hierarchies whose legacies remain today.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-01 03:49:01',NULL);
+INSERT INTO "entity_significance" VALUES('columbian-exchange','Old World diseases, together with conquest and forced labour, caused a population collapse among Indigenous Americans, estimated at 50 to 90 percent in many regions. American crops such as maize, potatoes and cassava later helped feed population growth in Europe, Africa and China.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-01 03:49:01',NULL);
+INSERT INTO "entity_significance" VALUES('emergence-of-writing','Let societies keep accounts, laws and records beyond living memory, which helped run large states and temples. Writing also made literature, history and accumulated learning possible, and the Egyptian and Chinese scripts are ancestors of the alphabet and of the characters still used in China and Japan.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-01 03:49:01',NULL);
 CREATE TABLE entity_sources (
   entity_id  TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,
   source_id  INTEGER NOT NULL REFERENCES sources(id) ON DELETE CASCADE,
@@ -6294,6 +6330,9 @@ INSERT INTO "entity_sources" VALUES('mahmud-ghazni-somnath',679,'proposed','ai_d
 INSERT INTO "entity_sources" VALUES('protestant-reformation',680,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('invention-of-zero',681,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('opium-trade-china-east-india',682,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('atlantic-slave-trade',322,'proposed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('columbian-exchange',683,'proposed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('emergence-of-writing',684,'proposed','ai_drafted',NULL,NULL);
 CREATE TABLE event_aliases (
   entity_id TEXT NOT NULL REFERENCES events(entity_id) ON DELETE CASCADE,
   position  INTEGER NOT NULL,
@@ -12012,9 +12051,9 @@ INSERT INTO "missing_entities" VALUES(152,'span','Cahokia',1050,1350,1,'North Am
 INSERT INTO "missing_entities" VALUES(153,'span','Polynesian Settlement of Hawaii',1000,1250,1,'Oceania','Replaces the rejected event (gap #133): the settlement window as a span, part of the Polynesian Settlement of the Pacific.','2026-11-21: Ram rejected these as events (''more spans than concrete events'') and asked for spans','polynesian-settlement-of-the-pacific','drafted','polynesian-settlement-of-hawaii','Ram in chat 2026-11-21: redraft the three as spans','2026-11-21 03:47:00','https://en.wikipedia.org/wiki/History_of_Hawaii#Polynesian_migration_and_arrival');
 INSERT INTO "missing_entities" VALUES(154,'span','Hellenistic Kingdoms',-323,-30,NULL,'Middle East','What Alexander''s empire split into (Seleucid, Ptolemaic, Antigonid); bridges the Alexander and Roman stops of the Empires journey. Ends with Rome''s annexation of Ptolemaic Egypt.','2026-11-21: Phase 14 journeys (Rise and Fall of Empires)','alexander-the-great ptolemaic-dynasty-founded roman-republic','wanted',NULL,NULL,'2026-11-22 03:03:53','https://en.wikipedia.org/wiki/Hellenistic_period');
 INSERT INTO "missing_entities" VALUES(155,'event','Jamestown Founded',1607,NULL,NULL,'North America','The first permanent English settlement in the Americas; the conventional start of the British Empire span, which it would begin.','2026-11-21: Phase 14 journeys (Rise and Fall of Empires)','british-empire','wanted',NULL,NULL,'2026-11-22 03:03:53','https://en.wikipedia.org/wiki/Jamestown,_Virginia');
-INSERT INTO "missing_entities" VALUES(156,'span','Atlantic Slave Trade',1500,1867,1,'Global','The forced transatlantic migration of about 12.5 million Africans; all three models put it among the most significant items (W10 94). The db has only the ''Peak'' and ''Britain Abolishes'' events. Start is c. (early 1500s); 1867 is the last recorded voyage to Cuba.','2026-11-29: importance calibration round 2 (notes-dev importance-rubric-v2); items the models scored 9–10 have no span in the db','trans-atlantic-slave-trade-peak','wanted',NULL,NULL,'2026-11-30 03:51:22','https://en.wikipedia.org/wiki/Atlantic_slave_trade');
-INSERT INTO "missing_entities" VALUES(157,'span','Columbian Exchange',1492,1800,1,'Global','Transfer of crops, animals, diseases and people between the Americas and the Old World (models: W10 98). The process has no agreed end: 1800 is a placeholder for its main phase, to decide at drafting (Crosby treats it as ongoing).','2026-11-29: importance calibration round 2 (notes-dev importance-rubric-v2); items the models scored 9–10 have no span in the db','columbus-reaches-americas','wanted',NULL,NULL,'2026-11-30 03:51:22','https://en.wikipedia.org/wiki/Columbian_exchange');
-INSERT INTO "missing_entities" VALUES(158,'span','Emergence of Writing',-3400,-1200,1,'Global','Independent and early writing systems: Mesopotamia, Egypt, China (models: W10 87). The db has the separate first-writing events but no span tying them together.','2026-11-29: importance calibration round 2 (notes-dev importance-rubric-v2); items the models scored 9–10 have no span in the db','sumerian-writing oracle-bone-writing','wanted',NULL,NULL,'2026-11-30 03:51:22','https://en.wikipedia.org/wiki/History_of_writing');
+INSERT INTO "missing_entities" VALUES(156,'span','Atlantic Slave Trade',1500,1867,1,'Global','The forced transatlantic migration of about 12.5 million Africans; all three models put it among the most significant items (W10 94). The db has only the ''Peak'' and ''Britain Abolishes'' events. Start is c. (early 1500s); 1867 is the last recorded voyage to Cuba.','2026-11-29: importance calibration round 2 (notes-dev importance-rubric-v2); items the models scored 9–10 have no span in the db','trans-atlantic-slave-trade-peak','drafted','atlantic-slave-trade',NULL,'2026-11-30 03:51:22','https://en.wikipedia.org/wiki/Atlantic_slave_trade');
+INSERT INTO "missing_entities" VALUES(157,'span','Columbian Exchange',1492,1800,1,'Global','Transfer of crops, animals, diseases and people between the Americas and the Old World (models: W10 98). The process has no agreed end: 1800 is a placeholder for its main phase, to decide at drafting (Crosby treats it as ongoing).','2026-11-29: importance calibration round 2 (notes-dev importance-rubric-v2); items the models scored 9–10 have no span in the db','columbus-reaches-americas','drafted','columbian-exchange',NULL,'2026-11-30 03:51:22','https://en.wikipedia.org/wiki/Columbian_exchange');
+INSERT INTO "missing_entities" VALUES(158,'span','Emergence of Writing',-3400,-1200,1,'Global','Independent and early writing systems: Mesopotamia, Egypt, China (models: W10 87). The db has the separate first-writing events but no span tying them together.','2026-11-29: importance calibration round 2 (notes-dev importance-rubric-v2); items the models scored 9–10 have no span in the db','sumerian-writing oracle-bone-writing','drafted','emergence-of-writing',NULL,'2026-11-30 03:51:22','https://en.wikipedia.org/wiki/History_of_writing');
 CREATE TABLE people (
   entity_id TEXT PRIMARY KEY REFERENCES entities(id) ON DELETE CASCADE,
   role      TEXT                                  -- shown under the name, e.g. "Mughal emperor"
@@ -12571,6 +12610,12 @@ INSERT INTO "relationships" VALUES(530,'unification-germany','began','german-emp
 INSERT INTO "relationships" VALUES(531,'age-of-exploration-portugal','began','portuguese-empire','Ceuta was Portugal''s first overseas possession, the usual starting point of its empire.','high','reviewed','ai_drafted:claude-opus-5-5','2026-11-23 19:33:40');
 INSERT INTO "relationships" VALUES(532,'columbus-reaches-americas','began','spanish-empire','Columbus''s voyage for the Spanish crown began Spain''s empire in the Americas.','high','reviewed','ai_drafted:claude-opus-5-5','2026-11-23 19:33:40');
 INSERT INTO "relationships" VALUES(533,'germany-surrenders-ve-day','ended','nazi-germany','Germany''s unconditional surrender ended the Nazi state.','high','reviewed','ai_drafted:claude-opus-5-5','2026-11-23 19:33:40');
+INSERT INTO "relationships" VALUES(534,'trans-atlantic-slave-trade-peak','part_of','atlantic-slave-trade','The decades when the most enslaved Africans were carried across the Atlantic.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-01 03:49:02');
+INSERT INTO "relationships" VALUES(535,'columbian-exchange','contributed_to','atlantic-slave-trade','Epidemics collapsed Indigenous labour forces, one reason planters turned to enslaved Africans.','medium','proposed','ai_drafted:claude-opus-5-5','2026-12-01 03:49:02');
+INSERT INTO "relationships" VALUES(536,'columbus-reaches-americas','began','columbian-exchange','Columbus''s voyages reconnected the hemispheres, starting the transfer of crops, animals and diseases.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-01 03:49:02');
+INSERT INTO "relationships" VALUES(537,'sumerian-writing','part_of','emergence-of-writing','Sumerian cuneiform, growing out of temple accounts, is among the earliest known writing.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-01 03:49:02');
+INSERT INTO "relationships" VALUES(538,'oracle-bone-writing','part_of','emergence-of-writing','Chinese writing, invented independently, first appears on Shang oracle bones.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-01 03:49:02');
+INSERT INTO "relationships" VALUES(539,'emergence-of-writing','influenced','phoenician-alphabet-invented','Phoenician letters descend, through Proto-Sinaitic script, from Egyptian hieroglyphic signs.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-01 03:49:02');
 CREATE TABLE review_log (
   id        INTEGER PRIMARY KEY,
   at        TEXT NOT NULL DEFAULT (datetime('now')),
@@ -14927,6 +14972,7 @@ INSERT INTO "review_log" VALUES(2345,'2026-12-01 03:43:54','approve-source','fir
 INSERT INTO "review_log" VALUES(2346,'2026-12-01 03:43:54','approve-source','great-reform-act','Reform Act 1832','dashboard');
 INSERT INTO "review_log" VALUES(2347,'2026-12-01 03:43:54','approve-source','queen-victoria-accession','Queen Victoria','dashboard');
 INSERT INTO "review_log" VALUES(2348,'2026-12-01 03:44:05','approve-source','swadeshi-movement','Swadeshi movement','dashboard');
+INSERT INTO "review_log" VALUES(2349,'2026-12-01 03:49:16','retype-link','sumerian-writing','link #537: sumerian-writing began → part_of emergence-of-writing','cli');
 CREATE TABLE sources (
   id         INTEGER PRIMARY KEY,
   kind       TEXT NOT NULL DEFAULT 'wikipedia' CHECK (kind IN ('wikipedia', 'web', 'book')),
@@ -15587,6 +15633,8 @@ INSERT INTO "sources" VALUES(679,'wikipedia','Somnath Temple','https://en.wikipe
 INSERT INTO "sources" VALUES(680,'wikipedia','Reformation','https://en.wikipedia.org/wiki/Reformation','2026-11-24 17:53:38');
 INSERT INTO "sources" VALUES(681,'wikipedia','Brahmagupta','https://en.wikipedia.org/wiki/Brahmagupta#Zero','2026-12-01 03:45:12');
 INSERT INTO "sources" VALUES(682,'wikipedia','Company rule in India','https://en.wikipedia.org/wiki/Company_rule_in_India#Trade','2026-12-01 03:45:12');
+INSERT INTO "sources" VALUES(683,'wikipedia','Columbian exchange','https://en.wikipedia.org/wiki/Columbian_exchange','2026-12-01 03:49:01');
+INSERT INTO "sources" VALUES(684,'wikipedia','History of writing','https://en.wikipedia.org/wiki/History_of_writing','2026-12-01 03:49:01');
 CREATE TABLE "time_spans" (
   entity_id   TEXT PRIMARY KEY REFERENCES entities(id) ON DELETE CASCADE,
   kind        TEXT NOT NULL CHECK (kind IN ('period', 'state', 'era')),  -- state: empires, kingdoms, dynasties, republics…; era -> eras.json
@@ -15798,6 +15846,9 @@ INSERT INTO "time_spans" VALUES('empire-of-japan','state','Empire of Japan',1868
 INSERT INTO "time_spans" VALUES('german-empire','state','German Empire',1871,1918,'The united Germany created under Prussian leadership by Otto von Bismarck, with the King of Prussia as its emperor. It became Europe''s leading industrial and scientific power and ended when the emperor abdicated at the close of the First World War.','Europe',7,NULL,NULL,NULL);
 INSERT INTO "time_spans" VALUES('austria-hungary','state','Austria-Hungary',1867,1918,'The Habsburg monarchy reorganised as two partner states, the Austrian Empire and the Kingdom of Hungary, under one ruler. It held a dozen nationalities in central Europe and broke apart at the end of the First World War.','Europe',6,NULL,NULL,NULL);
 INSERT INTO "time_spans" VALUES('nazi-germany','state','Nazi Germany',1933,1945,'Germany under Adolf Hitler''s Nazi Party, a one-party dictatorship that persecuted its opponents and Jewish citizens, started the Second World War in Europe and occupied most of the continent before its total defeat.','Europe',7,NULL,NULL,NULL);
+INSERT INTO "time_spans" VALUES('atlantic-slave-trade','period','Atlantic Slave Trade',1501,1867,'The forced shipping of about 12.5 million enslaved Africans across the Atlantic by European and American traders, mostly to plantations in Brazil and the Caribbean. About 10.7 million survived the crossing.','Global',8,1,NULL,'c. 1501–1867 (first enslaved Africans brought to Hispaniola c. 1501; last recorded voyage, to Cuba, 1867)');
+INSERT INTO "time_spans" VALUES('columbian-exchange','period','Columbian Exchange',1492,1800,'The transfer of crops, animals, diseases and people between the Americas and Africa, Europe and Asia after Columbus''s voyages. Maize, potatoes and cassava spread across the Old World, while horses, cattle, wheat and sugar reached the Americas, along with smallpox and measles.','Global',8,1,NULL,'from 1492; the main transfers by c. 1800, though the exchange continues');
+INSERT INTO "time_spans" VALUES('emergence-of-writing','period','Emergence of Writing',-3400,-1200,'Writing develops from record-keeping and royal display: cuneiform in Mesopotamia, hieroglyphs in Egypt (whether independently is debated), and oracle-bone script in Shang China. Mesoamerica later invented writing again on its own.','Global',8,1,NULL,'c. 3400–1200 BCE (proto-cuneiform c. 3400–3200 BCE; Egyptian hieroglyphs c. 3250 BCE; Chinese oracle-bone script c. 1250 BCE)');
 CREATE TRIGGER events_touch AFTER UPDATE ON events BEGIN
   UPDATE entities SET updated_at = datetime('now') WHERE id = NEW.entity_id;
 END;

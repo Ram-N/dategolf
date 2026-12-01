@@ -1,0 +1,70 @@
+{
+  "origin": "ai_drafted:claude-opus-5-5",
+  "about": "Three spans the importance calibration found missing (gap list 156-158): the Atlantic Slave Trade, the Columbian Exchange and the Emergence of Writing.",
+  "events": [],
+  "spans": [
+    {
+      "id": "atlantic-slave-trade",
+      "kind": "period",
+      "name": "Atlantic Slave Trade",
+      "start_year": 1501,
+      "end_year": 1867,
+      "approximate": true,
+      "date_display": "c. 1501–1867 (first enslaved Africans brought to Hispaniola c. 1501; last recorded voyage, to Cuba, 1867)",
+      "region": "Global",
+      "categories": ["Economy", "Social"],
+      "description": "The forced shipping of about 12.5 million enslaved Africans across the Atlantic by European and American traders, mostly to plantations in Brazil and the Caribbean. About 10.7 million survived the crossing.",
+      "importance": 8,
+      "countries": ["NG", "BJ", "GH", "AO", "BR", "HT", "CU", "US", "PT/actor", "GB/actor", "ES/actor", "FR/actor"],
+      "source": "https://en.wikipedia.org/wiki/Atlantic_slave_trade",
+      "note": "Figures from the SlaveVoyages database (12.5 million embarked, 10.7 million landed). The first Africans reached Hispaniola via Spain c. 1501; the first direct voyage from Africa was 1525. 1867 is the commonly given last voyage; a few sources say 1866. Importance 8, not 9: the models scored it with WWII (8), and 9 stays very rare.",
+      "significance": "Built the plantation economies of Brazil, the Caribbean and the American South, and helped enrich European ports and merchants. It devastated many West and Central African societies, created the African diaspora of the Americas, and left racial hierarchies whose legacies remain today.",
+      "fills_missing": 156
+    },
+    {
+      "id": "columbian-exchange",
+      "kind": "period",
+      "name": "Columbian Exchange",
+      "start_year": 1492,
+      "end_year": 1800,
+      "approximate": true,
+      "date_display": "from 1492; the main transfers by c. 1800, though the exchange continues",
+      "region": "Global",
+      "categories": ["Exploration", "Economy", "Social"],
+      "description": "The transfer of crops, animals, diseases and people between the Americas and Africa, Europe and Asia after Columbus's voyages. Maize, potatoes and cassava spread across the Old World, while horses, cattle, wheat and sugar reached the Americas, along with smallpox and measles.",
+      "importance": 8,
+      "countries": ["MX", "PE", "BR", "ES/actor", "PT/actor"],
+      "source": "https://en.wikipedia.org/wiki/Columbian_exchange",
+      "note": "The process has no agreed end (Crosby, who named it, treats it as ongoing). c. 1800 marks its main phase so the bar doesn't run across the whole Modern era; Ram can change it at review. Population-collapse estimates vary widely by region.",
+      "significance": "Old World diseases, together with conquest and forced labour, caused a population collapse among Indigenous Americans, estimated at 50 to 90 percent in many regions. American crops such as maize, potatoes and cassava later helped feed population growth in Europe, Africa and China.",
+      "fills_missing": 157
+    },
+    {
+      "id": "emergence-of-writing",
+      "kind": "period",
+      "name": "Emergence of Writing",
+      "start_year": -3400,
+      "end_year": -1200,
+      "approximate": true,
+      "date_display": "c. 3400–1200 BCE (proto-cuneiform c. 3400–3200 BCE; Egyptian hieroglyphs c. 3250 BCE; Chinese oracle-bone script c. 1250 BCE)",
+      "region": "Global",
+      "categories": ["Culture", "Technology"],
+      "description": "Writing develops from record-keeping and royal display: cuneiform in Mesopotamia, hieroglyphs in Egypt (whether independently is debated), and oracle-bone script in Shang China. Mesoamerica later invented writing again on its own.",
+      "importance": 8,
+      "countries": ["IQ", "EG", "CN"],
+      "source": "https://en.wikipedia.org/wiki/History_of_writing",
+      "note": "Mesopotamia, China and Mesoamerica are the generally accepted independent inventions; Egypt is debated (independent or stimulus diffusion). The Indus script is left out: whether it is writing is itself debated. Importance 8, as for the other two.",
+      "significance": "Let societies keep accounts, laws and records beyond living memory, which helped run large states and temples. Writing also made literature, history and accumulated learning possible, and the Egyptian and Chinese scripts are ancestors of the alphabet and of the characters still used in China and Japan.",
+      "fills_missing": 158
+    }
+  ],
+  "links": [
+    {"source": "trans-atlantic-slave-trade-peak", "type": "part_of", "target": "atlantic-slave-trade", "why": "The decades when the most enslaved Africans were carried across the Atlantic.", "confidence": "high"},
+    {"source": "columbian-exchange", "type": "contributed_to", "target": "atlantic-slave-trade", "why": "Epidemics collapsed Indigenous labour forces, one reason planters turned to enslaved Africans.", "confidence": "medium"},
+    {"source": "columbus-reaches-americas", "type": "began", "target": "columbian-exchange", "why": "Columbus's voyages reconnected the hemispheres, starting the transfer of crops, animals and diseases.", "confidence": "high"},
+    {"source": "sumerian-writing", "type": "part_of", "target": "emergence-of-writing", "why": "Sumerian cuneiform, growing out of temple accounts, is among the earliest known writing.", "confidence": "high"},
+    {"source": "oracle-bone-writing", "type": "part_of", "target": "emergence-of-writing", "why": "Chinese writing, invented independently, first appears on Shang oracle bones.", "confidence": "high"},
+    {"source": "emergence-of-writing", "type": "influenced", "target": "phoenician-alphabet-invented", "why": "Phoenician letters descend, through Proto-Sinaitic script, from Egyptian hieroglyphic signs.", "confidence": "high"}
+  ],
+  "significance": []
+}
