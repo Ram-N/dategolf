@@ -131,6 +131,64 @@ Instead of a flat bar, an empire is drawn as a silhouette of its size over time:
 - Rough capacity: at a 300-year view, a 70-year life is about a quarter of the screen, so the two rows hold 6–10 lives. With ~110 people, the busiest centuries (1700–1900) would show roughly 1 in 4; ancient views would show nearly everyone.
 - Size: M (data) + S–M (display).
 
+### 7. Three more curated journeys (Ram, 2026-12-01)
+Ram wants three more journeys, next to the three published ones (*The Rise and Fall of Empires*, *The History of Ideas*, *How the Modern World Emerged*). Each is made the usual way:
+1. **Gap list first:** the missing items below go on the gap list (`load-missing`) for Ram to Want or Dismiss, then are drafted through doc 15 and reviewed.
+2. **Journey drafted:** stops and the words at each stop, loaded with `load-journeys` as proposed.
+3. **Ram reviews** the journey on the dashboard.
+
+Spans are preferred as stops where a process lasted (the gradual-process rule), and every "c." keeps its range.
+
+**a. The History of Slavery**
+- **Scope:** slavery across civilizations and periods: its origins, how it changed and spread, its abolition, and its continuing consequences.
+- **Already in the db:** Atlantic Slave Trade (c. 1501–1867), Peak of the Transatlantic Slave Trade, Haitian Revolution, France Abolishes Slavery (1794), Britain Abolishes the Slave Trade (1807), Emancipation Proclamation, Thirteenth Amendment. The Code of Hammurabi, the Roman Empire and the Columbian Exchange can serve as context stops.
+- **Missing (gap-list candidates):**
+  - Before 1500: slavery in the ancient Near East, Greece and Rome (Spartacus's revolt, 73–71 BCE); the trans-Saharan and Indian Ocean slave trades (spans); the Zanj Rebellion (869–883).
+  - After 1500: Britain's Slavery Abolition Act (1833); Russia's emancipation of the serfs (1861); Brazil's Golden Law (1888), the last abolition in the Americas.
+  - The modern era: the League of Nations Slavery Convention (1926), and Mauritania, the last country to abolish slavery (1981).
+- **Accuracy:**
+  - Name the many forms of unfree labour distinctly: chattel slavery, serfdom, debt bondage. Serfdom is not slavery, so a serf stop must say how it differed.
+  - Give numbers as ranges with their source (SlaveVoyages for the Atlantic).
+  - Write about enslaved people as people, not cargo.
+  - Abolition was a long process with several causes, not a gift. Include resistance (Haiti, Spartacus, the Zanj).
+  - Consequences after abolition (segregation, apartheid) are stops only where historians tie them to slavery directly. Otherwise they go in the text.
+
+**b. World-Level Catastrophes and Natural Disasters**
+- **Scope:** volcanic eruptions (Krakatoa, the Icelandic eruptions), earthquakes, tsunamis, floods, famines and pandemics that deeply affected people and civilizations.
+- **Already in the db:**
+  - Eruption of Mount Vesuvius (79) and Krakatoa Erupts (1883).
+  - The Black Death and its two markers, the Great Plague of London, Spanish Flu, COVID-19.
+  - Great Bengal Famine (1770), Ethiopian Famine (1984).
+  - Spitak and Gujarat earthquakes, the Indian Ocean Tsunami.
+  - Smallpox's vaccine and its eradication, and Chernobyl (a human-made disaster; include it or not, Ram's call).
+- **Missing (gap-list candidates):**
+  - Eruptions: the Thera (Santorini) eruption (c. 1600 BCE, date debated); the **Laki eruption in Iceland** (1783–84; famine in Iceland and a deadly haze over Europe); the **Tambora eruption** (1815) and the Year Without a Summer (1816).
+  - Earthquakes and floods: the Shaanxi earthquake (1556); the Lisbon earthquake (1755); the 1931 China floods; the Tōhoku earthquake and tsunami (2011), with Fukushima.
+  - Pandemics: the Plague of Justinian (541–549).
+  - Famines and storms: the Great Irish Famine (1845–1852); the Bhola cyclone (1970).
+- **Accuracy:**
+  - Death tolls for old disasters are estimates with wide ranges. Show the range and say so.
+  - Don't claim a disaster caused a political change when it was one pressure among several. Laki and the French Revolution is a debated link.
+  - Famines are often made worse by policy (Bengal 1770, Ireland, the Great Leap Forward). Say so neutrally rather than calling them purely natural.
+
+**c. Religious Wars**
+- **Scope:** wars and conflicts driven substantially by religious differences, rivalries or religious-political ambitions, across civilizations and periods.
+- **Already in the db:**
+  - The Crusades (span) and the First Crusade.
+  - The Umayyad Conquest of Hispania.
+  - The Thirty Years' War (span and start), the Spanish Armada, the Ottoman Siege of Vienna.
+  - The Sikh Empire, the Partition of India and Pakistan (communal violence, not a war), the Six-Day War, the Bosnian War, the Islamic State caliphate.
+  - The English Civil War is only partly religious; include it with care.
+- **Missing (gap-list candidates):**
+  - Medieval: the early Muslim conquests (span); the Reconquista (span, ending with Granada, 1492); the Albigensian Crusade; the Hussite Wars.
+  - Reformation era: the French Wars of Religion (1562–1598), with the St Bartholomew's Day massacre (1572); the Eighty Years' War (religion was one cause).
+  - Modern: the Taiping Rebellion (1850–1864); the Troubles in Northern Ireland (1968–1998, mainly ethno-national with a religious dimension).
+- **Accuracy:**
+  - Few wars are purely religious. Each stop says what part religion played next to politics, land and power, and marks contested readings as contested.
+  - Name the sides neutrally, with no religious claims stated as fact.
+  - Current conflicts (Israel–Palestine, IS) are described by their events, not judged.
+  - The journey's intro says that "religious war" is a label historians debate.
+
 ---
 
 ## Later (unordered)
