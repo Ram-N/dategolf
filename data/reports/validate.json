@@ -1,7 +1,7 @@
 {
   "counts": {
     "events": 521,
-    "time_spans": 196,
+    "time_spans": 201,
     "eras": 5,
     "datelinks_keys": 28,
     "datelinks_groups": 91,
@@ -9,8 +9,8 @@
     "milestones": 16,
     "daily_challenge_dates": 366,
     "csv_rows": 310,
-    "significance_reviewed": 269,
-    "significance_proposed": 31
+    "significance_reviewed": 279,
+    "significance_proposed": 26
   },
   "checks": [
     {
@@ -160,8 +160,45 @@
     {
       "severity": "warning",
       "check": "Link touches a proposed (unpublished) entity",
-      "count": 0,
-      "rows": []
+      "count": 9,
+      "rows": [
+        [
+          542,
+          "birth-of-jesus began jesus-of-nazareth"
+        ],
+        [
+          545,
+          "birth-of-shivaji began shivaji"
+        ],
+        [
+          543,
+          "crucifixion-of-jesus ended jesus-of-nazareth"
+        ],
+        [
+          547,
+          "death-of-shivaji ended shivaji"
+        ],
+        [
+          544,
+          "guru-nanak-born began guru-nanak"
+        ],
+        [
+          548,
+          "ramanujan-born began srinivasa-ramanujan"
+        ],
+        [
+          541,
+          "renaissance-shakespeare part_of william-shakespeare"
+        ],
+        [
+          540,
+          "shakespeare-born began william-shakespeare"
+        ],
+        [
+          546,
+          "shivaji-crowned-chhatrapati part_of shivaji"
+        ]
+      ]
     },
     {
       "severity": "warning",
@@ -406,13 +443,8 @@
     {
       "severity": "warning",
       "check": "Approximate event with no range (set-event-date --display): students see \"c.\" with nothing to explain it",
-      "count": 1,
-      "rows": [
-        [
-          "gutenberg-printing-press",
-          "1440 · Gutenberg Develops His Printing Press"
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "warning",
@@ -454,8 +486,45 @@
     {
       "severity": "review",
       "check": "Links awaiting review (dashboard Review → Links, or approve-links / reject-links)",
-      "count": 0,
-      "rows": []
+      "count": 9,
+      "rows": [
+        [
+          540,
+          "shakespeare-born began william-shakespeare — Shakespeare was born in Stratford-upon-Avon."
+        ],
+        [
+          541,
+          "renaissance-shakespeare part_of william-shakespeare — Hamlet is among the plays he wrote for the Lord Chamberlain's Men."
+        ],
+        [
+          542,
+          "birth-of-jesus began jesus-of-nazareth — Jesus was born in Judea under Herod the Great, probably c. 6–4 BCE."
+        ],
+        [
+          543,
+          "crucifixion-of-jesus ended jesus-of-nazareth — Jesus was crucified in Jerusalem on the orders of Pontius Pilate."
+        ],
+        [
+          544,
+          "guru-nanak-born began guru-nanak — Nanak was born at Talwandi in the Punjab, now Nankana Sahib."
+        ],
+        [
+          545,
+          "birth-of-shivaji began shivaji — Shivaji was born at the hill fort of Shivneri."
+        ],
+        [
+          546,
+          "shivaji-crowned-chhatrapati part_of shivaji — His coronation at Raigad formally made his kingdom independent."
+        ],
+        [
+          547,
+          "death-of-shivaji ended shivaji — Shivaji died at Raigad, leaving the kingdom to his son Sambhaji."
+        ],
+        [
+          548,
+          "ramanujan-born began srinivasa-ramanujan — Ramanujan was born in Erode, in present-day Tamil Nadu."
+        ]
+      ]
     },
     {
       "severity": "warning",
@@ -508,7 +577,7 @@
     {
       "severity": "review",
       "check": "Missing events and spans to decide (dashboard Review → Missing)",
-      "count": 9,
+      "count": 4,
       "rows": [
         [
           149,
@@ -525,26 +594,6 @@
         [
           155,
           "event · Jamestown Founded (1607) · wanted"
-        ],
-        [
-          160,
-          "span · Jesus of Nazareth (-4) · open"
-        ],
-        [
-          161,
-          "span · Guru Nanak (1469) · open"
-        ],
-        [
-          159,
-          "span · William Shakespeare (1564) · open"
-        ],
-        [
-          162,
-          "span · Shivaji (1630) · open"
-        ],
-        [
-          163,
-          "span · Srinivasa Ramanujan (1887) · open"
         ]
       ]
     },
@@ -557,8 +606,29 @@
     {
       "severity": "review",
       "check": "Country tags awaiting review (manage.py approve-countries)",
-      "count": 0,
-      "rows": []
+      "count": 5,
+      "rows": [
+        [
+          "guru-nanak",
+          "high"
+        ],
+        [
+          "jesus-of-nazareth",
+          "high"
+        ],
+        [
+          "shivaji",
+          "high"
+        ],
+        [
+          "srinivasa-ramanujan",
+          "high"
+        ],
+        [
+          "william-shakespeare",
+          "high"
+        ]
+      ]
     },
     {
       "severity": "info",
@@ -567,11 +637,11 @@
       "rows": [
         [
           "Europe",
-          "europe · 204 records"
+          "europe · 205 records"
         ],
         [
           "South Asia",
-          "south-asia · 153 records"
+          "south-asia · 156 records"
         ],
         [
           "East Asia",
@@ -583,7 +653,7 @@
         ],
         [
           "Middle East",
-          "middle-east · 65 records"
+          "middle-east · 66 records"
         ],
         [
           "Africa",
@@ -697,7 +767,7 @@
         ],
         [
           "time_spans",
-          "98 at import -> 196 now"
+          "98 at import -> 201 now"
         ],
         [
           "datelinks_keys",

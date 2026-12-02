@@ -217,6 +217,7 @@
     "region": "East Asia",
     "importance": 8,
     "kind": "state",
+    "significance": "Gave China the idea of the Mandate of Heaven, by which a ruler holds power only while governing justly, used to explain changes of dynasty ever after. Its last centuries produced Confucius, Laozi and the Hundred Schools of Thought, the foundations of Chinese philosophy.",
     "approximate": true,
     "dateDisplay": "c. 1046–256 BCE; the start is disputed (1122–1027 BCE), the end is fixed"
   },
@@ -506,7 +507,8 @@
     ],
     "region": "Europe",
     "importance": 8,
-    "kind": "period"
+    "kind": "period",
+    "significance": "Brought down the Persian Achaemenid Empire and carried Greek armies to the edge of India. The Greek-ruled kingdoms that followed founded cities across the region and made Greek the common language of the eastern Mediterranean for nearly a thousand years."
   },
   {
     "id": "maurya-empire",
@@ -583,7 +585,8 @@
     ],
     "region": "Europe",
     "importance": 7,
-    "kind": "period"
+    "kind": "period",
+    "significance": "Made Rome the master of the western Mediterranean and gave it its first overseas provinces: Sicily, Sardinia, Spain and Africa. Fighting Carthage built Rome's navy and army, and the wealth and slaves from conquest strained the Republic's politics."
   },
   {
     "id": "first-punic-war",
@@ -1012,6 +1015,7 @@
     "region": "Middle East",
     "importance": 8,
     "kind": "period",
+    "significance": "Scholars in Baghdad, Cairo, Córdoba and elsewhere translated Greek, Persian and Indian works and added their own advances in algebra, astronomy, optics and medicine. Many of these works later reached Europe in Latin translation; the words algebra and algorithm come from this period.",
     "current": true
   },
   {
@@ -1781,6 +1785,7 @@
     "region": "Global",
     "importance": 8,
     "kind": "period",
+    "significance": "Connected the world's oceans, from Portugal's sea route to India to the first voyage around the world. It founded European empires in the Americas and trading posts in Africa and Asia, began global trade networks, and led to conquest, epidemics and the Atlantic slave trade.",
     "current": true
   },
   {

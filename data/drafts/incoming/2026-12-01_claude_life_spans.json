@@ -1,0 +1,75 @@
+{
+  "origin": "ai_drafted:claude-opus-5-5",
+  "about": "Five people's lives (gap list 159-163) that the births-as-births rule needs: Shakespeare, Jesus of Nazareth, Guru Nanak, Shivaji, Srinivasa Ramanujan.",
+  "events": [],
+  "spans": [
+    {
+      "id": "william-shakespeare", "kind": "period", "name": "William Shakespeare",
+      "start_year": 1564, "end_year": 1616, "approximate": false,
+      "region": "Europe", "categories": ["Arts", "Culture"],
+      "description": "The English playwright and poet from Stratford-upon-Avon who wrote about thirty-nine plays, among them Hamlet, Macbeth and King Lear, and 154 sonnets, mostly for the London company the Lord Chamberlain's Men, later the King's Men.",
+      "importance": 7, "countries": ["GB"], "source": "https://en.wikipedia.org/wiki/William_Shakespeare",
+      "significance": "His plays have been translated into every major language and are performed more than any other playwright's, shaping drama, literature and schooling worldwide. Many phrases from them entered everyday English, though claims that he coined thousands of words are exaggerated.",
+      "person": true, "role": "Playwright and poet",
+      "note": "Baptised 26 April 1564 (birth traditionally 23 April); died 23 April 1616. Play count varies (37 to 39) with collaborations. Importance 7, like Marie Curie; the birth event is now 3.",
+      "fills_missing": 159
+    },
+    {
+      "id": "jesus-of-nazareth", "kind": "period", "name": "Jesus of Nazareth",
+      "start_year": -4, "end_year": 30, "approximate": true,
+      "date_display": "c. 6–4 BCE to c. 30–33 CE",
+      "region": "Middle East", "categories": ["Religion"],
+      "description": "A Jewish preacher from Galilee whose teaching and healing drew followers in Roman-ruled Judea; he was crucified in Jerusalem under the governor Pontius Pilate. Christians regard him as the Messiah and Son of God; most historians accept that he lived, though the details rest on Gospels written decades later.",
+      "importance": 9, "countries": ["IL", "PS"], "source": "https://en.wikipedia.org/wiki/Jesus",
+      "significance": "His followers founded Christianity, which spread through the Roman Empire and became the world's largest religion, with more than two billion adherents. Christian belief has shaped law, art, music, the calendar and moral ideas across much of the world for two thousand years.",
+      "person": true, "role": "Preacher; central figure of Christianity",
+      "note": "Dates match the birth (c. 6–4 BCE) and crucifixion (c. 30–33 CE) events. Importance 9, the same as Muhammad's life; the birth event stays 5 until Ram decides, the crucifixion is 6.",
+      "fills_missing": 160
+    },
+    {
+      "id": "guru-nanak", "kind": "period", "name": "Guru Nanak",
+      "start_year": 1469, "end_year": 1539, "approximate": false,
+      "region": "South Asia", "categories": ["Religion", "Philosophy"],
+      "description": "The founder of Sikhism and first of the ten Sikh Gurus, born in the Punjab. He travelled widely, taught devotion to one God, the equality of all people and honest work, and settled the first Sikh community at Kartarpur.",
+      "importance": 6, "countries": ["PK", "IN"], "source": "https://en.wikipedia.org/wiki/Guru_Nanak",
+      "significance": "The faith he founded, carried on by nine later Gurus and the Guru Granth Sahib, became a major community of the Punjab and today has about 25 to 30 million followers worldwide. His teaching of equality is honoured in the langar, a free kitchen open to all.",
+      "person": true, "role": "Founder of Sikhism",
+      "note": "Born 1469 at Talwandi (now Nankana Sahib, Pakistan); died 1539 at Kartarpur (Pakistan). Sikhs traditionally celebrate his birth in the month of Kartik. Importance 6, above Mahavira (5) for Sikhism's larger following.",
+      "fills_missing": 161
+    },
+    {
+      "id": "shivaji", "kind": "period", "name": "Shivaji",
+      "start_year": 1630, "end_year": 1680, "approximate": false,
+      "region": "South Asia", "categories": ["Politics", "War"],
+      "description": "The Maratha leader who carved out an independent kingdom in western India from the Bijapur Sultanate and the Mughal Empire, relying on hill forts and fast-moving warfare, and was crowned Chhatrapati in 1674.",
+      "importance": 5, "countries": ["IN"], "source": "https://en.wikipedia.org/wiki/Shivaji",
+      "significance": "The Maratha state he founded grew after his death into the Maratha Empire, for part of the eighteenth century the leading power in much of India, weakening the Mughals. In Maharashtra he is a central figure of regional identity, and his forts and navy are still celebrated.",
+      "person": true, "role": "Founder of the Maratha kingdom",
+      "note": "Birth 19 February 1630 (the date the Maharashtra government uses; some sources give 1627), matching the birth event. Importance 5: regional, one below Akbar (6).",
+      "fills_missing": 162
+    },
+    {
+      "id": "srinivasa-ramanujan", "kind": "period", "name": "Srinivasa Ramanujan",
+      "start_year": 1887, "end_year": 1920, "approximate": false,
+      "region": "South Asia", "categories": ["Science"],
+      "description": "A largely self-taught mathematician from Tamil Nadu who, after writing to G. H. Hardy, worked at Cambridge and produced nearly four thousand results in number theory, infinite series and continued fractions before his early death.",
+      "importance": 5, "countries": ["IN", "GB"], "source": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+      "significance": "His notebooks opened new lines in number theory, partitions and modular forms that mathematicians are still proving and using, some of them later in physics. He became a lasting symbol of unrecognised talent, and his birthday is India's National Mathematics Day.",
+      "person": true, "role": "Mathematician",
+      "note": "At Cambridge 1914-1919; elected Fellow of the Royal Society 1918. Importance 5: deep but specialist influence, below Newton (8) and Curie (7).",
+      "fills_missing": 163
+    }
+  ],
+  "links": [
+    {"source": "shakespeare-born", "type": "began", "target": "william-shakespeare", "why": "Shakespeare was born in Stratford-upon-Avon.", "confidence": "high"},
+    {"source": "renaissance-shakespeare", "type": "part_of", "target": "william-shakespeare", "why": "Hamlet is among the plays he wrote for the Lord Chamberlain's Men.", "confidence": "high"},
+    {"source": "birth-of-jesus", "type": "began", "target": "jesus-of-nazareth", "why": "Jesus was born in Judea under Herod the Great, probably c. 6–4 BCE.", "confidence": "high"},
+    {"source": "crucifixion-of-jesus", "type": "ended", "target": "jesus-of-nazareth", "why": "Jesus was crucified in Jerusalem on the orders of Pontius Pilate.", "confidence": "high"},
+    {"source": "guru-nanak-born", "type": "began", "target": "guru-nanak", "why": "Nanak was born at Talwandi in the Punjab, now Nankana Sahib.", "confidence": "high"},
+    {"source": "birth-of-shivaji", "type": "began", "target": "shivaji", "why": "Shivaji was born at the hill fort of Shivneri.", "confidence": "high"},
+    {"source": "shivaji-crowned-chhatrapati", "type": "part_of", "target": "shivaji", "why": "His coronation at Raigad formally made his kingdom independent.", "confidence": "high"},
+    {"source": "death-of-shivaji", "type": "ended", "target": "shivaji", "why": "Shivaji died at Raigad, leaving the kingdom to his son Sambhaji.", "confidence": "high"},
+    {"source": "ramanujan-born", "type": "began", "target": "srinivasa-ramanujan", "why": "Ramanujan was born in Erode, in present-day Tamil Nadu.", "confidence": "high"}
+  ],
+  "significance": []
+}

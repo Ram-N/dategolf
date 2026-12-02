@@ -42,6 +42,7 @@
     "description": "The Sumerians of ancient Mesopotamia develop cuneiform, one of the world's earliest writing systems, initially used for recording trade transactions on clay tablets. This invention enables the transmission of complex knowledge, law, and literature across generations and marks the beginning of recorded history.",
     "difficulty": "easy",
     "importance": 7,
+    "significance": "Cuneiform stayed in use for about three thousand years and was adapted for other languages, among them Akkadian, Hittite and Old Persian. It recorded the laws, letters and literature of the ancient Near East, including Hammurabi's laws and the Epic of Gilgamesh.",
     "approximate": true,
     "dateDisplay": "c. 3400–3100 BCE"
   },
@@ -984,7 +985,8 @@
     ],
     "description": "Rome and the North African city-state of Carthage fight three devastating wars over more than a century for dominance of the western Mediterranean. The wars culminate in the complete destruction of Carthage and establish Rome as the unchallenged master of the Mediterranean world.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 4,
+    "significance": "Made Rome the master of the western Mediterranean and gave it its first overseas provinces: Sicily, Sardinia, Spain and Africa. Fighting Carthage built Rome's navy and army, and the wealth and slaves from conquest strained the Republic's politics."
   },
   {
     "id": "kalinga-war",
@@ -2481,7 +2483,8 @@
     ],
     "description": "Pope Urban II calls for a Christian military campaign to recapture Jerusalem from Muslim rule, launching the First Crusade. Armies of knights and peasants march across Europe and the Middle East, culminating in the brutal conquest of Jerusalem, and initiating two centuries of crusading warfare.",
     "difficulty": "medium",
-    "importance": 7
+    "importance": 7,
+    "significance": "Founded crusader states in the Levant that lasted almost two centuries and began a long series of crusades. It deepened hostility between Latin Christians, Muslims and Byzantines, brought massacres of Jews in the Rhineland, and expanded Italian trade with the eastern Mediterranean."
   },
   {
     "id": "invention-of-compass",
@@ -3257,7 +3260,8 @@
     "difficulty": "easy",
     "importance": 8,
     "significance": "Printing spread to more than two hundred European towns by 1500, making books far cheaper and texts more uniform. It helped Protestant ideas spread quickly, made it easier to share scientific results, and encouraged literacy and standard written languages. Movable type had existed earlier in China and Korea.",
-    "approximate": true
+    "approximate": true,
+    "dateDisplay": "c. 1439–1450 (experiments in Strasbourg c. 1439; printing in Mainz by c. 1450)"
   },
   {
     "id": "aztec-empire-peak",
@@ -3395,7 +3399,8 @@
     ],
     "description": "Christopher Columbus, sailing under Spanish patronage, lands in the Bahamas, initiating sustained contact between Europe and the Americas. His voyages begin the Columbian Exchange, a massive transfer of plants, animals, diseases, and cultures that permanently transforms both hemispheres.",
     "difficulty": "easy",
-    "importance": 8
+    "importance": 8,
+    "significance": "Started lasting European colonisation of the Americas, first by Spain and then by Portugal, Britain, France and the Netherlands. It led to the conquest of Indigenous peoples, an Atlantic economy built on enslaved African labour, and the rise of Europe's Atlantic powers."
   },
   {
     "id": "babur-ruler-of-ferghana",

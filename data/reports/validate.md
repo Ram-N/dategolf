@@ -26,7 +26,7 @@
 | error | Contradictory links (A→B and B→A of the same one-way type) | pass |
 | error | Symmetric link not stored in id order | pass |
 | warning | DateLinks 'Year of' label doesn't match the event's year (rename-memory-aid-group) | pass |
-| warning | Link touches a proposed (unpublished) entity | pass |
+| warning | Link touches a proposed (unpublished) entity | 9 |
 | warning | Time spans with the same normalised name | pass |
 | warning | Event names that differ only in case or spacing | pass |
 | warning | Event with no aliases (search falls back to name only) | pass |
@@ -36,12 +36,12 @@
 | review | Proposed events awaiting approval (not exported; manage.py approve <id>) | pass |
 | review | CSV rows triaged as duplicate / not recommended (incl. date conflicts) | 39 |
 | info | DateFlow-only events (excluded from DatePick and DateGolf) | 7 |
-| warning | Approximate event with no range (set-event-date --display): students see "c." with nothing to explain it | 1 |
+| warning | Approximate event with no range (set-event-date --display): students see "c." with nothing to explain it | pass |
 | warning | Event with a range but not marked approximate (the range is then not exported) | pass |
 | warning | Span with a date note but not marked approximate (the note is then not exported) | pass |
 | warning | Published event or span with no country tag | pass |
 | info | Entities with an actor but no location (e.g. events on the Moon or Mars) | 3 |
-| review | Links awaiting review (dashboard Review → Links, or approve-links / reject-links) | pass |
+| review | Links awaiting review (dashboard Review → Links, or approve-links / reject-links) | 9 |
 | warning | A span is part_of a person's life (a reign is its own span; only events go inside a life) | pass |
 | review | Life-cycle phases awaiting approval (not exported; dashboard Review → Life cycles) | pass |
 | warning | Life-cycle phases no longer cover their span (its years changed): fix with remove-phases + load-phases | pass |
@@ -50,9 +50,9 @@
 | review | Event → state ties awaiting approval (not exported; dashboard Review → States) | pass |
 | warning | Approved event → state tie not exported: its state is still proposed (approve the span) | pass |
 | review | Memory aids awaiting approval (not exported; dashboard Review → Memory aids) | pass |
-| review | Missing events and spans to decide (dashboard Review → Missing) | 9 |
+| review | Missing events and spans to decide (dashboard Review → Missing) | 4 |
 | review | Shared ids flagged for a split (Step 3a; do the split with Claude) | pass |
-| review | Country tags awaiting review (manage.py approve-countries) | pass |
+| review | Country tags awaiting review (manage.py approve-countries) | 5 |
 | info | Region labels in use, with their DateFlow lane | 13 |
 | warning | Description mentions a year near the answer (DatePick shows it before the guess) | pass |
 | warning | Alias mentions a year near the answer (DateGolf search would reveal it) | pass |
@@ -68,7 +68,7 @@
 ## Counts
 
 - events: 521
-- time_spans: 196
+- time_spans: 201
 - eras: 5
 - datelinks_keys: 28
 - datelinks_groups: 91
@@ -76,8 +76,20 @@
 - milestones: 16
 - daily_challenge_dates: 366
 - csv_rows: 310
-- significance_reviewed: 269
-- significance_proposed: 31
+- significance_reviewed: 279
+- significance_proposed: 26
+
+## [warning] Link touches a proposed (unpublished) entity
+
+- `542` — birth-of-jesus began jesus-of-nazareth
+- `545` — birth-of-shivaji began shivaji
+- `543` — crucifixion-of-jesus ended jesus-of-nazareth
+- `547` — death-of-shivaji ended shivaji
+- `544` — guru-nanak-born began guru-nanak
+- `548` — ramanujan-born began srinivasa-ramanujan
+- `541` — renaissance-shakespeare part_of william-shakespeare
+- `540` — shakespeare-born began william-shakespeare
+- `546` — shivaji-crowned-chhatrapati part_of shivaji
 
 ## [review] CSV rows triaged as duplicate / not recommended (incl. date conflicts)
 
@@ -131,15 +143,23 @@
 - `stonehenge-sarsen-circle-raised` — -2500 · Stonehenge's Sarsen Circle Raised — Sarsen phase c. 2600–2400 BCE; no single year
 - `polynesians-reach-rapa-nui` — 1200 · Polynesians Reach Rapa Nui — Radiocarbon range c. 1150–1250; no single year
 
-## [warning] Approximate event with no range (set-event-date --display): students see "c." with nothing to explain it
-
-- `gutenberg-printing-press` — 1440 · Gutenberg Develops His Printing Press
-
 ## [info] Entities with an actor but no location (e.g. events on the Moon or Mars)
 
 - `apollo-soyuz-test-project` — actors only
 - `moon-landing` — actors only
 - `viking-1-mars` — actors only
+
+## [review] Links awaiting review (dashboard Review → Links, or approve-links / reject-links)
+
+- `540` — shakespeare-born began william-shakespeare — Shakespeare was born in Stratford-upon-Avon.
+- `541` — renaissance-shakespeare part_of william-shakespeare — Hamlet is among the plays he wrote for the Lord Chamberlain's Men.
+- `542` — birth-of-jesus began jesus-of-nazareth — Jesus was born in Judea under Herod the Great, probably c. 6–4 BCE.
+- `543` — crucifixion-of-jesus ended jesus-of-nazareth — Jesus was crucified in Jerusalem on the orders of Pontius Pilate.
+- `544` — guru-nanak-born began guru-nanak — Nanak was born at Talwandi in the Punjab, now Nankana Sahib.
+- `545` — birth-of-shivaji began shivaji — Shivaji was born at the hill fort of Shivneri.
+- `546` — shivaji-crowned-chhatrapati part_of shivaji — His coronation at Raigad formally made his kingdom independent.
+- `547` — death-of-shivaji ended shivaji — Shivaji died at Raigad, leaving the kingdom to his son Sambhaji.
+- `548` — ramanujan-born began srinivasa-ramanujan — Ramanujan was born in Erode, in present-day Tamil Nadu.
 
 ## [review] Missing events and spans to decide (dashboard Review → Missing)
 
@@ -147,19 +167,22 @@
 - `148` — event · Fall of Nineveh (-612) · wanted
 - `154` — span · Hellenistic Kingdoms (-323) · wanted
 - `155` — event · Jamestown Founded (1607) · wanted
-- `160` — span · Jesus of Nazareth (-4) · open
-- `161` — span · Guru Nanak (1469) · open
-- `159` — span · William Shakespeare (1564) · open
-- `162` — span · Shivaji (1630) · open
-- `163` — span · Srinivasa Ramanujan (1887) · open
+
+## [review] Country tags awaiting review (manage.py approve-countries)
+
+- `guru-nanak` — high
+- `jesus-of-nazareth` — high
+- `shivaji` — high
+- `srinivasa-ramanujan` — high
+- `william-shakespeare` — high
 
 ## [info] Region labels in use, with their DateFlow lane
 
-- `Europe` — europe · 204 records
-- `South Asia` — south-asia · 153 records
+- `Europe` — europe · 205 records
+- `South Asia` — south-asia · 156 records
 - `East Asia` — east-asia · 76 records
 - `North America` — americas · 75 records
-- `Middle East` — middle-east · 65 records
+- `Middle East` — middle-east · 66 records
 - `Africa` — africa · 58 records
 - `Global` — global · 41 records
 - `Southeast Asia` — east-asia · 21 records
@@ -178,7 +201,7 @@
 ## [info] Counts changed since the legacy import
 
 - `events` — 343 at import -> 521 now
-- `time_spans` — 98 at import -> 196 now
+- `time_spans` — 98 at import -> 201 now
 - `datelinks_keys` — 26 at import -> 28 now
 - `datelinks_groups` — 83 at import -> 91 now
 - `datelinks_items` — 198 at import -> 218 now
