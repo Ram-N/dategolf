@@ -1,0 +1,348 @@
+{
+ "found_while": "2026-12-01: planning three curated journeys (doc 18 item 7): slavery, catastrophes, religious wars",
+ "items": [
+  {
+   "kind": "span",
+   "name": "Slavery in Ancient Greece and Rome",
+   "year": -800,
+   "approximate": true,
+   "region": "Europe",
+   "why": "Chattel slavery was basic to Greek and Roman economies; a span for the ancient stop of the slavery journey. Dates are a rough frame (archaic Greece to the end of the Western Empire), to settle at drafting.",
+   "related_ids": [
+    "roman-republic",
+    "roman-empire"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Rome",
+   "end_year": 500
+  },
+  {
+   "kind": "span",
+   "name": "Spartacus's Revolt",
+   "year": -73,
+   "approximate": false,
+   "region": "Europe",
+   "why": "The Third Servile War, the largest slave revolt against Rome; resistance is part of slavery's history.",
+   "related_ids": [
+    "roman-republic"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Third_Servile_War",
+   "end_year": -71
+  },
+  {
+   "kind": "span",
+   "name": "Trans-Saharan Slave Trade",
+   "year": 650,
+   "approximate": true,
+   "region": "Africa",
+   "why": "Centuries of slave trading across the Sahara to North Africa and the Middle East; both ends are approximate.",
+   "related_ids": [
+    "mali-empire"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Trans-Saharan_slave_trade",
+   "end_year": 1900
+  },
+  {
+   "kind": "span",
+   "name": "Indian Ocean Slave Trade",
+   "year": 700,
+   "approximate": true,
+   "region": "Africa",
+   "why": "Slave trading from East Africa to Arabia, Persia and India; it began earlier, so the dates are a frame to settle at drafting.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Indian_Ocean_slave_trade",
+   "end_year": 1900
+  },
+  {
+   "kind": "span",
+   "name": "Zanj Rebellion",
+   "year": 869,
+   "approximate": false,
+   "region": "Middle East",
+   "why": "A major revolt of enslaved East Africans and others in southern Iraq against the Abbasids.",
+   "related_ids": [
+    "abbasid-caliphate"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Zanj_Rebellion",
+   "end_year": 883
+  },
+  {
+   "kind": "event",
+   "name": "Britain Abolishes Slavery in Its Colonies",
+   "year": 1833,
+   "approximate": false,
+   "region": "Europe",
+   "why": "The Slavery Abolition Act ended slavery in most of the British Empire (effective 1834); the db has only the 1807 trade ban.",
+   "related_ids": [
+    "abolition-slavery-britain"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+  },
+  {
+   "kind": "event",
+   "name": "Russia Emancipates the Serfs",
+   "year": 1861,
+   "approximate": false,
+   "region": "Europe",
+   "why": "Alexander II's emancipation reform freed some 23 million privately held serfs; serfdom as a distinct form of unfree labour.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861"
+  },
+  {
+   "kind": "event",
+   "name": "Brazil Abolishes Slavery",
+   "year": 1888,
+   "approximate": false,
+   "region": "South America",
+   "why": "The Golden Law (Lei Áurea) ended slavery in Brazil, the last country in the Americas to do so.",
+   "related_ids": [
+    "atlantic-slave-trade"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lei_%C3%81urea"
+  },
+  {
+   "kind": "event",
+   "name": "League of Nations Slavery Convention",
+   "year": 1926,
+   "approximate": false,
+   "region": "Global",
+   "why": "The first international treaty committing states to suppress slavery and the slave trade.",
+   "related_ids": [
+    "league-of-nations-founded"
+   ],
+   "url": "https://en.wikipedia.org/wiki/1926_Slavery_Convention"
+  },
+  {
+   "kind": "event",
+   "name": "Mauritania Abolishes Slavery",
+   "year": 1981,
+   "approximate": false,
+   "region": "Africa",
+   "why": "The last country to abolish slavery formally (criminalised only in 2007); a stop on slavery's continuing history.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_Mauritania"
+  },
+  {
+   "kind": "event",
+   "name": "Thera Eruption",
+   "year": -1600,
+   "approximate": true,
+   "region": "Europe",
+   "why": "The Minoan eruption of Santorini, one of the largest of the Holocene; its date is debated (radiocarbon c. 1600 BCE, archaeology later).",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Minoan_eruption"
+  },
+  {
+   "kind": "span",
+   "name": "Plague of Justinian",
+   "year": 541,
+   "approximate": false,
+   "region": "Europe",
+   "why": "The first recorded plague pandemic, across the Byzantine Empire and Mediterranean (outbreaks recurred to c. 750).",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Plague_of_Justinian",
+   "end_year": 549
+  },
+  {
+   "kind": "event",
+   "name": "Shaanxi Earthquake",
+   "year": 1556,
+   "approximate": false,
+   "region": "East Asia",
+   "why": "The deadliest recorded earthquake (an estimated 830,000 dead), many in cave dwellings.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake"
+  },
+  {
+   "kind": "event",
+   "name": "Lisbon Earthquake",
+   "year": 1755,
+   "approximate": false,
+   "region": "Europe",
+   "why": "Earthquake, tsunami and fire destroyed Lisbon and shook Enlightenment thought about providence.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+  },
+  {
+   "kind": "span",
+   "name": "Laki Eruption",
+   "year": 1783,
+   "approximate": false,
+   "region": "Europe",
+   "why": "The Icelandic fissure eruption whose gases caused famine in Iceland and a deadly haze and hard winter across Europe.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Laki",
+   "end_year": 1784
+  },
+  {
+   "kind": "event",
+   "name": "Mount Tambora Erupts",
+   "year": 1815,
+   "approximate": false,
+   "region": "Southeast Asia",
+   "why": "The largest eruption in recorded history; it killed tens of thousands in Indonesia and cooled the world's climate.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
+  },
+  {
+   "kind": "event",
+   "name": "The Year Without a Summer",
+   "year": 1816,
+   "approximate": false,
+   "region": "Global",
+   "why": "Crop failures and famine across the Northern Hemisphere after Tambora.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+  },
+  {
+   "kind": "span",
+   "name": "Great Irish Famine",
+   "year": 1845,
+   "approximate": false,
+   "region": "Europe",
+   "why": "Potato blight and British policy led to about a million deaths and a million emigrants.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+   "end_year": 1852
+  },
+  {
+   "kind": "event",
+   "name": "China Floods",
+   "year": 1931,
+   "approximate": false,
+   "region": "East Asia",
+   "why": "Floods on the Yangtze, Huai and Yellow rivers, among the deadliest natural disasters recorded; death estimates vary widely.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/1931_China_floods"
+  },
+  {
+   "kind": "event",
+   "name": "Bhola Cyclone",
+   "year": 1970,
+   "approximate": false,
+   "region": "South Asia",
+   "why": "The deadliest tropical cyclone recorded; the government's response fed the crisis leading to Bangladesh's independence.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone"
+  },
+  {
+   "kind": "event",
+   "name": "Tōhoku Earthquake and Tsunami",
+   "year": 2011,
+   "approximate": false,
+   "region": "East Asia",
+   "why": "The earthquake and tsunami in Japan, with the Fukushima nuclear disaster.",
+   "related_ids": [
+    "chernobyl-disaster"
+   ],
+   "url": "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami"
+  },
+  {
+   "kind": "span",
+   "name": "Early Muslim Conquests",
+   "year": 622,
+   "approximate": false,
+   "region": "Middle East",
+   "why": "The expansion from Arabia across the Middle East, North Africa and Iberia, a context span for the religious wars journey.",
+   "related_ids": [
+    "rashidun-caliphate"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Early_Muslim_conquests",
+   "end_year": 750
+  },
+  {
+   "kind": "span",
+   "name": "Reconquista",
+   "year": 718,
+   "approximate": true,
+   "region": "Europe",
+   "why": "The centuries of Christian conquest of Muslim Iberia, ending with Granada in 1492; the start date is conventional (Covadonga, traditionally 718 or 722).",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Reconquista",
+   "end_year": 1492
+  },
+  {
+   "kind": "span",
+   "name": "Albigensian Crusade",
+   "year": 1209,
+   "approximate": false,
+   "region": "Europe",
+   "why": "A crusade against the Cathars in southern France.",
+   "related_ids": [
+    "crusades"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Albigensian_Crusade",
+   "end_year": 1229
+  },
+  {
+   "kind": "span",
+   "name": "Hussite Wars",
+   "year": 1419,
+   "approximate": false,
+   "region": "Europe",
+   "why": "Wars between the Hussites of Bohemia and Catholic crusades.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/Hussite_Wars",
+   "end_year": 1434
+  },
+  {
+   "kind": "span",
+   "name": "French Wars of Religion",
+   "year": 1562,
+   "approximate": false,
+   "region": "Europe",
+   "why": "Civil wars between Catholics and Huguenots, ending with the Edict of Nantes.",
+   "related_ids": [
+    "protestant-reformation"
+   ],
+   "url": "https://en.wikipedia.org/wiki/French_Wars_of_Religion",
+   "end_year": 1598
+  },
+  {
+   "kind": "event",
+   "name": "St Bartholomew's Day Massacre",
+   "year": 1572,
+   "approximate": false,
+   "region": "Europe",
+   "why": "The killing of thousands of Huguenots in Paris and other cities.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre"
+  },
+  {
+   "kind": "span",
+   "name": "Eighty Years' War",
+   "year": 1568,
+   "approximate": false,
+   "region": "Europe",
+   "why": "The Dutch revolt against Spain, in which religion was one cause among several.",
+   "related_ids": [
+    "thirty-years-war"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Eighty_Years%27_War",
+   "end_year": 1648
+  },
+  {
+   "kind": "span",
+   "name": "Taiping Rebellion",
+   "year": 1850,
+   "approximate": false,
+   "region": "East Asia",
+   "why": "A civil war led by a self-proclaimed brother of Jesus against the Qing; among the deadliest wars of the century.",
+   "related_ids": [
+    "qing-dynasty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+   "end_year": 1864
+  },
+  {
+   "kind": "span",
+   "name": "The Troubles",
+   "year": 1968,
+   "approximate": false,
+   "region": "Europe",
+   "why": "The conflict in Northern Ireland, mainly ethno-national with a religious dimension, ended by the Good Friday Agreement.",
+   "related_ids": [],
+   "url": "https://en.wikipedia.org/wiki/The_Troubles",
+   "end_year": 1998
+  }
+ ]
+}

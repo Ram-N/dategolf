@@ -50,7 +50,7 @@
 | review | Event → state ties awaiting approval (not exported; dashboard Review → States) | pass |
 | warning | Approved event → state tie not exported: its state is still proposed (approve the span) | pass |
 | review | Memory aids awaiting approval (not exported; dashboard Review → Memory aids) | pass |
-| review | Missing events and spans to decide (dashboard Review → Missing) | 4 |
+| review | Missing events and spans to decide (dashboard Review → Missing) | 34 |
 | review | Shared ids flagged for a split (Step 3a; do the split with Claude) | pass |
 | review | Country tags awaiting review (manage.py approve-countries) | pass |
 | info | Region labels in use, with their DateFlow lane | 13 |
@@ -139,10 +139,40 @@
 
 ## [review] Missing events and spans to decide (dashboard Review → Missing)
 
+- `174` — event · Thera Eruption (-1600) · wanted
 - `149` — event · Egyptian–Hittite Peace Treaty (-1259) · wanted
+- `164` — span · Slavery in Ancient Greece and Rome (-800) · wanted
 - `148` — event · Fall of Nineveh (-612) · wanted
 - `154` — span · Hellenistic Kingdoms (-323) · wanted
+- `165` — span · Spartacus's Revolt (-73) · wanted
+- `175` — span · Plague of Justinian (541) · wanted
+- `185` — span · Early Muslim Conquests (622) · wanted
+- `166` — span · Trans-Saharan Slave Trade (650) · wanted
+- `167` — span · Indian Ocean Slave Trade (700) · wanted
+- `186` — span · Reconquista (718) · wanted
+- `168` — span · Zanj Rebellion (869) · wanted
+- `187` — span · Albigensian Crusade (1209) · wanted
+- `188` — span · Hussite Wars (1419) · wanted
+- `176` — event · Shaanxi Earthquake (1556) · wanted
+- `189` — span · French Wars of Religion (1562) · wanted
+- `191` — span · Eighty Years' War (1568) · wanted
+- `190` — event · St Bartholomew's Day Massacre (1572) · wanted
 - `155` — event · Jamestown Founded (1607) · wanted
+- `177` — event · Lisbon Earthquake (1755) · wanted
+- `178` — span · Laki Eruption (1783) · wanted
+- `179` — event · Mount Tambora Erupts (1815) · wanted
+- `180` — event · The Year Without a Summer (1816) · wanted
+- `169` — event · Britain Abolishes Slavery in Its Colonies (1833) · wanted
+- `181` — span · Great Irish Famine (1845) · wanted
+- `192` — span · Taiping Rebellion (1850) · wanted
+- `170` — event · Russia Emancipates the Serfs (1861) · wanted
+- `171` — event · Brazil Abolishes Slavery (1888) · wanted
+- `172` — event · League of Nations Slavery Convention (1926) · wanted
+- `182` — event · China Floods (1931) · wanted
+- `193` — span · The Troubles (1968) · wanted
+- `183` — event · Bhola Cyclone (1970) · wanted
+- `173` — event · Mauritania Abolishes Slavery (1981) · wanted
+- `184` — event · Tōhoku Earthquake and Tsunami (2011) · wanted
 
 ## [info] Region labels in use, with their DateFlow lane
 

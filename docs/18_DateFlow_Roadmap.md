@@ -133,7 +133,7 @@ Instead of a flat bar, an empire is drawn as a silhouette of its size over time:
 
 ### 7. Three more curated journeys (Ram, 2026-12-01)
 Ram wants three more journeys, next to the three published ones (*The Rise and Fall of Empires*, *The History of Ideas*, *How the Modern World Emerged*). Each is made the usual way:
-1. **Gap list first:** the missing items below go on the gap list (`load-missing`) for Ram to Want or Dismiss, then are drafted through doc 15 and reviewed.
+1. **Gap list first:** the missing items below went on the gap list on 2026-12-01 (#164–193, all marked wanted by Ram). They are drafted through doc 15 and reviewed.
 2. **Journey drafted:** stops and the words at each stop, loaded with `load-journeys` as proposed.
 3. **Ram reviews** the journey on the dashboard.
 
@@ -160,7 +160,7 @@ Spans are preferred as stops where a process lasted (the gradual-process rule), 
   - The Black Death and its two markers, the Great Plague of London, Spanish Flu, COVID-19.
   - Great Bengal Famine (1770), Ethiopian Famine (1984).
   - Spitak and Gujarat earthquakes, the Indian Ocean Tsunami.
-  - Smallpox's vaccine and its eradication, and Chernobyl (a human-made disaster; include it or not, Ram's call).
+  - Smallpox's vaccine and its eradication, and Chernobyl. **Disasters needn't be natural** (Ram, 2026-12-01): human-made ones like Chernobyl belong.
 - **Missing (gap-list candidates):**
   - Eruptions: the Thera (Santorini) eruption (c. 1600 BCE, date debated); the **Laki eruption in Iceland** (1783–84; famine in Iceland and a deadly haze over Europe); the **Tambora eruption** (1815) and the Year Without a Summer (1816).
   - Earthquakes and floods: the Shaanxi earthquake (1556); the Lisbon earthquake (1755); the 1931 China floods; the Tōhoku earthquake and tsunami (2011), with Fukushima.
