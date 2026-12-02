@@ -26,7 +26,7 @@
 | error | Contradictory links (A→B and B→A of the same one-way type) | pass |
 | error | Symmetric link not stored in id order | pass |
 | warning | DateLinks 'Year of' label doesn't match the event's year (rename-memory-aid-group) | pass |
-| warning | Link touches a proposed (unpublished) entity | 9 |
+| warning | Link touches a proposed (unpublished) entity | pass |
 | warning | Time spans with the same normalised name | pass |
 | warning | Event names that differ only in case or spacing | pass |
 | warning | Event with no aliases (search falls back to name only) | pass |
@@ -41,7 +41,7 @@
 | warning | Span with a date note but not marked approximate (the note is then not exported) | pass |
 | warning | Published event or span with no country tag | pass |
 | info | Entities with an actor but no location (e.g. events on the Moon or Mars) | 3 |
-| review | Links awaiting review (dashboard Review → Links, or approve-links / reject-links) | 9 |
+| review | Links awaiting review (dashboard Review → Links, or approve-links / reject-links) | pass |
 | warning | A span is part_of a person's life (a reign is its own span; only events go inside a life) | pass |
 | review | Life-cycle phases awaiting approval (not exported; dashboard Review → Life cycles) | pass |
 | warning | Life-cycle phases no longer cover their span (its years changed): fix with remove-phases + load-phases | pass |
@@ -52,7 +52,7 @@
 | review | Memory aids awaiting approval (not exported; dashboard Review → Memory aids) | pass |
 | review | Missing events and spans to decide (dashboard Review → Missing) | 4 |
 | review | Shared ids flagged for a split (Step 3a; do the split with Claude) | pass |
-| review | Country tags awaiting review (manage.py approve-countries) | 5 |
+| review | Country tags awaiting review (manage.py approve-countries) | pass |
 | info | Region labels in use, with their DateFlow lane | 13 |
 | warning | Description mentions a year near the answer (DatePick shows it before the guess) | pass |
 | warning | Alias mentions a year near the answer (DateGolf search would reveal it) | pass |
@@ -76,20 +76,8 @@
 - milestones: 16
 - daily_challenge_dates: 366
 - csv_rows: 310
-- significance_reviewed: 279
-- significance_proposed: 26
-
-## [warning] Link touches a proposed (unpublished) entity
-
-- `542` — birth-of-jesus began jesus-of-nazareth
-- `545` — birth-of-shivaji began shivaji
-- `543` — crucifixion-of-jesus ended jesus-of-nazareth
-- `547` — death-of-shivaji ended shivaji
-- `544` — guru-nanak-born began guru-nanak
-- `548` — ramanujan-born began srinivasa-ramanujan
-- `541` — renaissance-shakespeare part_of william-shakespeare
-- `540` — shakespeare-born began william-shakespeare
-- `546` — shivaji-crowned-chhatrapati part_of shivaji
+- significance_reviewed: 305
+- significance_proposed: 0
 
 ## [review] CSV rows triaged as duplicate / not recommended (incl. date conflicts)
 
@@ -149,32 +137,12 @@
 - `moon-landing` — actors only
 - `viking-1-mars` — actors only
 
-## [review] Links awaiting review (dashboard Review → Links, or approve-links / reject-links)
-
-- `540` — shakespeare-born began william-shakespeare — Shakespeare was born in Stratford-upon-Avon.
-- `541` — renaissance-shakespeare part_of william-shakespeare — Hamlet is among the plays he wrote for the Lord Chamberlain's Men.
-- `542` — birth-of-jesus began jesus-of-nazareth — Jesus was born in Judea under Herod the Great, probably c. 6–4 BCE.
-- `543` — crucifixion-of-jesus ended jesus-of-nazareth — Jesus was crucified in Jerusalem on the orders of Pontius Pilate.
-- `544` — guru-nanak-born began guru-nanak — Nanak was born at Talwandi in the Punjab, now Nankana Sahib.
-- `545` — birth-of-shivaji began shivaji — Shivaji was born at the hill fort of Shivneri.
-- `546` — shivaji-crowned-chhatrapati part_of shivaji — His coronation at Raigad formally made his kingdom independent.
-- `547` — death-of-shivaji ended shivaji — Shivaji died at Raigad, leaving the kingdom to his son Sambhaji.
-- `548` — ramanujan-born began srinivasa-ramanujan — Ramanujan was born in Erode, in present-day Tamil Nadu.
-
 ## [review] Missing events and spans to decide (dashboard Review → Missing)
 
 - `149` — event · Egyptian–Hittite Peace Treaty (-1259) · wanted
 - `148` — event · Fall of Nineveh (-612) · wanted
 - `154` — span · Hellenistic Kingdoms (-323) · wanted
 - `155` — event · Jamestown Founded (1607) · wanted
-
-## [review] Country tags awaiting review (manage.py approve-countries)
-
-- `guru-nanak` — high
-- `jesus-of-nazareth` — high
-- `shivaji` — high
-- `srinivasa-ramanujan` — high
-- `william-shakespeare` — high
 
 ## [info] Region labels in use, with their DateFlow lane
 

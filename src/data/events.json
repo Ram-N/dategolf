@@ -1143,7 +1143,8 @@
     ],
     "description": "Han dynasty emperor Wudi sends envoy Zhang Qian westward, opening sustained trade connections between China, Central Asia, and eventually the Mediterranean world. The Silk Road carries not only silk and spices but ideas, religions, technologies, and diseases across continents for centuries.",
     "difficulty": "medium",
-    "importance": 7
+    "importance": 7,
+    "significance": "Began more than a thousand years of overland exchange between China, Central Asia, Persia and the Mediterranean. Besides silk and horses, the routes carried religions and ideas: Buddhism reached China along them, and papermaking later travelled west."
   },
   {
     "id": "first-triumvirate",
@@ -1256,7 +1257,8 @@
     ],
     "description": "Octavian, nephew of Julius Caesar, receives the title Augustus from the Roman Senate, marking the beginning of the Roman Empire and the end of the Republic. His long and stable reign inaugurates the Pax Romana, two centuries of relative peace across the vast Roman world.",
     "difficulty": "medium",
-    "importance": 7
+    "importance": 7,
+    "significance": "Turned the Republic's offices into a monarchy in all but name, the system later called the Principate. Emperors went on to rule Rome for five centuries in the West, and the name Caesar survived in the titles Kaiser and Tsar."
   },
   {
     "id": "pax-romana",
@@ -1585,7 +1587,8 @@
     ],
     "description": "Emperor Constantine issues the Edict of Milan, legalizing Christianity throughout the Roman Empire and ending decades of persecution of Christians. Constantine's personal conversion and this decree set in motion the transformation of the Roman Empire into a Christian state.",
     "difficulty": "medium",
-    "importance": 7
+    "importance": 7,
+    "significance": "Ended state persecution of Christians and brought the Church imperial favour, property and protection. Within seventy years Christianity became the empire's official religion, which helped shape European law, art and politics for more than a thousand years."
   },
   {
     "id": "gupta-empire-founded",
@@ -3516,7 +3519,8 @@
     ],
     "description": "Martin Luther posts his Ninety-Five Theses on the door of a church in Wittenberg, challenging corrupt practices in the Catholic Church and igniting the Protestant Reformation. The movement permanently fractures Western Christianity, sparks religious wars, and reshapes European culture and politics.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 5,
+    "significance": "Split Western Christianity into Catholic and Protestant churches, prompting the Catholic Reformation and religious wars that ended with the Peace of Westphalia. Its stress on reading the Bible encouraged literacy and translations into everyday languages, and strengthened rulers who controlled their own churches."
   },
   {
     "id": "ottomans-conquer-egypt",
@@ -3576,7 +3580,8 @@
     ],
     "description": "Hernán Cortés leads a Spanish expedition that, with the aid of indigenous allies and devastating diseases, overthrows the Aztec Empire and its emperor Moctezuma within two years. The conquest of Mexico opens the way for Spanish colonization of the Americas and the destruction of Mesoamerican civilizations.",
     "difficulty": "medium",
-    "importance": 8
+    "importance": 8,
+    "significance": "Gave Spain the wealth and base for New Spain, the colony that governed Mexico for three centuries, and a model for later conquests such as Peru. Indigenous societies suffered epidemic collapse, though many communities, languages and traditions survived within the colony."
   },
   {
     "id": "suleiman-becomes-sultan",
@@ -5812,7 +5817,8 @@
     ],
     "description": "Charles Darwin publishes On the Origin of Species, introducing the theory of evolution by natural selection and explaining the diversity of life on Earth through common ancestry. The theory revolutionizes biology and profoundly challenges religious accounts of creation, sparking debate that continues to this day.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Made evolution by natural selection the organising idea of biology, later joined with genetics in the modern synthesis. It changed how people saw humanity's place in nature, and its ideas were also misused, as in Social Darwinism and eugenics."
   },
   {
     "id": "first-oil-well",
@@ -7021,7 +7027,8 @@
     ],
     "description": "Conflict between Chiang Kai-shek's Nationalist Party and Mao's Communist Party erupts into civil war, interrupted by Japanese invasion before resuming after World War Two. The Communist victory drives the Nationalists to Taiwan and establishes the People's Republic of China.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 5,
+    "significance": "Ended with Communist rule over mainland China and the Nationalist government on Taiwan, a division never formally settled. The rival claims of Beijing and Taipei remain a central issue in East Asian security and in China's relations with the United States."
   },
   {
     "id": "penicillin-discovered",
@@ -7312,7 +7319,8 @@
     ],
     "description": "Nazi Germany and its allies launch Operation Barbarossa, the largest invasion in history, breaking the pact between Hitler and Stalin. The Eastern Front becomes the deadliest theatre of the Second World War, and Germany's defeat there proves decisive.",
     "difficulty": "medium",
-    "importance": 7
+    "importance": 7,
+    "significance": "Opened the Eastern Front, where most German military losses of the war occurred and where the Holocaust's mass shootings began. Soviet victory there made the Soviet Union the dominant power in Eastern Europe after the war."
   },
   {
     "id": "quit-india-movement",
@@ -7443,7 +7451,8 @@
     ],
     "description": "Representatives from fifty nations sign the UN Charter in San Francisco, establishing the United Nations as the primary international organization for maintaining peace and cooperation. The UN creates a framework for international law, human rights, and collective security that shapes global governance to this day.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Replaced the failed League of Nations with a body that almost every state eventually joined. Its Security Council, agencies such as the World Health Organization, peacekeeping and the Universal Declaration of Human Rights shaped international cooperation, though great-power vetoes often limited it."
   },
   {
     "id": "end-world-war-two",
@@ -7502,7 +7511,8 @@
     ],
     "description": "Emperor Hirohito announces Japan's unconditional surrender following the atomic bombings and Soviet declaration of war, ending World War Two in the Pacific. The surrender ceremony aboard the USS Missouri in Tokyo Bay marks the beginning of the American occupation that transforms Japan into a democratic nation.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Ended the Second World War and Japanese rule in Korea, Taiwan and much of Asia. The US-led occupation that followed brought a new constitution renouncing war, land reform and democratic government, the base of Japan's postwar recovery."
   },
   {
     "id": "germany-surrenders-ve-day",
@@ -7559,7 +7569,8 @@
     ],
     "description": "India gains independence from British rule at midnight on August 15th, with Jawaharlal Nehru delivering his iconic 'Tryst with Destiny' speech. The moment ends nearly two centuries of colonial rule and creates the world's largest democracy.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Ended British rule in South Asia and encouraged independence movements across Asia and Africa. India became a parliamentary democracy under its constitution of 1950 and, under Nehru, a leader of the countries that stayed non-aligned in the Cold War."
   },
   {
     "id": "partition-india-pakistan",
@@ -7579,7 +7590,8 @@
     ],
     "description": "The Indian subcontinent is partitioned into two independent nations — India and Pakistan — along religious lines, accompanied by one of the largest mass migrations in history. An estimated one to two million people die in sectarian violence and over ten million are displaced.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Created India and Pakistan, whose eastern wing later became Bangladesh, as rival states and left the dispute over Kashmir unresolved. The violence and migration shaped the region's politics, communal relations and family memories for generations, and the two countries have since fought several wars."
   },
   {
     "id": "cold-war-begins",
@@ -7711,7 +7723,8 @@
     ],
     "description": "Mao Zedong proclaims the establishment of the People's Republic of China after the Communist Party defeats Nationalist forces in the civil war. The revolution transforms the world's most populous nation, creating a communist state that becomes a major power and reshapes global geopolitics.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Put the world's most populous country under Communist Party rule, which continues today. Under Mao it brought land reform, the Great Leap Forward famine and the Cultural Revolution; it also made China a rival to both superpowers and, later, a great power."
   },
   {
     "id": "nato-founded",
@@ -7730,7 +7743,8 @@
     ],
     "description": "The North Atlantic Treaty Organization is established by the United States, Canada, and ten Western European nations as a collective defense alliance against Soviet expansion. NATO's mutual defense commitment shapes the Cold War's military balance and remains the world's most powerful military alliance.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Bound the United States to defend Western Europe, its first peacetime military alliance outside the Americas, and prompted the Soviet-led Warsaw Pact in 1955. After the Cold War it took in former Warsaw Pact states, which remains a source of tension with Russia."
   },
   {
     "id": "indian-constitution-adopted",
@@ -8756,7 +8770,8 @@
     ],
     "description": "Deng Xiaoping consolidates power and launches sweeping economic reforms opening China to foreign investment and market forces while maintaining Communist Party political control. The reforms launch China's extraordinary economic transformation from a poor agricultural nation into the world's second-largest economy.",
     "difficulty": "medium",
-    "importance": 7
+    "importance": 7,
+    "significance": "Over the following decades lifted hundreds of millions of people out of extreme poverty, by World Bank estimates, and made China the world's main manufacturing centre. Growth came with rising inequality, environmental damage and continuing one-party rule."
   },
   {
     "id": "camp-david-accords",
@@ -8870,7 +8885,8 @@
     ],
     "description": "The World Health Organization officially declares smallpox eradicated, making it the first and to date only human infectious disease to be eliminated through a deliberate global vaccination campaign. The achievement represents one of public health's greatest triumphs and saves millions of lives annually.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Proved that a human disease could be wiped out, using vaccination and surveillance, including 'ring vaccination' around each outbreak. Its success inspired later campaigns against polio and Guinea worm, which are close to eradication but not yet finished."
   },
   {
     "id": "iran-iraq-war",
@@ -9205,7 +9221,8 @@
     ],
     "description": "The East German government opens its borders, leading jubilant crowds to tear down the Berlin Wall that has divided the city for nearly three decades. The event symbolizes the collapse of communism in Eastern Europe and leads directly to German reunification and the end of the Cold War.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Led to the reunification of Germany within a year and showed that the Soviet Union would not use force to hold Eastern Europe. The opening of the Wall remains the best-known symbol of the end of the Cold War and of a divided Europe."
   },
   {
     "id": "tiananmen-square",
@@ -9319,7 +9336,8 @@
     ],
     "description": "The Soviet Union formally dissolves into fifteen independent republics on December 25th, with Mikhail Gorbachev resigning as president. The collapse ends the Cold War and fundamentally reshapes the global political order, leaving the United States as the world's sole superpower.",
     "difficulty": "easy",
-    "importance": 7
+    "importance": 7,
+    "significance": "Created fifteen independent states, among them Russia, Ukraine and Kazakhstan, and ended the Cold War's two-superpower order. The economic collapse that followed in Russia, and disputes over borders and minorities, fed later conflicts such as the wars in Chechnya and in Ukraine."
   },
   {
     "id": "internet-invented",
@@ -9340,7 +9358,8 @@
     ],
     "description": "Tim Berners-Lee at CERN makes the World Wide Web publicly available, creating the system of linked hypertext documents that makes the internet accessible to ordinary users. The web transforms commerce, communication, entertainment, and virtually every aspect of modern civilization.",
     "difficulty": "easy",
-    "importance": 8
+    "importance": 8,
+    "significance": "Made the internet usable by ordinary people through browsers and links, and because CERN released it royalty-free it spread quickly. It made possible online shopping, search engines, social media and much of today's media and work, along with new problems of misinformation and surveillance."
   },
   {
     "id": "gulf-war",

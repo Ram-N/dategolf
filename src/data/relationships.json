@@ -3553,6 +3553,69 @@
       "target": "phoenician-alphabet-invented",
       "why": "Phoenician letters descend, through Proto-Sinaitic script, from Egyptian hieroglyphic signs.",
       "confidence": "high"
+    },
+    {
+      "source": "shakespeare-born",
+      "type": "began",
+      "target": "william-shakespeare",
+      "why": "Shakespeare was born in Stratford-upon-Avon.",
+      "confidence": "high"
+    },
+    {
+      "source": "renaissance-shakespeare",
+      "type": "part_of",
+      "target": "william-shakespeare",
+      "why": "Hamlet is among the plays he wrote for the Lord Chamberlain's Men.",
+      "confidence": "high"
+    },
+    {
+      "source": "birth-of-jesus",
+      "type": "began",
+      "target": "jesus-of-nazareth",
+      "why": "Jesus was born in Judea under Herod the Great, probably c. 6–4 BCE.",
+      "confidence": "high"
+    },
+    {
+      "source": "crucifixion-of-jesus",
+      "type": "ended",
+      "target": "jesus-of-nazareth",
+      "why": "Jesus was crucified in Jerusalem on the orders of Pontius Pilate.",
+      "confidence": "high"
+    },
+    {
+      "source": "guru-nanak-born",
+      "type": "began",
+      "target": "guru-nanak",
+      "why": "Nanak was born at Talwandi in the Punjab, now Nankana Sahib.",
+      "confidence": "high"
+    },
+    {
+      "source": "birth-of-shivaji",
+      "type": "began",
+      "target": "shivaji",
+      "why": "Shivaji was born at the hill fort of Shivneri.",
+      "confidence": "high"
+    },
+    {
+      "source": "shivaji-crowned-chhatrapati",
+      "type": "part_of",
+      "target": "shivaji",
+      "why": "His coronation at Raigad formally made his kingdom independent.",
+      "confidence": "high"
+    },
+    {
+      "source": "death-of-shivaji",
+      "type": "ended",
+      "target": "shivaji",
+      "why": "Shivaji died at Raigad, leaving the kingdom to his son Sambhaji.",
+      "confidence": "high"
+    },
+    {
+      "source": "ramanujan-born",
+      "type": "began",
+      "target": "srinivasa-ramanujan",
+      "why": "Ramanujan was born in Erode, in present-day Tamil Nadu.",
+      "confidence": "high"
     }
   ]
 }

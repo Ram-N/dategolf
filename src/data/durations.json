@@ -683,7 +683,8 @@
     ],
     "region": "Europe",
     "importance": 7,
-    "kind": "period"
+    "kind": "period",
+    "significance": "Replaced rule by the Senate and elected magistrates with rule by one man, as generals with their own armies, such as Marius, Sulla, Pompey and Caesar, fought for power. Later revolutionaries and constitution-writers studied it as a warning of how republics fail."
   },
   {
     "id": "teotihuacan",
@@ -784,6 +785,24 @@
         "startEvent": "division-of-the-roman-empire"
       }
     ]
+  },
+  {
+    "id": "jesus-of-nazareth",
+    "name": "Jesus of Nazareth",
+    "startYear": -4,
+    "endYear": 30,
+    "description": "A Jewish preacher from Galilee whose teaching and healing drew followers in Roman-ruled Judea; he was crucified in Jerusalem under the governor Pontius Pilate. Christians regard him as the Messiah and Son of God; most historians accept that he lived, though the details rest on Gospels written decades later.",
+    "categories": [
+      "Religion"
+    ],
+    "region": "Middle East",
+    "importance": 9,
+    "kind": "period",
+    "significance": "His followers founded Christianity, which spread through the Roman Empire and became the world's largest religion, with more than two billion adherents. Christian belief has shaped law, art, music, the calendar and moral ideas across much of the world for two thousand years.",
+    "approximate": true,
+    "dateDisplay": "c. 6–4 BCE to c. 30–33 CE",
+    "person": true,
+    "role": "Preacher; central figure of Christianity"
   },
   {
     "id": "construction-of-the-pyramid-of-the-sun",
@@ -1774,6 +1793,23 @@
     "significance": "Under Sonni Ali and Askia Muhammad, Songhai became the largest empire in West African history, administering provinces along the Niger and patronizing Islamic scholarship in Timbuktu. Its defeat by a firearm-equipped Moroccan army in 1591 fractured imperial rule across the western Sahel."
   },
   {
+    "id": "guru-nanak",
+    "name": "Guru Nanak",
+    "startYear": 1469,
+    "endYear": 1539,
+    "description": "The founder of Sikhism and first of the ten Sikh Gurus, born in the Punjab. He travelled widely, taught devotion to one God, the equality of all people and honest work, and settled the first Sikh community at Kartarpur.",
+    "categories": [
+      "Religion",
+      "Philosophy"
+    ],
+    "region": "South Asia",
+    "importance": 6,
+    "kind": "period",
+    "significance": "The faith he founded, carried on by nine later Gurus and the Guru Granth Sahib, became a major community of the Punjab and today has about 25 to 30 million followers worldwide. His teaching of equality is honoured in the langar, a free kitchen open to all.",
+    "person": true,
+    "role": "Founder of Sikhism"
+  },
+  {
     "id": "age-of-exploration",
     "name": "Age of Exploration",
     "startYear": 1492,
@@ -1834,7 +1870,8 @@
     ],
     "region": "Middle East",
     "importance": 7,
-    "kind": "state"
+    "kind": "state",
+    "significance": "Made Iran a Shia country, which it remains, within borders close to those of modern Iran. Its rivalry with the Sunni Ottomans shaped the region's wars and sectarian divide, and its capital Isfahan became a centre of Persian art and architecture."
   },
   {
     "id": "atlantic-slave-trade",
@@ -1866,6 +1903,7 @@
     "region": "Europe",
     "importance": 8,
     "kind": "period",
+    "significance": "Split Western Christianity into Catholic and Protestant churches, prompting the Catholic Reformation and religious wars that ended with the Peace of Westphalia. Its stress on reading the Bible encouraged literacy and translations into everyday languages, and strengthened rulers who controlled their own churches.",
     "current": true
   },
   {
@@ -2024,6 +2062,23 @@
     "significance": "Institutionalized Mughal governance through the mansabdari ranking system and zabt revenue assessment, while his alliances with Rajput rulers and abolition of the jizya tax anchored imperial stability for generations."
   },
   {
+    "id": "william-shakespeare",
+    "name": "William Shakespeare",
+    "startYear": 1564,
+    "endYear": 1616,
+    "description": "The English playwright and poet from Stratford-upon-Avon who wrote about thirty-nine plays, among them Hamlet, Macbeth and King Lear, and 154 sonnets, mostly for the London company the Lord Chamberlain's Men, later the King's Men.",
+    "categories": [
+      "Arts",
+      "Culture"
+    ],
+    "region": "Europe",
+    "importance": 7,
+    "kind": "period",
+    "significance": "His plays have been translated into every major language and are performed more than any other playwright's, shaping drama, literature and schooling worldwide. Many phrases from them entered everyday English, though claims that he coined thousands of words are exaggerated.",
+    "person": true,
+    "role": "Playwright and poet"
+  },
+  {
     "id": "tokugawa-shogunate",
     "name": "Tokugawa Shogunate",
     "startYear": 1603,
@@ -2083,6 +2138,23 @@
     "importance": 5,
     "kind": "period",
     "significance": "Produced the defining monuments of Indo-Islamic architecture, including the Taj Mahal and Jama Masjid, though costly military campaigns and building projects strained imperial finances and ended in a bitter fratricidal war."
+  },
+  {
+    "id": "shivaji",
+    "name": "Shivaji",
+    "startYear": 1630,
+    "endYear": 1680,
+    "description": "The Maratha leader who carved out an independent kingdom in western India from the Bijapur Sultanate and the Mughal Empire, relying on hill forts and fast-moving warfare, and was crowned Chhatrapati in 1674.",
+    "categories": [
+      "Politics",
+      "War"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "period",
+    "significance": "The Maratha state he founded grew after his death into the Maratha Empire, for part of the eighteenth century the leading power in much of India, weakening the Mughals. In Maharashtra he is a central figure of regional identity, and his forts and navy are still celebrated.",
+    "person": true,
+    "role": "Founder of the Maratha kingdom"
   },
   {
     "id": "construction-taj-mahal",
@@ -2497,7 +2569,8 @@
     ],
     "region": "East Asia",
     "importance": 7,
-    "kind": "period"
+    "kind": "period",
+    "significance": "Turned Japan within about forty years into the first industrialised non-Western great power, with a constitution, a conscript army and national schools. Its victories over China and Russia made Japan an imperial power in East Asia, on the path to later expansion and war."
   },
   {
     "id": "empire-of-japan",
@@ -2555,7 +2628,8 @@
     ],
     "region": "Africa",
     "importance": 8,
-    "kind": "period"
+    "kind": "period",
+    "significance": "Drew borders across Africa that mostly still stand, often cutting across peoples and kingdoms. Colonial rule brought forced labour, land seizures and economies built on exporting raw materials, with atrocities such as those in King Leopold's Congo; independence movements later grew within these colonies."
   },
   {
     "id": "indian-nationalist-movement",
@@ -2585,6 +2659,22 @@
     "region": "Europe",
     "importance": 3,
     "kind": "period"
+  },
+  {
+    "id": "srinivasa-ramanujan",
+    "name": "Srinivasa Ramanujan",
+    "startYear": 1887,
+    "endYear": 1920,
+    "description": "A largely self-taught mathematician from Tamil Nadu who, after writing to G. H. Hardy, worked at Cambridge and produced nearly four thousand results in number theory, infinite series and continued fractions before his early death.",
+    "categories": [
+      "Science"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "period",
+    "significance": "His notebooks opened new lines in number theory, partitions and modular forms that mathematicians are still proving and using, some of them later in physics. He became a lasting symbol of unrecognised talent, and his birthday is India's National Mathematics Day.",
+    "person": true,
+    "role": "Mathematician"
   },
   {
     "id": "boxer-rebellion",
@@ -2695,7 +2785,8 @@
     ],
     "region": "East Asia",
     "importance": 7,
-    "kind": "period"
+    "kind": "period",
+    "significance": "Ended with Communist rule over mainland China and the Nationalist government on Taiwan, a division never formally settled. The rival claims of Beijing and Taipei remain a central issue in East Asian security and in China's relations with the United States."
   },
   {
     "id": "great-depression",

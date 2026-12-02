@@ -9,8 +9,8 @@
     "milestones": 16,
     "daily_challenge_dates": 366,
     "csv_rows": 310,
-    "significance_reviewed": 279,
-    "significance_proposed": 26
+    "significance_reviewed": 305,
+    "significance_proposed": 0
   },
   "checks": [
     {
@@ -160,45 +160,8 @@
     {
       "severity": "warning",
       "check": "Link touches a proposed (unpublished) entity",
-      "count": 9,
-      "rows": [
-        [
-          542,
-          "birth-of-jesus began jesus-of-nazareth"
-        ],
-        [
-          545,
-          "birth-of-shivaji began shivaji"
-        ],
-        [
-          543,
-          "crucifixion-of-jesus ended jesus-of-nazareth"
-        ],
-        [
-          547,
-          "death-of-shivaji ended shivaji"
-        ],
-        [
-          544,
-          "guru-nanak-born began guru-nanak"
-        ],
-        [
-          548,
-          "ramanujan-born began srinivasa-ramanujan"
-        ],
-        [
-          541,
-          "renaissance-shakespeare part_of william-shakespeare"
-        ],
-        [
-          540,
-          "shakespeare-born began william-shakespeare"
-        ],
-        [
-          546,
-          "shivaji-crowned-chhatrapati part_of shivaji"
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "warning",
@@ -486,45 +449,8 @@
     {
       "severity": "review",
       "check": "Links awaiting review (dashboard Review → Links, or approve-links / reject-links)",
-      "count": 9,
-      "rows": [
-        [
-          540,
-          "shakespeare-born began william-shakespeare — Shakespeare was born in Stratford-upon-Avon."
-        ],
-        [
-          541,
-          "renaissance-shakespeare part_of william-shakespeare — Hamlet is among the plays he wrote for the Lord Chamberlain's Men."
-        ],
-        [
-          542,
-          "birth-of-jesus began jesus-of-nazareth — Jesus was born in Judea under Herod the Great, probably c. 6–4 BCE."
-        ],
-        [
-          543,
-          "crucifixion-of-jesus ended jesus-of-nazareth — Jesus was crucified in Jerusalem on the orders of Pontius Pilate."
-        ],
-        [
-          544,
-          "guru-nanak-born began guru-nanak — Nanak was born at Talwandi in the Punjab, now Nankana Sahib."
-        ],
-        [
-          545,
-          "birth-of-shivaji began shivaji — Shivaji was born at the hill fort of Shivneri."
-        ],
-        [
-          546,
-          "shivaji-crowned-chhatrapati part_of shivaji — His coronation at Raigad formally made his kingdom independent."
-        ],
-        [
-          547,
-          "death-of-shivaji ended shivaji — Shivaji died at Raigad, leaving the kingdom to his son Sambhaji."
-        ],
-        [
-          548,
-          "ramanujan-born began srinivasa-ramanujan — Ramanujan was born in Erode, in present-day Tamil Nadu."
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "warning",
@@ -606,29 +532,8 @@
     {
       "severity": "review",
       "check": "Country tags awaiting review (manage.py approve-countries)",
-      "count": 5,
-      "rows": [
-        [
-          "guru-nanak",
-          "high"
-        ],
-        [
-          "jesus-of-nazareth",
-          "high"
-        ],
-        [
-          "shivaji",
-          "high"
-        ],
-        [
-          "srinivasa-ramanujan",
-          "high"
-        ],
-        [
-          "william-shakespeare",
-          "high"
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "info",
