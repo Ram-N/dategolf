@@ -41,7 +41,7 @@
     ],
     "description": "The Sumerians of ancient Mesopotamia develop cuneiform, one of the world's earliest writing systems, initially used for recording trade transactions on clay tablets. This invention enables the transmission of complex knowledge, law, and literature across generations and marks the beginning of recorded history.",
     "difficulty": "easy",
-    "importance": 5,
+    "importance": 7,
     "approximate": true,
     "dateDisplay": "c. 3400–3100 BCE"
   },
@@ -467,7 +467,7 @@
     ],
     "description": "Phoenician settlers from the city of Tyre found Carthage on the coast of modern Tunisia; its name means 'new city'. Greek and Roman legend credits the founding to Queen Dido. Commanding the narrows between Sicily and Africa, it grows into a wealthy trading power with colonies across the western Mediterranean.",
     "difficulty": "medium",
-    "importance": 6,
+    "importance": 4,
     "significance": "Carthage became the leading power of the western Mediterranean, spreading Phoenician trade, language and religion from Sicily to Spain. Its rivalry with Rome led to the three Punic Wars, which ended with the city's destruction and Rome's dominance of the whole region.",
     "approximate": true,
     "dateDisplay": "814 BCE by tradition; the earliest remains date from the late 9th century BCE"
@@ -1042,7 +1042,7 @@
     ],
     "description": "The Greek mathematician and librarian Eratosthenes calculates the circumference of the Earth by measuring the difference in the angle of the sun's shadow between Alexandria and Syene at the summer solstice, deducing that the two cities are separated by about one-fiftieth of the full circle. His result of approximately 40,000 kilometers is remarkably close to the modern measurement. The achievement stands as one of antiquity's greatest scientific accomplishments, demonstrating the power of mathematical reasoning applied to physical observation.",
     "difficulty": "hard",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "qin-unification-china",
@@ -1141,7 +1141,7 @@
     ],
     "description": "Han dynasty emperor Wudi sends envoy Zhang Qian westward, opening sustained trade connections between China, Central Asia, and eventually the Mediterranean world. The Silk Road carries not only silk and spices but ideas, religions, technologies, and diseases across continents for centuries.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "first-triumvirate",
@@ -1161,7 +1161,7 @@
     ],
     "description": "Julius Caesar, Pompey the Great, and Marcus Crassus form an informal political alliance known as the First Triumvirate, effectively dominating Roman politics and marginalizing the Senate. The alliance allows Caesar to secure the consulship and a military command in Gaul, where he spends the next decade building the veteran army that will carry him to supreme power. The Triumvirate marks the beginning of the end for the Roman Republic, setting in motion the events that lead to civil war and the age of emperors.",
     "difficulty": "hard",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "caesar-invades-britain",
@@ -1199,7 +1199,7 @@
     ],
     "description": "Julius Caesar leads his battle-hardened army across the Rubicon river into Italy, violating Roman law that forbade generals from bringing troops into the Republic's heartland. The act, accompanied by the famous phrase 'the die is cast,' triggers a civil war that will ultimately destroy the Roman Republic. Caesar's crossing has become a lasting metaphor for any irrevocable decision that commits one fully to a course of action.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 5,
     "significance": "Committed Julius Caesar to civil war against the Roman Senate, accelerating the collapse of the Roman Republic and the rise of autocratic imperial rule."
   },
   {
@@ -1254,7 +1254,7 @@
     ],
     "description": "Octavian, nephew of Julius Caesar, receives the title Augustus from the Roman Senate, marking the beginning of the Roman Empire and the end of the Republic. His long and stable reign inaugurates the Pax Romana, two centuries of relative peace across the vast Roman world.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "pax-romana",
@@ -1358,7 +1358,7 @@
     ],
     "description": "A devastating fire sweeps through Rome for six days, destroying or severely damaging ten of the city's fourteen districts and leaving hundreds of thousands homeless. Emperor Nero, almost certainly absent when the fire began, is later accused by rumor and legend of starting it himself — a charge almost certainly false. The disaster gives Nero the opportunity to rebuild much of Rome in a grander style and leads to the first major Roman persecution of Christians, whom he scapegoats for the catastrophe.",
     "difficulty": "medium",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "eruption-of-vesuvius",
@@ -1379,7 +1379,7 @@
     ],
     "description": "Mount Vesuvius erupts catastrophically, burying the Roman cities of Pompeii and Herculaneum under meters of volcanic ash and pyroclastic material and killing thousands within hours. The disaster is vividly described by Pliny the Younger in letters that become the first detailed eyewitness accounts of a volcanic eruption. The remarkably preserved ruins, rediscovered and excavated from the eighteenth century onward, provide an unparalleled snapshot of daily life in the Roman world.",
     "difficulty": "easy",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "paper-invented-china",
@@ -1583,7 +1583,7 @@
     ],
     "description": "Emperor Constantine issues the Edict of Milan, legalizing Christianity throughout the Roman Empire and ending decades of persecution of Christians. Constantine's personal conversion and this decree set in motion the transformation of the Roman Empire into a Christian state.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "gupta-empire-founded",
@@ -2164,7 +2164,7 @@
     ],
     "description": "Pope Leo III crowns Charlemagne, King of the Franks, as Emperor of the Romans on Christmas Day in St. Peter's Basilica, creating a new imperial power in Western Europe. Charlemagne's reign unites much of Western Europe, promotes literacy and education, and shapes the political and cultural identity of medieval Europe.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "borobudur-completed",
@@ -2481,7 +2481,7 @@
     ],
     "description": "Pope Urban II calls for a Christian military campaign to recapture Jerusalem from Muslim rule, launching the First Crusade. Armies of knights and peasants march across Europe and the Middle East, culminating in the brutal conquest of Jerusalem, and initiating two centuries of crusading warfare.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 7
   },
   {
     "id": "invention-of-compass",
@@ -2736,7 +2736,7 @@
     ],
     "description": "Mongol armies led by Batu Khan and general Subutai besiege and storm Kyiv after its defenders refuse to surrender, destroying much of the city and slaughtering or enslaving most of its population.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 5,
     "significance": "The destruction of Kyiv brought the era of Kievan Rus' to an end and subjected the East Slavic principalities to Golden Horde tribute and overlordship. Political gravity gradually shifted northward toward Vladimir, Moscow and Lithuania."
   },
   {
@@ -2874,7 +2874,7 @@
     ],
     "description": "Mansa Musa, ruler of the West African Mali Empire, travels across the Sahara to Mecca with a vast entourage and immense quantities of gold, distributing lavish gifts in Cairo that temporarily depress gold prices across Egypt.",
     "difficulty": "easy",
-    "importance": 6,
+    "importance": 4,
     "significance": "Mansa Musa's journey broadcast the Mali Empire's wealth across the Mediterranean and Islamic worlds, earning Mali a prominent place on European maps such as the Catalan Atlas. Returning scholars and architects, including Abu Ishaq al-Sahili, also enriched Islamic learning and building in Timbuktu and Gao."
   },
   {
@@ -2912,7 +2912,7 @@
     ],
     "description": "The Mexica, a people who had migrated into the Valley of Mexico, found their city of Tenochtitlan on a marshy island in Lake Texcoco. According to their tradition, they settled where they saw an eagle perched on a cactus, the sign their god Huitzilopochtli had promised.",
     "difficulty": "medium",
-    "importance": 6,
+    "importance": 4,
     "significance": "Tenochtitlan became the capital of the Aztec Empire and one of the largest cities in the world, with causeways, canals and a great temple. Spanish Mexico City was built on its ruins, and the eagle on the cactus from its founding story appears on Mexico's flag.",
     "approximate": true,
     "dateDisplay": "1325 by tradition (some sources give 1345)"
@@ -3296,7 +3296,7 @@
     ],
     "description": "High on a ridge above the Urubamba River in the Peruvian Andes, the Inca build Machu Picchu, probably as a royal estate for the emperor Pachacuti. Its temples, terraces and houses are made of finely fitted stone laid without mortar.",
     "difficulty": "easy",
-    "importance": 6,
+    "importance": 4,
     "significance": "Because the Spanish never found it, Machu Picchu survived largely intact, one of the best-preserved Inca sites. Brought to international attention by Hiram Bingham in 1911, though local farmers had always known it, it is now a UNESCO World Heritage Site and Peru's most famous monument.",
     "approximate": true,
     "dateDisplay": "c. 1420–1450 (traditionally c. 1450; radiocarbon shows it was in use by c. 1420)"
@@ -3354,7 +3354,7 @@
     ],
     "description": "Portuguese navigator Diogo Cao sails into the mouth of the Congo River, establishing the first European contact with the Kingdom of Kongo and exchanging hostages with King Nzinga a Nkuwu to open diplomatic relations.",
     "difficulty": "medium",
-    "importance": 6,
+    "importance": 4,
     "significance": "Cao's voyage initiated direct diplomatic, religious and commercial ties between Kongo and Portugal, leading to the baptism of Kongo's royal family in 1491. Over the following decades, Portuguese demand for captives to work Atlantic sugar plantations drew Kongo into the transatlantic slave trade."
   },
   {
@@ -3395,7 +3395,7 @@
     ],
     "description": "Christopher Columbus, sailing under Spanish patronage, lands in the Bahamas, initiating sustained contact between Europe and the Americas. His voyages begin the Columbian Exchange, a massive transfer of plants, animals, diseases, and cultures that permanently transforms both hemispheres.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 8
   },
   {
     "id": "babur-ruler-of-ferghana",
@@ -3571,7 +3571,7 @@
     ],
     "description": "Hernán Cortés leads a Spanish expedition that, with the aid of indigenous allies and devastating diseases, overthrows the Aztec Empire and its emperor Moctezuma within two years. The conquest of Mexico opens the way for Spanish colonization of the Americas and the destruction of Mesoamerican civilizations.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 8
   },
   {
     "id": "suleiman-becomes-sultan",
@@ -3589,7 +3589,7 @@
     ],
     "description": "Suleiman, the only surviving son of Selim I, succeeds his father. In a reign of forty-six years he takes Belgrade, Rhodes and much of Hungary, besieges Vienna, issues law codes that earn him the name Kanuni, the Lawgiver, and patronises the architect Sinan.",
     "difficulty": "medium",
-    "importance": 6,
+    "importance": 3,
     "significance": "Suleiman's reign is often seen as the Ottoman high point: the empire reached deep into Europe, dominated the eastern Mediterranean and filled Istanbul with great mosques. Historians now stress that it stayed powerful long after him rather than declining from his death."
   },
   {
@@ -3700,7 +3700,7 @@
     ],
     "description": "Francisco Pizarro and a small band of Spanish conquistadors capture and eventually execute the Inca emperor Atahualpa, initiating the conquest of the Inca Empire in South America. Disease and internal divisions help the Spanish rapidly dismantle one of history's largest and most sophisticated empires.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "battle-of-chausa",
@@ -3791,7 +3791,7 @@
     ],
     "description": "Portuguese traders shipwrecked on the island of Tanegashima introduce firearms to Japan, transforming Japanese warfare and accelerating political change. The arrival begins a period of contact that brings Christianity, new technologies, and trade goods to Japan while exposing it to European influence.",
     "difficulty": "hard",
-    "importance": 3
+    "importance": 5
   },
   {
     "id": "humayun-recaptures-delhi",
@@ -3845,7 +3845,7 @@
     ],
     "description": "The thirteen-year-old Akbar is enthroned as Mughal emperor at Kalanaur in the Punjab after his father Humayun dies from a fall in Delhi. Months later his army, led by his regent Bairam Khan, defeats Hemu at Panipat, securing the dynasty's hold on northern India.",
     "difficulty": "medium",
-    "importance": 6,
+    "importance": 4,
     "significance": "Placed the young Akbar on a contested throne and initiated a nearly half-century reign that centralized Mughal governance, reformed revenue collection, and reshaped relations between rulers and subjects across northern India."
   },
   {
@@ -3888,7 +3888,7 @@
     ],
     "description": "Emperor Akbar introduces the Mansabdari system, a unified administrative and military ranking structure that integrates Mughal and Rajput nobles into a single imperial hierarchy. This administrative innovation provides the organizational backbone of the Mughal Empire at its height.",
     "difficulty": "hard",
-    "importance": 3
+    "importance": 5
   },
   {
     "id": "battle-of-haldighati",
@@ -4043,7 +4043,7 @@
     ],
     "description": "Emperor Go-Yozei formally appoints Tokugawa Ieyasu as shogun, enabling him to establish his military government at Edo and consolidate unified rule over Japan's feudal domains.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 5,
     "significance": "Ieyasu's appointment launched the Tokugawa Shogunate and the Edo period, ending over a century of Warring States civil conflict. The regime's strict social hierarchy, domain controls and maritime restrictions preserved internal peace and fostered urban growth until the Meiji Restoration."
   },
   {
@@ -4176,7 +4176,7 @@
     ],
     "description": "The Mayflower arrives at Plymouth, Massachusetts, carrying 102 passengers — mostly English Separatists seeking religious freedom from the Church of England — after a grueling ten-week voyage. Before landing, the male passengers sign the Mayflower Compact, one of the first governing documents in the New World establishing self-rule by consent of the governed. The Plymouth Colony becomes a founding symbol of American identity, democratic values, and the tradition of seeking religious freedom that draws millions of immigrants to North America.",
     "difficulty": "easy",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "death-of-jahangir",
@@ -4442,7 +4442,7 @@
     ],
     "description": "The last major outbreak of bubonic plague in England strikes London, killing an estimated 100,000 people — roughly a quarter of the city's population — in less than eighteen months. The epidemic forces King Charles II and his court to flee the capital, disrupting trade and governance. The Great Fire of London the following year inadvertently helps end the epidemic by destroying much of the overcrowded, rat-infested housing in which the disease spread most readily.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 3
   },
   {
     "id": "great-fire-london",
@@ -4461,7 +4461,7 @@
     ],
     "description": "A fire starting in a bakery on Pudding Lane sweeps through the medieval City of London for three days, destroying over 13,000 houses, 87 churches including the old St Paul's Cathedral, and the city's commercial heart. Despite the enormous destruction, few deaths are confirmed, and the fire inadvertently helps end the bubonic plague ravaging the city by destroying rat-infested slums. Architect Christopher Wren leads the rebuilding effort, creating the iconic new St Paul's Cathedral and transforming London into a more modern, fire-resistant city.",
     "difficulty": "easy",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "shivaji-crowned-chhatrapati",
@@ -4668,7 +4668,7 @@
     ],
     "description": "Emperor Aurangzeb's death marks both the maximum territorial extent of the Mughal Empire and the beginning of its rapid decline. His costly Deccan campaigns, religious intolerance, and the power of regional rulers exhaust the empire's resources and trigger the fragmentation that allows the British East India Company to expand.",
     "difficulty": "hard",
-    "importance": 3
+    "importance": 5
   },
   {
     "id": "act-of-union-1707",
@@ -4860,7 +4860,7 @@
     ],
     "description": "The British East India Company receives the Diwani rights — the right to collect revenue from Bengal, Bihar, and Orissa — through the Treaty of Allahabad. This marks a decisive shift from a trading company to a governing power controlling vast territories.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "steam-engine-watt",
@@ -4954,7 +4954,7 @@
     ],
     "description": "The British Parliament passes a series of punitive laws, known in the colonies as the Intolerable Acts, closing Boston Harbor, curtailing Massachusetts self-government and expanding troop quartering in retaliation for the Boston Tea Party.",
     "difficulty": "medium",
-    "importance": 6,
+    "importance": 4,
     "significance": "Rather than isolating Massachusetts as London intended, the punitive laws alarmed the other twelve colonies, which feared Parliament would strip their charters next. Colonial leaders convened the First Continental Congress in Philadelphia later that year to coordinate resistance and economic boycotts."
   },
   {
@@ -4973,7 +4973,7 @@
     ],
     "description": "British regulars marching from Boston to seize colonial militia munitions and arrest Patriot leaders clash with local minutemen at Lexington and Concord in Massachusetts, suffering heavy losses during their fighting retreat to Boston.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 4,
     "significance": "The skirmishes turned political protest into open armed conflict, opening the American Revolutionary War. Within days, thousands of New England militiamen besieged British forces in Boston, and the Second Continental Congress soon organized a Continental Army under George Washington."
   },
   {
@@ -5308,7 +5308,7 @@
     ],
     "description": "General Napoleon Bonaparte and political allies including Emmanuel-Joseph Sieyes overthrow the unpopular French Directory in a bloodless military coup, replacing it with the three-man Consulate led by Bonaparte as First Consul.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 5,
     "significance": "Historians widely treat the coup as the end of the French Revolution, replacing unstable parliamentary rule with an authoritarian regime. As First Consul, Napoleon centralized administration, enacted the Napoleonic Code and soon crowned himself emperor."
   },
   {
@@ -5367,7 +5367,7 @@
     ],
     "description": "First Consul Napoleon Bonaparte is crowned Emperor of the French at Notre-Dame Cathedral in Paris in the presence of Pope Pius VII, replacing the French Consulate with the First French Empire.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 4,
     "significance": "The coronation transformed revolutionary France into a hereditary empire and signaled that Napoleon intended to rule as an equal to Europe's established monarchs. Combined with his territorial reorganizations in Italy and Germany, it helped provoke Britain, Austria and Russia to form the Third Coalition."
   },
   {
@@ -5566,7 +5566,7 @@
     ],
     "description": "Eighteen-year-old Victoria becomes Queen of the United Kingdom following the death of her uncle William IV, beginning a reign of 63 years that makes her the longest-serving British monarch up to that point. The Victorian era sees Britain at the height of its imperial power, governing roughly a quarter of the world's land and population, while at home rapid industrialization, social reform movements, scientific advances, and the gradual expansion of democratic rights transform British society. Victoria herself becomes a symbol of moral authority and imperial confidence across the English-speaking world.",
     "difficulty": "easy",
-    "importance": 6
+    "importance": 3
   },
   {
     "id": "opium-wars-china",
@@ -5666,7 +5666,7 @@
     ],
     "description": "American dentist Horace Wells pioneers the use of nitrous oxide for tooth extraction without pain, and within two years William Morton's public demonstration of ether anesthesia at Massachusetts General Hospital confirms and spreads the breakthrough worldwide. The ability to render patients unconscious during operations transforms surgery from an ordeal of conscious agony — endured as briefly as possible — into a methodical, precise discipline. Anesthesia is widely regarded as one of the greatest gifts of medicine, enabling procedures that save countless millions of lives.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 4,
     "significance": "Showed that inhaled gases could prevent pain during operations, transforming surgery from rapid, agonizing last resorts into deliberate procedures and opening the way for complex internal operations."
   },
   {
@@ -5709,7 +5709,7 @@
     ],
     "description": "Russia goes to war with the Ottoman Empire over influence in the Holy Land and access to the Black Sea, drawing in Britain, France, and Sardinia on the Ottoman side in the first major European conflict since the Napoleonic Wars. The Crimean War becomes notable for the nursing reforms of Florence Nightingale, which lay the foundations of modern professional nursing, and for the catastrophic Charge of the Light Brigade, immortalized by Tennyson. The war ends Russian expansion toward the Mediterranean and marks the beginning of modern military logistics, journalism, and battlefield medicine.",
     "difficulty": "medium",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "commodore-perry-arrives-in-japan",
@@ -5727,7 +5727,7 @@
     ],
     "description": "United States Navy Commodore Matthew Perry steams into Edo Bay with four armed warships, delivering a letter from President Millard Fillmore demanding that the Tokugawa shogunate open Japanese ports to American trade and diplomacy.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 5,
     "significance": "Perry's gunboat diplomacy forced the Tokugawa shogunate to sign the Convention of Kanagawa and unequal commercial treaties with Western powers. The resulting political crisis discredited the shogunate among samurai reformers and helped set off the Meiji Restoration."
   },
   {
@@ -5807,7 +5807,7 @@
     ],
     "description": "Charles Darwin publishes On the Origin of Species, introducing the theory of evolution by natural selection and explaining the diversity of life on Earth through common ancestry. The theory revolutionizes biology and profoundly challenges religious accounts of creation, sparking debate that continues to this day.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "first-oil-well",
@@ -5871,7 +5871,7 @@
     ],
     "description": "Confederate artillery under General P. G. T. Beauregard bombards the federal garrison at Fort Sumter in Charleston Harbor, South Carolina, forcing Major Robert Anderson to surrender the fort after thirty-four hours of shelling.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 4,
     "significance": "The bombardment turned the secession crisis into open warfare, opening the American Civil War. President Abraham Lincoln immediately called for seventy-five thousand state militia volunteers to suppress the rebellion, prompting Virginia, Arkansas, Tennessee and North Carolina to secede and join the Confederacy."
   },
   {
@@ -5892,7 +5892,7 @@
     ],
     "description": "President Abraham Lincoln issues the Emancipation Proclamation, declaring all enslaved people in states in rebellion against the Union to be free. Though initially limited in immediate practical effect — applying only to areas not yet under Union control — the proclamation fundamentally transforms the Civil War from a conflict to preserve the Union into a war for human freedom, giving it a powerful moral dimension. It paves the way for the Thirteenth Amendment, which permanently abolished slavery throughout the United States two years later.",
     "difficulty": "easy",
-    "importance": 8,
+    "importance": 5,
     "significance": "Transformed the Union war effort into an explicit struggle against slavery, authorized Black soldiers to serve in the Union military, and paved the way for the Thirteenth Amendment's nationwide abolition."
   },
   {
@@ -5934,7 +5934,7 @@
     ],
     "description": "President Abraham Lincoln is shot by Confederate sympathizer John Wilkes Booth at Ford's Theatre in Washington, D.C., dying the following morning just days after the Confederate surrender ends the Civil War. Lincoln's death robs the nation of the leader best positioned to pursue a reconciliatory Reconstruction of the defeated South. The assassination leaves reunification in less capable hands, with consequences — particularly for the rights of newly freed Black Americans — that shape American society for generations.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 4,
     "significance": "Removed the president who had guided the Union through civil war at the start of Reconstruction, handing postwar policy to Andrew Johnson and sharpening conflicts over Southern readmission and freedpeople's rights."
   },
   {
@@ -6011,7 +6011,7 @@
     ],
     "description": "The Suez Canal, connecting the Mediterranean Sea to the Red Sea through Egypt, opens after ten years of construction, dramatically shortening sea routes between Europe and Asia. The canal becomes one of the world's most strategically important waterways and a flashpoint of imperial rivalry.",
     "difficulty": "easy",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "gandhi-born",
@@ -6181,7 +6181,7 @@
     ],
     "description": "The volcanic island of Krakatoa in the Dutch East Indies erupts in one of the most powerful volcanic events in recorded history, generating explosions heard nearly 5,000 kilometers away and sending a tsunami that kills over 36,000 people on the coasts of Java and Sumatra. The enormous quantities of ash and sulfur dioxide ejected into the upper atmosphere lower global temperatures for several years, producing vivid crimson sunsets that inspire artists worldwide, including possibly Edvard Munch's The Scream. Krakatoa's eruption is the first natural disaster to be reported globally in near-real time via the telegraph network.",
     "difficulty": "medium",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "colonial-africa-berlin",
@@ -6313,7 +6313,7 @@
     ],
     "description": "Japan adopts its first modern constitution, establishing a constitutional monarchy with an elected parliament (Diet) while maintaining imperial sovereignty. The constitution formalizes Japan's transformation into a modern state and lays the groundwork for its rise as a major world power.",
     "difficulty": "hard",
-    "importance": 3
+    "importance": 5
   },
   {
     "id": "suffrage-new-zealand",
@@ -6450,7 +6450,7 @@
     ],
     "description": "Britain goes to war against the Boer republics of the Transvaal and Orange Free State in South Africa to secure control of the gold and diamond fields. The conflict introduces concentration camps to the modern lexicon and results in British annexation of the Boer republics, eventually leading to the Union of South Africa.",
     "difficulty": "medium",
-    "importance": 3
+    "importance": 5
   },
   {
     "id": "australia-federation",
@@ -6468,7 +6468,7 @@
     ],
     "description": "Six self-governing British colonies unite to form the Commonwealth of Australia, adopting a federal constitution that balances state and national powers. Australia's federation creates one of the world's first democracies with universal male suffrage and establishes a stable nation on a vast continent.",
     "difficulty": "medium",
-    "importance": 3
+    "importance": 5
   },
   {
     "id": "wright-brothers-flight",
@@ -6628,7 +6628,7 @@
     ],
     "description": "The Norwegian explorer Roald Amundsen and his team become the first people to reach the South Pole, travelling with skis and sled dogs. Robert Falcon Scott's British party arrives five weeks later and dies on the return journey.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 3
   },
   {
     "id": "tagore-nobel-prize",
@@ -6687,7 +6687,7 @@
     ],
     "description": "The Panama Canal opens, connecting the Atlantic and Pacific Oceans through the Isthmus of Panama after a decade of American construction following an earlier failed French attempt. The canal revolutionizes global maritime trade by eliminating the long voyage around South America.",
     "difficulty": "easy",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "assassination-of-archduke-franz-ferdinand",
@@ -6741,7 +6741,7 @@
     ],
     "description": "Mohandas Karamchand Gandhi returns permanently to Bombay after more than two decades practicing law and leading civil rights campaigns in South Africa, touring British India on the advice of Gopal Krishna Gokhale to study conditions firsthand.",
     "difficulty": "medium",
-    "importance": 6,
+    "importance": 3,
     "significance": "Gandhi brought his method of nonviolent mass resistance, satyagraha, from South Africa into Indian nationalist politics. Through early local campaigns in Champaran and Kheda, he forged direct ties with peasants and workers and soon emerged as the central leader of the independence movement."
   },
   {
@@ -6758,7 +6758,7 @@
     ],
     "description": "British and French armies launch a massive joint offensive against fortified German trenches along the Somme River in northern France, suffering staggering casualties on the opening day and grinding forward for four months.",
     "difficulty": "easy",
-    "importance": 6,
+    "importance": 4,
     "significance": "Although Allied forces gained only about six miles of territory, the offensive relieved German pressure on the French army at Verdun and severely depleted experienced German infantry units. The Somme also saw the first battlefield deployment of tanks and became a lasting symbol of industrial trench warfare's human cost."
   },
   {
@@ -6995,7 +6995,7 @@
     ],
     "description": "Scottish inventor John Logie Baird gives the first public demonstration of a working television system in London, transmitting moving images of human faces using a mechanical scanning system. Though Baird's mechanical approach is soon superseded by all-electronic television developed by Philo Farnsworth and others, his demonstration proves the concept and launches the race to develop broadcasting. Television becomes the dominant mass medium of the twentieth century, reshaping politics, culture, advertising, and daily life across the world.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 4,
     "significance": "Showed that moving images could be sent electrically, spurring the race to build television, a mass medium that reshaped twentieth-century politics, advertising, news and shared popular culture worldwide."
   },
   {
@@ -7307,7 +7307,7 @@
     ],
     "description": "Nazi Germany and its allies launch Operation Barbarossa, the largest invasion in history, breaking the pact between Hitler and Stalin. The Eastern Front becomes the deadliest theatre of the Second World War, and Germany's defeat there proves decisive.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "quit-india-movement",
@@ -7363,7 +7363,7 @@
     ],
     "description": "United States Navy carrier forces, forewarned by naval codebreakers of an impending Japanese ambush, sink four Imperial Japanese fleet carriers and a heavy cruiser near Midway Atoll in the central Pacific.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 4,
     "significance": "Midway crippled Japan's offensive naval air power, permanently shifting the strategic balance in the Pacific War. Unable to replace its lost fleet carriers and veteran aircrews at the pace of American industrial production, Japan was forced onto the defensive for the remainder of the war."
   },
   {
@@ -7438,7 +7438,7 @@
     ],
     "description": "Representatives from fifty nations sign the UN Charter in San Francisco, establishing the United Nations as the primary international organization for maintaining peace and cooperation. The UN creates a framework for international law, human rights, and collective security that shapes global governance to this day.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "end-world-war-two",
@@ -7497,7 +7497,7 @@
     ],
     "description": "Emperor Hirohito announces Japan's unconditional surrender following the atomic bombings and Soviet declaration of war, ending World War Two in the Pacific. The surrender ceremony aboard the USS Missouri in Tokyo Bay marks the beginning of the American occupation that transforms Japan into a democratic nation.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "germany-surrenders-ve-day",
@@ -7554,7 +7554,7 @@
     ],
     "description": "India gains independence from British rule at midnight on August 15th, with Jawaharlal Nehru delivering his iconic 'Tryst with Destiny' speech. The moment ends nearly two centuries of colonial rule and creates the world's largest democracy.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "partition-india-pakistan",
@@ -7574,7 +7574,7 @@
     ],
     "description": "The Indian subcontinent is partitioned into two independent nations — India and Pakistan — along religious lines, accompanied by one of the largest mass migrations in history. An estimated one to two million people die in sectarian violence and over ten million are displaced.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "cold-war-begins",
@@ -7706,7 +7706,7 @@
     ],
     "description": "Mao Zedong proclaims the establishment of the People's Republic of China after the Communist Party defeats Nationalist forces in the civil war. The revolution transforms the world's most populous nation, creating a communist state that becomes a major power and reshapes global geopolitics.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "nato-founded",
@@ -7725,7 +7725,7 @@
     ],
     "description": "The North Atlantic Treaty Organization is established by the United States, Canada, and ten Western European nations as a collective defense alliance against Soviet expansion. NATO's mutual defense commitment shapes the Cold War's military balance and remains the world's most powerful military alliance.",
     "difficulty": "easy",
-    "importance": 4
+    "importance": 7
   },
   {
     "id": "indian-constitution-adopted",
@@ -7819,7 +7819,7 @@
     ],
     "description": "Joseph Stalin, the Soviet dictator who transformed the USSR through forced collectivization, industrial crash programs, the Gulag labor camp system, and purges that killed millions, dies of a stroke after nearly three decades in power. His death triggers a power struggle within the Soviet leadership eventually won by Nikita Khrushchev, who denounces Stalin's crimes in his 'Secret Speech' three years later and initiates a cautious political 'thaw.' Stalin's death marks a significant shift in the Cold War, reducing the acute tensions of his final paranoid years and beginning a gradual, halting reassessment of Soviet policy.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 5,
     "significance": "Ended a quarter-century of one-man rule and mass terror in the Soviet Union. Under Khrushchev, millions were released from the Gulag, political killings fell sharply, and a brief thaw opened in culture and in Cold War diplomacy."
   },
   {
@@ -7840,7 +7840,7 @@
     ],
     "description": "New Zealander Edmund Hillary and Nepali Sherpa Tenzing Norgay become the first people confirmed to stand on the summit of Mount Everest, the world's highest peak at 8,849 meters, on May 29. The achievement, announced to the world on the morning of Queen Elizabeth II's coronation, is celebrated across the British Commonwealth as a triumph of human endurance and teamwork. The ascent transforms mountaineering from an elite pursuit into a global aspiration and makes Everest a symbol of the limits of human ambition.",
     "difficulty": "easy",
-    "importance": 6
+    "importance": 3
   },
   {
     "id": "korean-armistice-agreement",
@@ -8230,7 +8230,7 @@
     ],
     "description": "South Korea launches its first Five-Year Economic Development Plan under President Park Chung-hee, beginning a remarkable transformation from one of the world's poorest countries into a major industrial power within a generation. The 'Miracle on the Han River' becomes a model for rapid export-led development.",
     "difficulty": "hard",
-    "importance": 3
+    "importance": 5
   },
   {
     "id": "martin-luther-king-speech",
@@ -8365,7 +8365,7 @@
     ],
     "description": "India undertakes the Green Revolution, introducing high-yielding crop varieties, chemical fertilizers, and irrigation technology that dramatically increases agricultural output. Led by scientists like M.S. Swaminathan, the program transforms India from a food-deficient nation to one capable of feeding itself.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "indo-pak-1965-war",
@@ -8454,7 +8454,7 @@
     ],
     "description": "President Lyndon B. Johnson signs landmark federal civil rights legislation outlawing literacy tests and other discriminatory barriers that disenfranchised African American voters, while authorizing federal oversight of voter registration in jurisdictions with histories of discrimination.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 5,
     "significance": "Within months, federal examiners registered hundreds of thousands of Black voters across the American South, dismantling Jim Crow disenfranchisement in practice. The surge in Black voter registration transformed Southern politics and led to the election of thousands of African American local, state and federal officials."
   },
   {
@@ -8494,7 +8494,7 @@
     ],
     "description": "Israel launches preemptive air strikes against Egypt, Jordan, and Syria, destroying their air forces on the ground before seizing the Sinai Peninsula, Gaza Strip, West Bank, and Golan Heights in just six days of fighting. The swift and decisive Israeli victory reshapes the map of the Middle East, creating the territorial situation that defines the Israeli-Palestinian conflict to the present day. The war fundamentally alters the regional balance of power, deepens American and Soviet proxy rivalry in the Middle East, and makes the question of Palestinian statehood a central issue of international politics.",
     "difficulty": "medium",
-    "importance": 8,
+    "importance": 6,
     "significance": "Redrew the map of the Middle East as Israel captured the Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem and Golan Heights, placing about a million Palestinians under Israeli military occupation and shaping the region's diplomacy and conflict for decades."
   },
   {
@@ -8577,7 +8577,7 @@
     ],
     "description": "Arab members of OPEC impose an oil embargo on countries supporting Israel in the Yom Kippur War, causing oil prices to quadruple and triggering a global economic crisis. The shock reveals Western economies' vulnerability to Middle Eastern oil and permanently accelerates interest in energy conservation and alternatives.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "yom-kippur-war",
@@ -8634,7 +8634,7 @@
     ],
     "description": "An American Apollo spacecraft and a Soviet Soyuz capsule dock in Earth orbit, allowing astronauts Thomas Stafford, Vance Brand and Deke Slayton to shake hands and conduct joint experiments with cosmonauts Alexei Leonov and Valeri Kubasov.",
     "difficulty": "medium",
-    "importance": 5,
+    "importance": 3,
     "significance": "As the first international crewed spaceflight, the mission symbolized Cold War detente and is often taken as the symbolic end of the US-Soviet Space Race. Its compatible docking system and joint operational procedures laid technical foundations for later cooperation aboard Mir and the International Space Station."
   },
   {
@@ -8670,7 +8670,7 @@
     ],
     "description": "North Vietnamese and Viet Cong forces capture Saigon, the capital of South Vietnam, as American helicopters complete the emergency evacuation of remaining US personnel and thousands of South Vietnamese allies from the city.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 5,
     "significance": "Saigon's capture ended the Vietnam War and led to the formal reunification of Vietnam under communist rule in 1976. The conflict left millions of Vietnamese dead, triggered a massive refugee exodus across Southeast Asia and reshaped American foreign policy and public trust for decades."
   },
   {
@@ -8692,7 +8692,7 @@
     ],
     "description": "Mao Zedong, the founder and supreme leader of the People's Republic of China since its founding, dies after three decades of rule that included the Great Leap Forward, the Cultural Revolution, and China's emergence as a nuclear power. His death triggers a brief power struggle ending in the arrest of the radical Gang of Four and the gradual rise of pragmatist Deng Xiaoping. Mao's death is pivotal in world history, marking the beginning of China's transformation from Maoist ideology toward the market-oriented reforms that make it the economic superpower of the twenty-first century.",
     "difficulty": "easy",
-    "importance": 8,
+    "importance": 5,
     "significance": "Closed the era of Maoist mass mobilization and the Cultural Revolution in China, enabling pragmatic leaders led by Deng Xiaoping to shift policy toward market-oriented economic reforms and international trade."
   },
   {
@@ -8714,7 +8714,7 @@
     ],
     "description": "NASA's Viking 1 spacecraft successfully lands on the Chryse Planitia plain of Mars and transmits the first photographs taken from the surface of another planet, showing a rocky, reddish desert landscape under a salmon-colored sky. The lander conducts biological experiments designed to detect signs of microbial life in the Martian soil, producing ambiguous results that scientists continue to debate. Operating for over six years — far beyond its planned mission — Viking 1 represents humanity's first sustained robotic presence on another world.",
     "difficulty": "hard",
-    "importance": 6
+    "importance": 3
   },
   {
     "id": "jimmy-carter-elected",
@@ -8751,7 +8751,7 @@
     ],
     "description": "Deng Xiaoping consolidates power and launches sweeping economic reforms opening China to foreign investment and market forces while maintaining Communist Party political control. The reforms launch China's extraordinary economic transformation from a poor agricultural nation into the world's second-largest economy.",
     "difficulty": "medium",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "camp-david-accords",
@@ -8790,7 +8790,7 @@
     ],
     "description": "Ayatollah Khomeini leads a popular revolution that overthrows the US-backed Shah of Iran and establishes an Islamic Republic. The revolution reshapes Middle Eastern politics, triggers the Iran-Iraq War, and fundamentally alters US-Iran relations with repercussions that extend into the present day.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "thatcher-becomes-pm",
@@ -8809,7 +8809,7 @@
     ],
     "description": "Margaret Thatcher becomes the United Kingdom's first female Prime Minister following a decisive Conservative Party victory in the general election, beginning an eleven-year tenure that transforms British politics and economics. Thatcher dismantles much of Britain's post-war consensus, privatizing state industries, curbing trade union power, and promoting free-market economic policies under the banner of Thatcherism. Her ideological alignment with Ronald Reagan's parallel program in the United States defines the political economy of the English-speaking world in the 1980s and shifts the center of gravity of Western politics.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 4,
     "significance": "Initiated a decisive shift away from Britain's postwar economic consensus toward deregulation, privatization of state industries, and weakened trade union power, policies credited by supporters with revitalizing growth and criticized by opponents for deepening inequality and deindustrialization."
   },
   {
@@ -8865,7 +8865,7 @@
     ],
     "description": "The World Health Organization officially declares smallpox eradicated, making it the first and to date only human infectious disease to be eliminated through a deliberate global vaccination campaign. The achievement represents one of public health's greatest triumphs and saves millions of lives annually.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "iran-iraq-war",
@@ -8884,7 +8884,7 @@
     ],
     "description": "Iraq, led by Saddam Hussein, invades Iran in a dispute over the Shatt al-Arab waterway and in an attempt to exploit the instability created by Iran's Islamic Revolution. The resulting war lasts eight years, kills between 500,000 and one million people, and ends in a stalemate with no significant territorial change for either side. The conflict devastates both economies, sees chemical weapons used on a large scale for the first time since World War One, and deepens the Sunni-Shia sectarian fault lines that define Middle Eastern geopolitics.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 4,
     "significance": "Inflicted hundreds of thousands of casualties and devastated both economies without altering borders, while consolidating the revolutionary regime in Iran, entrenching Saddam Hussein's militarized rule in Iraq, and leaving debts that helped trigger Iraq's invasion of Kuwait."
   },
   {
@@ -8943,7 +8943,7 @@
     ],
     "description": "Argentina invades the British-controlled Falkland Islands in the South Atlantic, prompting Britain under Margaret Thatcher to dispatch a naval task force 13,000 kilometers to retake the remote archipelago. The brief but intense conflict ends in a decisive British military victory after ten weeks of fighting, costing over 900 lives on both sides. The war dramatically boosts Thatcher's domestic political fortunes, contributes to the collapse of Argentina's military junta, and reinforces the principle that territorial disputes should not be resolved by force.",
     "difficulty": "medium",
-    "importance": 6
+    "importance": 4
   },
   {
     "id": "india-wins-cricket-world-cup",
@@ -9200,7 +9200,7 @@
     ],
     "description": "The East German government opens its borders, leading jubilant crowds to tear down the Berlin Wall that has divided the city for nearly three decades. The event symbolizes the collapse of communism in Eastern Europe and leads directly to German reunification and the end of the Cold War.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "tiananmen-square",
@@ -9314,7 +9314,7 @@
     ],
     "description": "The Soviet Union formally dissolves into fifteen independent republics on December 25th, with Mikhail Gorbachev resigning as president. The collapse ends the Cold War and fundamentally reshapes the global political order, leaving the United States as the world's sole superpower.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 7
   },
   {
     "id": "internet-invented",
@@ -9335,7 +9335,7 @@
     ],
     "description": "Tim Berners-Lee at CERN makes the World Wide Web publicly available, creating the system of linked hypertext documents that makes the internet accessible to ordinary users. The web transforms commerce, communication, entertainment, and virtually every aspect of modern civilization.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 8
   },
   {
     "id": "gulf-war",
@@ -9491,7 +9491,7 @@
     ],
     "description": "Scientists at the Roslin Institute in Edinburgh successfully clone Dolly the sheep from a single adult mammary cell, making her the first mammal ever cloned from an adult somatic cell rather than an embryo. The achievement overturns decades of biological assumptions about cell differentiation and demonstrates that the DNA of a fully specialized adult cell retains the information needed to produce a complete organism. Dolly's creation ignites intense ethical debate about human cloning and accelerates research into stem cells, regenerative medicine, and the fundamental mechanisms of genetics.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 4,
     "significance": "Proved that an adult mammalian cell could be reprogrammed to create a genetically identical organism, transforming stem cell and genetic research while sparking global ethical and legal debates over human cloning."
   },
   {
@@ -9583,7 +9583,7 @@
     ],
     "description": "The United Kingdom transfers sovereignty over Hong Kong to the People's Republic of China on July 1, ending 156 years of British colonial rule over the territory. Under the principle of 'one country, two systems' negotiated by Deng Xiaoping and Margaret Thatcher, Hong Kong is to retain its capitalist economy, independent judiciary, and civil liberties for fifty years. The handover marks the symbolic end of the British Empire's presence in Asia and is a defining moment in China's national narrative of recovering territories lost during what it calls the 'century of humiliation.'",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 4,
     "significance": "Ended over a century and a half of British colonial rule in Hong Kong and placed the territory under Chinese sovereignty under the one country, two systems framework, testing the coexistence of local civil liberties and Beijing's political authority."
   },
   {
@@ -9905,7 +9905,7 @@
     ],
     "description": "The collapse of investment bank Lehman Brothers triggers a global financial crisis that causes the worst economic recession since the Great Depression, wiping out trillions in wealth and causing widespread unemployment worldwide. The crisis reshapes global regulation, exposes deep systemic risks in financial markets, and fuels political populism.",
     "difficulty": "medium",
-    "importance": 4
+    "importance": 6
   },
   {
     "id": "arab-spring",
@@ -10216,6 +10216,6 @@
     ],
     "description": "India's Chandrayaan-3 successfully lands near the lunar south pole, making India the fourth country to achieve a soft lunar landing and the first to land near the south pole. The mission discovers evidence of sulfur and other elements in the lunar soil, generating major scientific interest.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 3
   }
 ]

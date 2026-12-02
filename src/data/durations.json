@@ -182,7 +182,7 @@
       "Politics"
     ],
     "region": "Middle East",
-    "importance": 6,
+    "importance": 8,
     "kind": "period",
     "significance": "The collapse ended the Bronze Age world of palaces, scribes and long-distance trade, and Greece lost the art of writing for centuries. In the recovery that followed, iron came into wide use and new peoples, among them the Phoenicians and the Israelites, rose to prominence.",
     "approximate": true,
@@ -215,7 +215,7 @@
       "Politics"
     ],
     "region": "East Asia",
-    "importance": 6,
+    "importance": 8,
     "kind": "state",
     "approximate": true,
     "dateDisplay": "c. 1046–256 BCE; the start is disputed (1122–1027 BCE), the end is fixed"
@@ -231,7 +231,7 @@
       "Technology"
     ],
     "region": "Africa",
-    "importance": 6,
+    "importance": 8,
     "kind": "period",
     "significance": "The Bantu expansion shaped the language map of Africa: Bantu languages, from Swahili and Lingala to Zulu, are spoken today by hundreds of millions of people. It also spread farming and ironworking across the south of the continent, the base on which later states such as Great Zimbabwe and Kongo grew.",
     "approximate": true,
@@ -297,7 +297,7 @@
       "War"
     ],
     "region": "Europe",
-    "importance": 6,
+    "importance": 8,
     "kind": "state",
     "significance": "Alexander's conquests spread Greek language and culture from Egypt to Afghanistan, beginning the Hellenistic age.",
     "approximate": true,
@@ -314,7 +314,7 @@
       "Religion"
     ],
     "region": "Global",
-    "importance": 5,
+    "importance": 8,
     "kind": "period",
     "significance": "The idea of an Axial Age points out that Buddhism, Confucianism, Greek philosophy and the teaching of the Hebrew prophets all took shape, largely independently, within a few centuries. Scholars still argue whether that reflects a real shared turning point or a pattern drawn afterwards.",
     "approximate": true,
@@ -475,7 +475,7 @@
       "War"
     ],
     "region": "Europe",
-    "importance": 3,
+    "importance": 5,
     "kind": "period"
   },
   {
@@ -505,7 +505,7 @@
       "War"
     ],
     "region": "Europe",
-    "importance": 5,
+    "importance": 8,
     "kind": "period"
   },
   {
@@ -582,7 +582,7 @@
       "War"
     ],
     "region": "Europe",
-    "importance": 5,
+    "importance": 7,
     "kind": "period"
   },
   {
@@ -679,7 +679,7 @@
       "Politics"
     ],
     "region": "Europe",
-    "importance": 5,
+    "importance": 7,
     "kind": "period"
   },
   {
@@ -966,7 +966,7 @@
       "Religion"
     ],
     "region": "Middle East",
-    "importance": 6,
+    "importance": 8,
     "kind": "state",
     "significance": "Its conquests carried Islam and Arabic far beyond Arabia, and the disputes over who should lead it, ending in civil war, led to the division between Sunni and Shia Muslims."
   },
@@ -1010,7 +1010,7 @@
       "Culture"
     ],
     "region": "Middle East",
-    "importance": 5,
+    "importance": 8,
     "kind": "period",
     "current": true
   },
@@ -1282,7 +1282,7 @@
       "Arts"
     ],
     "region": "Africa",
-    "importance": 6,
+    "importance": 4,
     "kind": "state",
     "significance": "Constructed without mortar from granite blocks, Great Zimbabwe's Hill Complex and Great Enclosure stand as the largest pre-colonial stone structures in sub-Saharan Africa. Its trade links connected southern African goldfields to Indian Ocean merchants as far away as Persia and China.",
     "approximate": true
@@ -1590,7 +1590,7 @@
       "Politics"
     ],
     "region": "Europe",
-    "importance": 7,
+    "importance": 5,
     "kind": "period",
     "significance": "The prolonged conflict ended English territorial ambitions on the French mainland, strengthened royal taxation and standing armies on both sides, and fostered distinct French and English national identities. Battlefield innovations such as the English longbow and French siege artillery also transformed medieval warfare."
   },
@@ -1779,7 +1779,7 @@
       "Culture"
     ],
     "region": "Global",
-    "importance": 5,
+    "importance": 8,
     "kind": "period",
     "current": true
   },
@@ -1828,7 +1828,7 @@
       "Politics"
     ],
     "region": "Middle East",
-    "importance": 5,
+    "importance": 7,
     "kind": "state"
   },
   {
@@ -1859,7 +1859,7 @@
       "Politics"
     ],
     "region": "Europe",
-    "importance": 5,
+    "importance": 8,
     "kind": "period",
     "current": true
   },
@@ -2190,7 +2190,7 @@
       "Politics"
     ],
     "region": "Europe",
-    "importance": 6,
+    "importance": 8,
     "kind": "state",
     "significance": "In less than a century it went from a new union to the centre of a world empire and the first industrial economy."
   },
@@ -2420,7 +2420,7 @@
       "Culture"
     ],
     "region": "North America",
-    "importance": 3,
+    "importance": 5,
     "kind": "period"
   },
   {
@@ -2447,7 +2447,7 @@
       "War"
     ],
     "region": "North America",
-    "importance": 8,
+    "importance": 6,
     "kind": "period",
     "significance": "Preserved the United States as a single nation, strengthened federal authority over individual states, and accelerated Northern industrialization while leaving deep regional divisions and unresolved struggles over racial equality."
   },
@@ -2491,7 +2491,7 @@
       "Politics"
     ],
     "region": "East Asia",
-    "importance": 5,
+    "importance": 7,
     "kind": "period"
   },
   {
@@ -2549,7 +2549,7 @@
       "Politics"
     ],
     "region": "Africa",
-    "importance": 5,
+    "importance": 8,
     "kind": "period"
   },
   {
@@ -2689,7 +2689,7 @@
       "Politics"
     ],
     "region": "East Asia",
-    "importance": 5,
+    "importance": 7,
     "kind": "period"
   },
   {
@@ -2813,7 +2813,7 @@
       "Politics"
     ],
     "region": "Global",
-    "importance": 7,
+    "importance": 9,
     "kind": "period",
     "significance": "Decolonization ended most European empires within a generation and remade the world map. It shaped the Cold War, as new states chose sides or stayed non-aligned, and left many borders, economies and conflicts that colonial rule had drawn.",
     "approximate": true,
@@ -2845,7 +2845,7 @@
       "Social"
     ],
     "region": "Africa",
-    "importance": 7,
+    "importance": 5,
     "kind": "period",
     "significance": "Turned racial segregation into a complete legal system of white minority rule: every South African was classified by race, the remaining non-white voters lost the vote, and millions were forced from their homes. It provoked decades of resistance, international sanctions and boycotts."
   },
@@ -2885,7 +2885,7 @@
       "Politics"
     ],
     "region": "North America",
-    "importance": 8,
+    "importance": 6,
     "kind": "period",
     "significance": "Dismantled legal racial segregation and disenfranchisement across the American South through mass nonviolent protest and legal challenges, securing federal protections for voting and equal access that inspired broader rights movements in the United States and abroad."
   },
@@ -2991,7 +2991,7 @@
       "Politics"
     ],
     "region": "Africa",
-    "importance": 8,
+    "importance": 5,
     "kind": "period",
     "significance": "Ended white minority rule through negotiation rather than full-scale civil war, leading to South Africa's first democratic elections with all races voting, and to the Truth and Reconciliation Commission, a widely studied model for confronting past abuses."
   },
@@ -3083,7 +3083,7 @@
       "Culture"
     ],
     "region": "Global",
-    "importance": 8,
+    "importance": 6,
     "kind": "period",
     "significance": "Caused millions of deaths and severe global economic disruption, brought the first approved mRNA vaccines, and accelerated remote work and digital commerce, while straining health systems and deepening debates over public health mandates and supply chains."
   }
