@@ -2714,16 +2714,16 @@ INSERT INTO "entities" VALUES('jesus-of-nazareth','period','reviewed','2026-12-0
 INSERT INTO "entities" VALUES('guru-nanak','period','reviewed','2026-12-02 03:31:43','2026-12-02 03:32:33');
 INSERT INTO "entities" VALUES('shivaji','period','reviewed','2026-12-02 03:31:43','2026-12-02 03:32:33');
 INSERT INTO "entities" VALUES('srinivasa-ramanujan','period','reviewed','2026-12-02 03:31:43','2026-12-02 03:32:33');
-INSERT INTO "entities" VALUES('britain-abolishes-colonial-slavery','event','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('russia-emancipates-serfs','event','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('brazil-abolishes-slavery','event','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('slavery-convention','event','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('mauritania-abolishes-slavery','event','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('slavery-greece-rome','period','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('spartacus-revolt','period','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('trans-saharan-slave-trade','period','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('indian-ocean-slave-trade','period','proposed','2026-12-02 13:23:00',NULL);
-INSERT INTO "entities" VALUES('zanj-rebellion','period','proposed','2026-12-02 13:23:00',NULL);
+INSERT INTO "entities" VALUES('britain-abolishes-colonial-slavery','event','reviewed','2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entities" VALUES('russia-emancipates-serfs','event','reviewed','2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entities" VALUES('brazil-abolishes-slavery','event','reviewed','2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entities" VALUES('slavery-convention','event','reviewed','2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entities" VALUES('mauritania-abolishes-slavery','event','reviewed','2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entities" VALUES('slavery-greece-rome','period','reviewed','2026-12-02 13:23:00','2026-12-02 13:26:57');
+INSERT INTO "entities" VALUES('spartacus-revolt','period','reviewed','2026-12-02 13:23:00','2026-12-02 13:26:57');
+INSERT INTO "entities" VALUES('trans-saharan-slave-trade','period','reviewed','2026-12-02 13:23:00','2026-12-02 13:26:57');
+INSERT INTO "entities" VALUES('indian-ocean-slave-trade','period','reviewed','2026-12-02 13:23:00','2026-12-02 13:26:57');
+INSERT INTO "entities" VALUES('zanj-rebellion','period','reviewed','2026-12-02 13:23:00','2026-12-02 13:26:57');
 CREATE TABLE entity_categories (
   entity_id TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,
   facet     TEXT NOT NULL CHECK (facet IN ('event', 'span')),
@@ -5066,25 +5066,25 @@ INSERT INTO "entity_countries" VALUES('guru-nanak',1,'IN','high','reviewed',NULL
 INSERT INTO "entity_countries" VALUES('shivaji',0,'IN','high','reviewed',NULL,'location');
 INSERT INTO "entity_countries" VALUES('srinivasa-ramanujan',0,'IN','high','reviewed',NULL,'location');
 INSERT INTO "entity_countries" VALUES('srinivasa-ramanujan',1,'GB','high','reviewed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('britain-abolishes-colonial-slavery',0,'GB','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('russia-emancipates-serfs',0,'RU','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('brazil-abolishes-slavery',0,'BR','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('slavery-convention',0,'CH','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('mauritania-abolishes-slavery',0,'MR','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('slavery-greece-rome',0,'GR','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('slavery-greece-rome',1,'IT','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('spartacus-revolt',0,'IT','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',0,'ML','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',1,'NE','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',2,'NG','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',3,'LY','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',4,'MA','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',5,'EG','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('indian-ocean-slave-trade',0,'TZ','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('indian-ocean-slave-trade',1,'KE','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('indian-ocean-slave-trade',2,'MZ','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('indian-ocean-slave-trade',3,'IN','high','proposed',NULL,'location');
-INSERT INTO "entity_countries" VALUES('zanj-rebellion',0,'IQ','high','proposed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('britain-abolishes-colonial-slavery',0,'GB','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('russia-emancipates-serfs',0,'RU','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('brazil-abolishes-slavery',0,'BR','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('slavery-convention',0,'CH','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('mauritania-abolishes-slavery',0,'MR','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('slavery-greece-rome',0,'GR','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('slavery-greece-rome',1,'IT','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('spartacus-revolt',0,'IT','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',0,'ML','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',1,'NE','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',2,'NG','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',3,'LY','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',4,'MA','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('trans-saharan-slave-trade',5,'EG','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('indian-ocean-slave-trade',0,'TZ','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('indian-ocean-slave-trade',1,'KE','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('indian-ocean-slave-trade',2,'MZ','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('indian-ocean-slave-trade',3,'IN','high','reviewed',NULL,'location');
+INSERT INTO "entity_countries" VALUES('zanj-rebellion',0,'IQ','high','reviewed',NULL,'location');
 CREATE TABLE entity_phases (
   id             INTEGER PRIMARY KEY,
   entity_id      TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,  -- the span
@@ -5742,16 +5742,16 @@ INSERT INTO "entity_significance" VALUES('jesus-of-nazareth','His followers foun
 INSERT INTO "entity_significance" VALUES('guru-nanak','The faith he founded, carried on by nine later Gurus and the Guru Granth Sahib, became a major community of the Punjab and today has about 25 to 30 million followers worldwide. His teaching of equality is honoured in the langar, a free kitchen open to all.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 03:31:43','2026-12-02 03:32:33');
 INSERT INTO "entity_significance" VALUES('shivaji','The Maratha state he founded grew after his death into the Maratha Empire, for part of the eighteenth century the leading power in much of India, weakening the Mughals. In Maharashtra he is a central figure of regional identity, and his forts and navy are still celebrated.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 03:31:43','2026-12-02 03:32:33');
 INSERT INTO "entity_significance" VALUES('srinivasa-ramanujan','His notebooks opened new lines in number theory, partitions and modular forms that mathematicians are still proving and using, some of them later in physics. He became a lasting symbol of unrecognised talent, and his birthday is India''s National Mathematics Day.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 03:31:43','2026-12-02 03:32:33');
-INSERT INTO "entity_significance" VALUES('britain-abolishes-colonial-slavery','Ended slavery in the British Caribbean and strengthened Britain''s campaign against the slave trade and slavery abroad. The compensation was so large that the loans raised to pay it were finally paid off by British taxpayers only in 2015.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('russia-emancipates-serfs','Ended serfdom, the last large system of unfree labour in Europe, and began Alexander II''s Great Reforms of courts, local government and the army. Heavy land payments left many peasants poor and resentful, one of the pressures behind the revolutions of the early twentieth century.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('brazil-abolishes-slavery','Ended more than three centuries of slavery in Brazil. The freed received no land or support, which left a lasting racial gap in wealth, and planters'' anger at abolition helped bring down the monarchy the following year.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('slavery-convention','Its definition of slavery, as exercising the powers of ownership over a person, is still the basis of international law. The United Nations took over the convention in 1953 and extended it in 1956 to debt bondage, serfdom and forced marriage.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('mauritania-abolishes-slavery','Marks the formal end of legal slavery worldwide, but shows that abolition on paper is not the end of slavery. The International Labour Organization estimates that about fifty million people lived in modern slavery, including forced labour and forced marriage, in 2021.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('slavery-greece-rome','Greek and Roman writers treated slavery as natural. Aristotle''s idea of ''natural slaves'' and Roman slave law were later cited to justify slavery in medieval and early modern Europe and in its American colonies, for example in the Valladolid debate.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('spartacus-revolt','The largest of Rome''s slave revolts frightened Rome''s elite, but there is no sign it aimed to end slavery, which went on unchanged. Since the eighteenth century Spartacus has become a symbol of resistance to oppression, in politics, novels and films.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('trans-saharan-slave-trade','Together with the Red Sea and Indian Ocean trades, it moved millions of Africans over many centuries and enriched Sahelian states and North African cities. Some historians trace ideas linking dark skin with slavery to this trade, before the Atlantic one.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('indian-ocean-slave-trade','It linked East Africa to the economies of Arabia, Persia and India for over a thousand years, leaving African-descended communities such as the Siddis of India. Britain''s pressure on the Sultan of Zanzibar to close its slave market in 1873 marked its long decline.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
-INSERT INTO "entity_significance" VALUES('zanj-rebellion','One of the largest slave revolts in history, it drained Abbasid resources during a time of crisis and helped weaken the caliphate''s central power. Historians debate how far it was a slave revolt, since free Arabs and others also joined it.','proposed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00',NULL);
+INSERT INTO "entity_significance" VALUES('britain-abolishes-colonial-slavery','Ended slavery in the British Caribbean and strengthened Britain''s campaign against the slave trade and slavery abroad. The compensation was so large that the loans raised to pay it were finally paid off by British taxpayers only in 2015.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entity_significance" VALUES('russia-emancipates-serfs','Ended serfdom, the last large system of unfree labour in Europe, and began Alexander II''s Great Reforms of courts, local government and the army. Heavy land payments left many peasants poor and resentful, one of the pressures behind the revolutions of the early twentieth century.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entity_significance" VALUES('brazil-abolishes-slavery','Ended more than three centuries of slavery in Brazil. The freed received no land or support, which left a lasting racial gap in wealth, and planters'' anger at abolition helped bring down the monarchy the following year.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entity_significance" VALUES('slavery-convention','Its definition of slavery, as exercising the powers of ownership over a person, is still the basis of international law. The United Nations took over the convention in 1953 and extended it in 1956 to debt bondage, serfdom and forced marriage.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entity_significance" VALUES('mauritania-abolishes-slavery','Marks the formal end of legal slavery worldwide, but shows that abolition on paper is not the end of slavery. The International Labour Organization estimates that about fifty million people lived in modern slavery, including forced labour and forced marriage, in 2021.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:30:24');
+INSERT INTO "entity_significance" VALUES('slavery-greece-rome','Greek and Roman writers treated slavery as natural. Aristotle''s idea of ''natural slaves'' and Roman slave law were later cited to justify slavery in medieval and early modern Europe and in its American colonies, for example in the Valladolid debate.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:26:57');
+INSERT INTO "entity_significance" VALUES('spartacus-revolt','The largest of Rome''s slave revolts frightened Rome''s elite, but there is no sign it aimed to end slavery, which went on unchanged. Since the eighteenth century Spartacus has become a symbol of resistance to oppression, in politics, novels and films.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:26:57');
+INSERT INTO "entity_significance" VALUES('trans-saharan-slave-trade','Together with the Red Sea and Indian Ocean trades, it moved millions of Africans over many centuries and enriched Sahelian states and North African cities. Some historians trace ideas linking dark skin with slavery to this trade, before the Atlantic one.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:26:57');
+INSERT INTO "entity_significance" VALUES('indian-ocean-slave-trade','It linked East Africa to the economies of Arabia, Persia and India for over a thousand years, leaving African-descended communities such as the Siddis of India. Britain''s pressure on the Sultan of Zanzibar to close its slave market in 1873 marked its long decline.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:26:57');
+INSERT INTO "entity_significance" VALUES('zanj-rebellion','One of the largest slave revolts in history, it drained Abbasid resources during a time of crisis and helped weaken the caliphate''s central power. Historians debate how far it was a slave revolt, since free Arabs and others also joined it.','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-12-02 13:23:00','2026-12-02 13:26:57');
 CREATE TABLE entity_sources (
   entity_id  TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,
   source_id  INTEGER NOT NULL REFERENCES sources(id) ON DELETE CASCADE,
@@ -6135,7 +6135,7 @@ INSERT INTO "entity_sources" VALUES('indian-rebellion-1857',360,'proposed','titl
 INSERT INTO "entity_sources" VALUES('british-raj',361,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('first-oil-well',362,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('american-civil-war',363,'reviewed','title_match','high',NULL);
-INSERT INTO "entity_sources" VALUES('emancipation-proclamation',364,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('emancipation-proclamation',364,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('abolition-slavery-us',365,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('lincoln-assassination',366,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('meiji-restoration',367,'reviewed','title_match','high',NULL);
@@ -6356,7 +6356,7 @@ INSERT INTO "entity_sources" VALUES('aztec-empire-peak',577,'reviewed','ai_draft
 INSERT INTO "entity_sources" VALUES('renaissance-shakespeare',578,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('mughal-empire-zenith-aurangzeb',311,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('unification-germany',579,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('partition-of-africa-colonial',580,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('partition-of-africa-colonial',580,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('decolonization-africa',581,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('martin-luther-king-speech',582,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('maurya-empire-founded',583,'reviewed','ai_drafted','high',NULL);
@@ -6469,16 +6469,16 @@ INSERT INTO "entity_sources" VALUES('jesus-of-nazareth',685,'reviewed','ai_draft
 INSERT INTO "entity_sources" VALUES('guru-nanak',270,'reviewed','ai_drafted',NULL,NULL);
 INSERT INTO "entity_sources" VALUES('shivaji',303,'reviewed','ai_drafted',NULL,NULL);
 INSERT INTO "entity_sources" VALUES('srinivasa-ramanujan',380,'reviewed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('britain-abolishes-colonial-slavery',686,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('russia-emancipates-serfs',687,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('brazil-abolishes-slavery',688,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('slavery-convention',689,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('mauritania-abolishes-slavery',690,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('slavery-greece-rome',691,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('spartacus-revolt',692,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('trans-saharan-slave-trade',693,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('indian-ocean-slave-trade',694,'proposed','ai_drafted',NULL,NULL);
-INSERT INTO "entity_sources" VALUES('zanj-rebellion',695,'proposed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('britain-abolishes-colonial-slavery',686,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('russia-emancipates-serfs',687,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('brazil-abolishes-slavery',688,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('slavery-convention',689,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('mauritania-abolishes-slavery',690,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('slavery-greece-rome',691,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('spartacus-revolt',692,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('trans-saharan-slave-trade',693,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('indian-ocean-slave-trade',694,'reviewed','ai_drafted',NULL,NULL);
+INSERT INTO "entity_sources" VALUES('zanj-rebellion',695,'reviewed','ai_drafted',NULL,NULL);
 CREATE TABLE event_aliases (
   entity_id TEXT NOT NULL REFERENCES events(entity_id) ON DELETE CASCADE,
   position  INTEGER NOT NULL,
@@ -10784,7 +10784,7 @@ CREATE TABLE journeys (
 INSERT INTO "journeys" VALUES('rise-and-fall-of-empires','The Rise and Fall of Empires','An empire is a state that rules many different peoples, usually after conquering them. This journey visits eight empires over about two and a half thousand years. At each stop, look at the bar: how quickly the empire grew, how long it held together, and what came after it. Not every empire simply fell. Some split apart, some changed into something new, and some were taken apart piece by piece.','Look back along the row of bars. Persia and Byzantium were conquered; Alexander''s empire and the Mongols'' split apart; Rome''s western half broke up while its eastern half went on; the Ottoman and Mughal empires changed over centuries before their final end; and the British Empire was dismantled colony by colony. Many of them left languages, laws and religions that outlived them by centuries.','Which empire lasted longest, and what do the long-lived ones have in common?',0,'reviewed','ai_drafted:claude-opus-5-5','Ottoman stop added (has phases; the bridge from Byzantium). The British Empire span is proposed with this batch: approve it first, or the journey waits.','2026-11-22 03:11:23');
 INSERT INTO "journeys" VALUES('history-of-ideas','The History of Ideas','Some of history''s biggest changes happened in people''s heads. This journey follows ideas about how to live, how to rule and how the world works, from teachers in India, China and Greece to the scientists and philosophers of early modern Europe. Look for the moments when ideas travelled: translated, argued over and built on by people far away.','Ideas travelled along this journey. Greek philosophy was preserved and extended in Arabic, translated into Latin in medieval Europe and studied anew in the Renaissance. Meanwhile the teachings of the Buddha and Confucius spread across Asia, where they still shape the lives of hundreds of millions of people.','Which of these ideas do you still meet in everyday life?',1,'reviewed','ai_drafted:claude-opus-5-5','Starts with the Axial Age as a frame, then India, China and Greece as contemporaries (Confucius was born before Socrates, so doc 16''s order isn''t chronological). Mahavira and the Greek philosophy span are proposed with this batch.','2026-11-22 03:11:23');
 INSERT INTO "journeys" VALUES('how-the-modern-world-emerged','How the Modern World Emerged','The world you live in, with its nation-states, factories, global trade and ideas about rights, took shape over the last five centuries. This journey follows the main threads: ocean voyages that connected the continents, empires and slavery, new science and machines, revolutions, two world wars and the end of empires. Watch how the bars crowd together as you get closer to today.','In about five hundred years the world went from regions linked by a few sea routes to one connected system. Many of its features, from global trade and nation-states to industrial technology and ideas of equal rights, appeared along this journey, and so did its wars and inequalities.','Which stop do you think changed the most people''s lives, and why?',2,'reviewed','ai_drafted:claude-opus-5-5','Colonial expansion is split in two: conquest and slavery early, the Scramble for Africa after the Industrial Revolution (whose steamships, quinine and guns made it possible). Globalization is a stop of three events, not a span: historians date its start anywhere from 1500 to 1990.','2026-11-22 03:11:23');
-INSERT INTO "journeys" VALUES('history-of-slavery','The History of Slavery','Slavery, in which people are owned or forced to work by others, existed in many societies around the world for thousands of years. This journey follows it from ancient law codes, through the great slave trades, to the long and uneven work of abolition and its legacies today. It also looks at how enslaved people resisted. Watch how slavery took different forms: chattel slavery, serfdom and debt bondage were not the same.','Slavery was once found almost everywhere and accepted by most societies; within about two centuries it was outlawed everywhere. Resistance by enslaved people, religious and moral campaigns, economic change and war all played a part, in different mixes in different places. Its legacies remain, in the African diasporas of the Americas, the Middle East and India, and in inequalities that outlived abolition.','Choose one country on this journey. What mattered most in ending slavery there: resistance by the enslaved, campaigns, economics or war?',3,'proposed','ai_drafted:claude-opus-5-5','Stops 2, 3, 4, 8, 9, 11 and 12 use items proposed in the same batch (2026-12-02_claude_slavery_items.json): approve those first, or the journey waits. Accuracy choices: serfdom is named as distinct from slavery; numbers are ranges or SlaveVoyages figures; resistance has its own stops (Spartacus, the Zanj, Haiti).','2026-12-02 13:23:14');
+INSERT INTO "journeys" VALUES('history-of-slavery','The History of Slavery','Slavery, in which people are owned or forced to work by others, existed in many societies around the world for thousands of years. This journey follows it from ancient law codes, through the great slave trades, to the long and uneven work of abolition and its legacies today. It also looks at how enslaved people resisted. Watch how slavery took different forms: chattel slavery, serfdom and debt bondage were not the same.','Slavery was once found almost everywhere and accepted by most societies; within about two centuries it was outlawed everywhere. Resistance by enslaved people, religious and moral campaigns, economic change and war all played a part, in different mixes in different places. Its legacies remain, in the African diasporas of the Americas, the Middle East and India, and in inequalities that outlived abolition.','Choose one country on this journey. What mattered most in ending slavery there: resistance by the enslaved, campaigns, economics or war?',3,'reviewed','ai_drafted:claude-opus-5-5','Stops 2, 3, 4, 8, 9, 11 and 12 use items proposed in the same batch (2026-12-02_claude_slavery_items.json): approve those first, or the journey waits. Accuracy choices: serfdom is named as distinct from slavery; numbers are ranges or SlaveVoyages figures; resistance has its own stops (Spartacus, the Zanj, Haiti).','2026-12-02 13:23:14');
 CREATE TABLE learning_content_groups (
   id            INTEGER PRIMARY KEY,
   entity_id     TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,
@@ -12864,12 +12864,12 @@ INSERT INTO "relationships" VALUES(545,'birth-of-shivaji','began','shivaji','Shi
 INSERT INTO "relationships" VALUES(546,'shivaji-crowned-chhatrapati','part_of','shivaji','His coronation at Raigad formally made his kingdom independent.','high','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 03:31:43');
 INSERT INTO "relationships" VALUES(547,'death-of-shivaji','ended','shivaji','Shivaji died at Raigad, leaving the kingdom to his son Sambhaji.','high','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 03:31:43');
 INSERT INTO "relationships" VALUES(548,'ramanujan-born','began','srinivasa-ramanujan','Ramanujan was born in Erode, in present-day Tamil Nadu.','high','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 03:31:43');
-INSERT INTO "relationships" VALUES(549,'spartacus-revolt','part_of','roman-republic','The revolt was fought in Italy against the armies of the late Republic.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
-INSERT INTO "relationships" VALUES(550,'zanj-rebellion','part_of','abbasid-caliphate','The revolt held southern Iraq against the Abbasid caliphs for fourteen years.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
-INSERT INTO "relationships" VALUES(551,'indian-ocean-slave-trade','contributed_to','zanj-rebellion','Many rebels were enslaved East Africans shipped to Iraq to clear the salt flats near Basra.','medium','proposed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
-INSERT INTO "relationships" VALUES(552,'abolition-slavery-britain','preceded','britain-abolishes-colonial-slavery','Britain banned the slave trade first, and slavery itself in its colonies twenty-six years later.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
-INSERT INTO "relationships" VALUES(553,'russia-emancipates-serfs','part_of','russian-empire','The emancipation was Alexander II''s reform within the Russian Empire.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
-INSERT INTO "relationships" VALUES(554,'league-of-nations-founded','enabled','slavery-convention','The League''s Temporary Slavery Commission prepared the treaty its members signed.','high','proposed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
+INSERT INTO "relationships" VALUES(549,'spartacus-revolt','part_of','roman-republic','The revolt was fought in Italy against the armies of the late Republic.','high','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
+INSERT INTO "relationships" VALUES(550,'zanj-rebellion','part_of','abbasid-caliphate','The revolt held southern Iraq against the Abbasid caliphs for fourteen years.','high','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
+INSERT INTO "relationships" VALUES(551,'indian-ocean-slave-trade','contributed_to','zanj-rebellion','Many rebels were enslaved East Africans shipped to Iraq to clear the salt flats near Basra.','medium','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
+INSERT INTO "relationships" VALUES(552,'abolition-slavery-britain','preceded','britain-abolishes-colonial-slavery','Britain banned the slave trade first, and slavery itself in its colonies twenty-six years later.','high','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
+INSERT INTO "relationships" VALUES(553,'russia-emancipates-serfs','part_of','russian-empire','The emancipation was Alexander II''s reform within the Russian Empire.','high','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
+INSERT INTO "relationships" VALUES(554,'league-of-nations-founded','enabled','slavery-convention','The League''s Temporary Slavery Commission prepared the treaty its members signed.','high','reviewed','ai_drafted:claude-opus-5-5','2026-12-02 13:23:00');
 CREATE TABLE review_log (
   id        INTEGER PRIMARY KEY,
   at        TEXT NOT NULL DEFAULT (datetime('now')),
@@ -15465,6 +15465,45 @@ INSERT INTO "review_log" VALUES(2584,'2026-12-02 03:39:24','missing-wanted','mis
 INSERT INTO "review_log" VALUES(2585,'2026-12-02 03:39:24','missing-wanted','missing:192','Taiping Rebellion — Ram in chat 2026-12-01: the candidates are good; for the three new journeys (doc 18 item 7)','cli');
 INSERT INTO "review_log" VALUES(2586,'2026-12-02 03:39:24','missing-wanted','missing:193','The Troubles — Ram in chat 2026-12-01: the candidates are good; for the three new journeys (doc 18 item 7)','cli');
 INSERT INTO "review_log" VALUES(2587,'2026-12-02 13:23:14','load-journey','history-of-slavery','''The History of Slavery'': 12 stops from ai_drafted:claude-opus-5-5','cli');
+INSERT INTO "review_log" VALUES(2588,'2026-12-02 13:26:57','approve-draft','slavery-greece-rome',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2589,'2026-12-02 13:26:57','approve-draft','spartacus-revolt',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2590,'2026-12-02 13:26:57','approve-draft','trans-saharan-slave-trade',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2591,'2026-12-02 13:26:57','approve-draft','indian-ocean-slave-trade',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2592,'2026-12-02 13:26:57','approve-draft','zanj-rebellion',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2593,'2026-12-02 13:27:31','approve-countries','slavery-greece-rome',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2594,'2026-12-02 13:27:31','approve-countries','spartacus-revolt',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2595,'2026-12-02 13:27:31','approve-countries','trans-saharan-slave-trade',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2596,'2026-12-02 13:27:31','approve-countries','indian-ocean-slave-trade',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2597,'2026-12-02 13:27:31','approve-countries','zanj-rebellion',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2598,'2026-12-02 13:27:31','approve-countries','britain-abolishes-colonial-slavery',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2599,'2026-12-02 13:27:31','approve-countries','russia-emancipates-serfs',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2600,'2026-12-02 13:27:31','approve-countries','brazil-abolishes-slavery',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2601,'2026-12-02 13:27:31','approve-countries','slavery-convention',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2602,'2026-12-02 13:27:31','approve-countries','mauritania-abolishes-slavery',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2603,'2026-12-02 13:28:21','approve-link','spartacus-revolt','link #549: spartacus-revolt part_of roman-republic','dashboard');
+INSERT INTO "review_log" VALUES(2604,'2026-12-02 13:28:21','approve-link','zanj-rebellion','link #550: zanj-rebellion part_of abbasid-caliphate','dashboard');
+INSERT INTO "review_log" VALUES(2605,'2026-12-02 13:28:21','approve-link','indian-ocean-slave-trade','link #551: indian-ocean-slave-trade contributed_to zanj-rebellion','dashboard');
+INSERT INTO "review_log" VALUES(2606,'2026-12-02 13:28:21','approve-link','abolition-slavery-britain','link #552: abolition-slavery-britain preceded britain-abolishes-colonial-slavery','dashboard');
+INSERT INTO "review_log" VALUES(2607,'2026-12-02 13:28:21','approve-link','russia-emancipates-serfs','link #553: russia-emancipates-serfs part_of russian-empire','dashboard');
+INSERT INTO "review_log" VALUES(2608,'2026-12-02 13:28:21','approve-link','league-of-nations-founded','link #554: league-of-nations-founded enabled slavery-convention','dashboard');
+INSERT INTO "review_log" VALUES(2609,'2026-12-02 13:28:34','approve-significance','britain-abolishes-colonial-slavery',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2610,'2026-12-02 13:28:34','approve-significance','russia-emancipates-serfs',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2611,'2026-12-02 13:28:34','approve-significance','brazil-abolishes-slavery',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2612,'2026-12-02 13:28:34','approve-significance','slavery-convention',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2613,'2026-12-02 13:28:34','approve-significance','mauritania-abolishes-slavery',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2614,'2026-12-02 13:28:47','approve-source','britain-abolishes-colonial-slavery','Slavery Abolition Act 1833','dashboard');
+INSERT INTO "review_log" VALUES(2615,'2026-12-02 13:28:47','approve-source','russia-emancipates-serfs','Emancipation reform of 1861','dashboard');
+INSERT INTO "review_log" VALUES(2616,'2026-12-02 13:28:47','approve-source','brazil-abolishes-slavery','Lei Áurea','dashboard');
+INSERT INTO "review_log" VALUES(2617,'2026-12-02 13:28:47','approve-source','slavery-convention','1926 Slavery Convention','dashboard');
+INSERT INTO "review_log" VALUES(2618,'2026-12-02 13:28:47','approve-source','mauritania-abolishes-slavery','Slavery in Mauritania','dashboard');
+INSERT INTO "review_log" VALUES(2619,'2026-12-02 13:29:40','approve-journey','history-of-slavery','','dashboard');
+INSERT INTO "review_log" VALUES(2620,'2026-12-02 13:30:04','approve-source','emancipation-proclamation','Emancipation Proclamation','dashboard');
+INSERT INTO "review_log" VALUES(2621,'2026-12-02 13:30:04','approve-source','partition-of-africa-colonial','Congo Free State','dashboard');
+INSERT INTO "review_log" VALUES(2622,'2026-12-02 13:30:24','approve-draft','britain-abolishes-colonial-slavery',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2623,'2026-12-02 13:30:24','approve-draft','russia-emancipates-serfs',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2624,'2026-12-02 13:30:24','approve-draft','brazil-abolishes-slavery',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2625,'2026-12-02 13:30:24','approve-draft','slavery-convention',NULL,'dashboard');
+INSERT INTO "review_log" VALUES(2626,'2026-12-02 13:30:24','approve-draft','mauritania-abolishes-slavery',NULL,'dashboard');
 CREATE TABLE sources (
   id         INTEGER PRIMARY KEY,
   kind       TEXT NOT NULL DEFAULT 'wikipedia' CHECK (kind IN ('wikipedia', 'web', 'book')),

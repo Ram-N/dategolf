@@ -3616,6 +3616,48 @@
       "target": "srinivasa-ramanujan",
       "why": "Ramanujan was born in Erode, in present-day Tamil Nadu.",
       "confidence": "high"
+    },
+    {
+      "source": "spartacus-revolt",
+      "type": "part_of",
+      "target": "roman-republic",
+      "why": "The revolt was fought in Italy against the armies of the late Republic.",
+      "confidence": "high"
+    },
+    {
+      "source": "zanj-rebellion",
+      "type": "part_of",
+      "target": "abbasid-caliphate",
+      "why": "The revolt held southern Iraq against the Abbasid caliphs for fourteen years.",
+      "confidence": "high"
+    },
+    {
+      "source": "indian-ocean-slave-trade",
+      "type": "contributed_to",
+      "target": "zanj-rebellion",
+      "why": "Many rebels were enslaved East Africans shipped to Iraq to clear the salt flats near Basra.",
+      "confidence": "medium"
+    },
+    {
+      "source": "abolition-slavery-britain",
+      "type": "preceded",
+      "target": "britain-abolishes-colonial-slavery",
+      "why": "Britain banned the slave trade first, and slavery itself in its colonies twenty-six years later.",
+      "confidence": "high"
+    },
+    {
+      "source": "russia-emancipates-serfs",
+      "type": "part_of",
+      "target": "russian-empire",
+      "why": "The emancipation was Alexander II's reform within the Russian Empire.",
+      "confidence": "high"
+    },
+    {
+      "source": "league-of-nations-founded",
+      "type": "enabled",
+      "target": "slavery-convention",
+      "why": "The League's Temporary Slavery Commission prepared the treaty its members signed.",
+      "confidence": "high"
     }
   ]
 }

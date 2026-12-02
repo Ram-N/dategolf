@@ -5560,6 +5560,26 @@
     "importance": 5
   },
   {
+    "id": "britain-abolishes-colonial-slavery",
+    "name": "Britain Abolishes Slavery in Its Colonies",
+    "year": 1833,
+    "categories": [
+      "Social",
+      "Politics"
+    ],
+    "region": "Europe",
+    "aliases": [
+      "Slavery Abolition Act",
+      "British emancipation",
+      "Emancipation Act",
+      "abolition of slavery in the British Empire"
+    ],
+    "description": "Parliament passes the Slavery Abolition Act, freeing about eight hundred thousand enslaved people in most of the British Empire, mainly in the Caribbean. The freed must first serve years of unpaid 'apprenticeship', and the government pays slave owners twenty million pounds in compensation; the formerly enslaved receive nothing.",
+    "difficulty": "medium",
+    "importance": 5,
+    "significance": "Ended slavery in the British Caribbean and strengthened Britain's campaign against the slave trade and slavery abroad. The compensation was so large that the loans raised to pay it were finally paid off by British taxpayers only in 2015."
+  },
+  {
     "id": "queen-victoria-accession",
     "name": "Queen Victoria Ascends to the Throne",
     "year": 1837,
@@ -5884,6 +5904,26 @@
     "difficulty": "easy",
     "importance": 4,
     "significance": "The bombardment turned the secession crisis into open warfare, opening the American Civil War. President Abraham Lincoln immediately called for seventy-five thousand state militia volunteers to suppress the rebellion, prompting Virginia, Arkansas, Tennessee and North Carolina to secede and join the Confederacy."
+  },
+  {
+    "id": "russia-emancipates-serfs",
+    "name": "Russia Emancipates the Serfs",
+    "year": 1861,
+    "categories": [
+      "Social",
+      "Politics"
+    ],
+    "region": "Europe",
+    "aliases": [
+      "Emancipation Reform",
+      "Emancipation Manifesto",
+      "end of serfdom in Russia",
+      "Alexander II's emancipation"
+    ],
+    "description": "Tsar Alexander II frees about twenty-three million privately owned serfs across the Russian Empire. Serfs were bound to their lords and the land, and in Russia could even be sold, which made serfdom there close to slavery. The freed peasants must pay for their land through decades of redemption payments.",
+    "difficulty": "medium",
+    "importance": 6,
+    "significance": "Ended serfdom, the last large system of unfree labour in Europe, and began Alexander II's Great Reforms of courts, local government and the army. Heavy land payments left many peasants poor and resentful, one of the pressures behind the revolutions of the early twentieth century."
   },
   {
     "id": "emancipation-proclamation",
@@ -6307,6 +6347,26 @@
     "description": "Nikola Tesla demonstrates the practical viability of alternating current electrical systems, which can transmit power over long distances far more efficiently than Edison's direct current. Backed by George Westinghouse, AC eventually wins the War of Currents and becomes the global standard for electrical power.",
     "difficulty": "medium",
     "importance": 4
+  },
+  {
+    "id": "brazil-abolishes-slavery",
+    "name": "Brazil Abolishes Slavery",
+    "year": 1888,
+    "categories": [
+      "Social",
+      "Politics"
+    ],
+    "region": "South America",
+    "aliases": [
+      "Golden Law",
+      "Lei Áurea",
+      "Princess Isabel",
+      "Brazilian abolition"
+    ],
+    "description": "Princess Isabel, ruling while her father Emperor Pedro II is abroad, signs the Golden Law, freeing all of Brazil's roughly seven hundred thousand remaining slaves at once, without compensation for owners. Brazil, which had received more enslaved Africans than any other country, is the last nation in the Americas to abolish slavery.",
+    "difficulty": "medium",
+    "importance": 5,
+    "significance": "Ended more than three centuries of slavery in Brazil. The freed received no land or support, which left a lasting racial gap in wealth, and planters' anger at abolition helped bring down the monarchy the following year."
   },
   {
     "id": "japan-meiji-constitution",
@@ -7008,6 +7068,25 @@
     "difficulty": "medium",
     "importance": 4,
     "significance": "Showed that moving images could be sent electrically, spurring the race to build television, a mass medium that reshaped twentieth-century politics, advertising, news and shared popular culture worldwide."
+  },
+  {
+    "id": "slavery-convention",
+    "name": "League of Nations Adopts the Slavery Convention",
+    "year": 1926,
+    "categories": [
+      "Politics",
+      "Social"
+    ],
+    "region": "Global",
+    "aliases": [
+      "Slavery Convention",
+      "Geneva Slavery Convention",
+      "International Slavery Convention"
+    ],
+    "description": "Meeting in Geneva, members of the League of Nations sign the Slavery Convention, the first international treaty to define slavery and to commit governments to end it 'in all its forms', progressively and as soon as possible, together with the slave trade.",
+    "difficulty": "hard",
+    "importance": 4,
+    "significance": "Its definition of slavery, as exercising the powers of ownership over a person, is still the basis of international law. The United Nations took over the convention in 1953 and extended it in 1956 to debt bondage, serfdom and forced marriage."
   },
   {
     "id": "chinese-civil-war",
@@ -8945,6 +9024,24 @@
     "description": "The US Centers for Disease Control identifies a mysterious immune deficiency syndrome among gay men, marking the official recognition of the AIDS epidemic. The disease goes on to kill over 35 million people worldwide and transforms global public health, sexuality politics, and medical research.",
     "difficulty": "easy",
     "importance": 5
+  },
+  {
+    "id": "mauritania-abolishes-slavery",
+    "name": "Mauritania Abolishes Slavery",
+    "year": 1981,
+    "categories": [
+      "Social",
+      "Politics"
+    ],
+    "region": "Africa",
+    "aliases": [
+      "abolition in Mauritania",
+      "last country to abolish slavery"
+    ],
+    "description": "Mauritania becomes the last country in the world to abolish slavery by law, by decree of its military government. No penalties follow until slavery is made a crime decades later, and campaigners report that hereditary slavery, passed down through families, continues in parts of the country.",
+    "difficulty": "hard",
+    "importance": 3,
+    "significance": "Marks the formal end of legal slavery worldwide, but shows that abolition on paper is not the end of slavery. The International Labour Organization estimates that about fifty million people lived in modern slavery, including forced labour and forced marriage, in 2021."
   },
   {
     "id": "falklands-war",

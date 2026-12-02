@@ -26,14 +26,14 @@
 | error | Contradictory links (A→B and B→A of the same one-way type) | pass |
 | error | Symmetric link not stored in id order | pass |
 | warning | DateLinks 'Year of' label doesn't match the event's year (rename-memory-aid-group) | pass |
-| warning | Link touches a proposed (unpublished) entity | 6 |
+| warning | Link touches a proposed (unpublished) entity | pass |
 | warning | Time spans with the same normalised name | pass |
 | warning | Event names that differ only in case or spacing | pass |
 | warning | Event with no aliases (search falls back to name only) | pass |
 | warning | Imported entity with no import record (provenance lost) | pass |
 | review | Event + time span share one ID (identity decision needed) | pass |
 | review | Legacy CSV rows with no accepted match and no triage outcome | pass |
-| review | Proposed events awaiting approval (not exported; manage.py approve <id>) | 5 |
+| review | Proposed events awaiting approval (not exported; manage.py approve <id>) | pass |
 | review | CSV rows triaged as duplicate / not recommended (incl. date conflicts) | 39 |
 | info | DateFlow-only events (excluded from DatePick and DateGolf) | 7 |
 | warning | Approximate event with no range (set-event-date --display): students see "c." with nothing to explain it | pass |
@@ -41,18 +41,18 @@
 | warning | Span with a date note but not marked approximate (the note is then not exported) | pass |
 | warning | Published event or span with no country tag | pass |
 | info | Entities with an actor but no location (e.g. events on the Moon or Mars) | 3 |
-| review | Links awaiting review (dashboard Review → Links, or approve-links / reject-links) | 6 |
+| review | Links awaiting review (dashboard Review → Links, or approve-links / reject-links) | pass |
 | warning | A span is part_of a person's life (a reign is its own span; only events go inside a life) | pass |
 | review | Life-cycle phases awaiting approval (not exported; dashboard Review → Life cycles) | pass |
 | warning | Life-cycle phases no longer cover their span (its years changed): fix with remove-phases + load-phases | pass |
-| review | Journeys awaiting approval (not exported; dashboard Review → Journeys) | 1 |
+| review | Journeys awaiting approval (not exported; dashboard Review → Journeys) | pass |
 | warning | Approved journey not exported: a stop shows an unpublished item (approve it) or none at all | pass |
 | review | Event → state ties awaiting approval (not exported; dashboard Review → States) | pass |
 | warning | Approved event → state tie not exported: its state is still proposed (approve the span) | pass |
 | review | Memory aids awaiting approval (not exported; dashboard Review → Memory aids) | pass |
 | review | Missing events and spans to decide (dashboard Review → Missing) | 24 |
 | review | Shared ids flagged for a split (Step 3a; do the split with Claude) | pass |
-| review | Country tags awaiting review (manage.py approve-countries) | 10 |
+| review | Country tags awaiting review (manage.py approve-countries) | pass |
 | info | Region labels in use, with their DateFlow lane | 13 |
 | warning | Description mentions a year near the answer (DatePick shows it before the guess) | pass |
 | warning | Alias mentions a year near the answer (DateGolf search would reveal it) | pass |
@@ -76,25 +76,8 @@
 - milestones: 16
 - daily_challenge_dates: 366
 - csv_rows: 310
-- significance_reviewed: 305
-- significance_proposed: 10
-
-## [warning] Link touches a proposed (unpublished) entity
-
-- `552` — abolition-slavery-britain preceded britain-abolishes-colonial-slavery
-- `551` — indian-ocean-slave-trade contributed_to zanj-rebellion
-- `554` — league-of-nations-founded enabled slavery-convention
-- `553` — russia-emancipates-serfs part_of russian-empire
-- `549` — spartacus-revolt part_of roman-republic
-- `550` — zanj-rebellion part_of abbasid-caliphate
-
-## [review] Proposed events awaiting approval (not exported; manage.py approve <id>)
-
-- `britain-abolishes-colonial-slavery` — 1833 · Britain Abolishes Slavery in Its Colonies — Passed 28 August 1833; in force 1 August 1834. It excluded the East India Company's territories, Ceylon and Saint Helena. Apprenticeship ended in 1838.
-- `russia-emancipates-serfs` — 1861 · Russia Emancipates the Serfs — Manifesto of 3 March 1861 (19 February Old Style). State peasants were freed separately in 1866.
-- `brazil-abolishes-slavery` — 1888 · Brazil Abolishes Slavery — Signed 13 May 1888. Brazil received about 4.9 million of the 10.7 million Africans landed in the Americas (SlaveVoyages). No good link target exists in the db (no Empire of Brazil span).
-- `slavery-convention` — 1926 · League of Nations Adopts the Slavery Convention — Signed 25 September 1926; in force 1927. The 1956 Supplementary Convention covers debt bondage, serfdom, servile marriage and child exploitation.
-- `mauritania-abolishes-slavery` — 1981 · Mauritania Abolishes Slavery — Slavery was criminalised in 2007, and the law strengthened in 2015. The ILO, Walk Free and IOM Global Estimates (2022) put modern slavery at 50 million in 2021.
+- significance_reviewed: 315
+- significance_proposed: 0
 
 ## [review] CSV rows triaged as duplicate / not recommended (incl. date conflicts)
 
@@ -154,19 +137,6 @@
 - `moon-landing` — actors only
 - `viking-1-mars` — actors only
 
-## [review] Links awaiting review (dashboard Review → Links, or approve-links / reject-links)
-
-- `549` — spartacus-revolt part_of roman-republic — The revolt was fought in Italy against the armies of the late Republic.
-- `550` — zanj-rebellion part_of abbasid-caliphate — The revolt held southern Iraq against the Abbasid caliphs for fourteen years.
-- `551` — indian-ocean-slave-trade contributed_to zanj-rebellion — Many rebels were enslaved East Africans shipped to Iraq to clear the salt flats near Basra.
-- `552` — abolition-slavery-britain preceded britain-abolishes-colonial-slavery — Britain banned the slave trade first, and slavery itself in its colonies twenty-six years later.
-- `553` — russia-emancipates-serfs part_of russian-empire — The emancipation was Alexander II's reform within the Russian Empire.
-- `554` — league-of-nations-founded enabled slavery-convention — The League's Temporary Slavery Commission prepared the treaty its members signed.
-
-## [review] Journeys awaiting approval (not exported; dashboard Review → Journeys)
-
-- `history-of-slavery` — The History of Slavery
-
 ## [review] Missing events and spans to decide (dashboard Review → Missing)
 
 - `174` — event · Thera Eruption (-1600) · wanted
@@ -193,19 +163,6 @@
 - `193` — span · The Troubles (1968) · wanted
 - `183` — event · Bhola Cyclone (1970) · wanted
 - `184` — event · Tōhoku Earthquake and Tsunami (2011) · wanted
-
-## [review] Country tags awaiting review (manage.py approve-countries)
-
-- `brazil-abolishes-slavery` — high
-- `britain-abolishes-colonial-slavery` — high
-- `indian-ocean-slave-trade` — high
-- `mauritania-abolishes-slavery` — high
-- `russia-emancipates-serfs` — high
-- `slavery-convention` — high
-- `slavery-greece-rome` — high
-- `spartacus-revolt` — high
-- `trans-saharan-slave-trade` — high
-- `zanj-rebellion` — high
 
 ## [info] Region labels in use, with their DateFlow lane
 

@@ -322,6 +322,23 @@
     "current": true
   },
   {
+    "id": "slavery-greece-rome",
+    "name": "Slavery in Ancient Greece and Rome",
+    "startYear": -800,
+    "endYear": 500,
+    "description": "Chattel slavery, in which people were owned as property, was a normal part of Greek and Roman society: enslaved people, many of them war captives, worked in households, farms, mines and workshops. Some were freed, and in Rome a freed slave could become a citizen.",
+    "categories": [
+      "Social",
+      "Economy"
+    ],
+    "region": "Europe",
+    "importance": 6,
+    "kind": "period",
+    "significance": "Greek and Roman writers treated slavery as natural. Aristotle's idea of 'natural slaves' and Roman slave law were later cited to justify slavery in medieval and early modern Europe and in its American colonies, for example in the Valladolid debate.",
+    "approximate": true,
+    "dateDisplay": "c. 800 BCE–500 CE (a frame: slavery existed before and continued after)"
+  },
+  {
     "id": "neo-babylonian-empire",
     "name": "Neo-Babylonian Empire",
     "startYear": -626,
@@ -704,6 +721,21 @@
     "dateDisplay": "c. 100 BCE–550 CE (its decline and the burning of its centre are dated within decades)"
   },
   {
+    "id": "spartacus-revolt",
+    "name": "Spartacus's Revolt",
+    "startYear": -73,
+    "endYear": -71,
+    "description": "The Third Servile War, in which the gladiator Spartacus and other escaped slaves raised an army of tens of thousands in Italy and defeated several Roman forces before Crassus crushed them; about six thousand captives were crucified along the Appian Way.",
+    "categories": [
+      "War",
+      "Social"
+    ],
+    "region": "Europe",
+    "importance": 4,
+    "kind": "period",
+    "significance": "The largest of Rome's slave revolts frightened Rome's elite, but there is no sign it aimed to end slavery, which went on unchanged. Since the eighteenth century Spartacus has become a symbol of resistance to oppression, in politics, novels and films."
+  },
+  {
     "id": "pax-romana-period",
     "name": "Pax Romana",
     "startYear": -27,
@@ -993,6 +1025,23 @@
     "significance": "Its conquests carried Islam and Arabic far beyond Arabia, and the disputes over who should lead it, ending in civil war, led to the division between Sunni and Shia Muslims."
   },
   {
+    "id": "indian-ocean-slave-trade",
+    "name": "Indian Ocean Slave Trade",
+    "startYear": 650,
+    "endYear": 1900,
+    "description": "Traders shipped enslaved people from East Africa to Arabia, the Persian Gulf and India, and in the nineteenth century to clove plantations on Zanzibar. European traders also carried enslaved people to plantation islands such as Mauritius and Réunion.",
+    "categories": [
+      "Economy",
+      "Social"
+    ],
+    "region": "Africa",
+    "importance": 5,
+    "kind": "period",
+    "significance": "It linked East Africa to the economies of Arabia, Persia and India for over a thousand years, leaving African-descended communities such as the Siddis of India. Britain's pressure on the Sultan of Zanzibar to close its slave market in 1873 marked its long decline.",
+    "approximate": true,
+    "dateDisplay": "c. 650–1900 (trading existed earlier; the dates frame its main phase)"
+  },
+  {
     "id": "srivijaya",
     "name": "Srivijaya",
     "startYear": 650,
@@ -1008,6 +1057,23 @@
     "kind": "state",
     "significance": "Controlling the sea lanes between India and Tang and Song China, Srivijaya became an indispensable hub of Indian Ocean trade and Vajrayana Buddhist learning, visited by Chinese pilgrims like Yijing. Its maritime network helped spread Malay as the regional lingua franca.",
     "approximate": true
+  },
+  {
+    "id": "trans-saharan-slave-trade",
+    "name": "Trans-Saharan Slave Trade",
+    "startYear": 650,
+    "endYear": 1900,
+    "description": "Caravans across the Sahara carried enslaved people, many of them women and children, from West and Central Africa to North Africa and the Middle East, alongside gold, salt and other goods. Estimates of the numbers run to several million over more than a thousand years, with wide uncertainty.",
+    "categories": [
+      "Economy",
+      "Social"
+    ],
+    "region": "Africa",
+    "importance": 5,
+    "kind": "period",
+    "significance": "Together with the Red Sea and Indian Ocean trades, it moved millions of Africans over many centuries and enriched Sahelian states and North African cities. Some historians trace ideas linking dark skin with slavery to this trade, before the Atlantic one.",
+    "approximate": true,
+    "dateDisplay": "c. 650–1900 (it existed earlier and lingered into the twentieth century)"
   },
   {
     "id": "umayyad-caliphate",
@@ -1123,6 +1189,21 @@
     "importance": 6,
     "kind": "state",
     "approximate": true
+  },
+  {
+    "id": "zanj-rebellion",
+    "name": "Zanj Rebellion",
+    "startYear": 869,
+    "endYear": 883,
+    "description": "A revolt in southern Iraq, centred on enslaved East Africans forced to clear salt flats near Basra and led by Ali ibn Muhammad. The rebels held much of the region for over a decade and sacked Basra before Abbasid armies defeated them.",
+    "categories": [
+      "War",
+      "Social"
+    ],
+    "region": "Middle East",
+    "importance": 4,
+    "kind": "period",
+    "significance": "One of the largest slave revolts in history, it drained Abbasid resources during a time of crisis and helped weaken the caliphate's central power. Historians debate how far it was a slave revolt, since free Arabs and others also joined it."
   },
   {
     "id": "kievan-rus",

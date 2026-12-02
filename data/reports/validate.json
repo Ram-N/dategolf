@@ -9,8 +9,8 @@
     "milestones": 16,
     "daily_challenge_dates": 366,
     "csv_rows": 310,
-    "significance_reviewed": 305,
-    "significance_proposed": 10
+    "significance_reviewed": 315,
+    "significance_proposed": 0
   },
   "checks": [
     {
@@ -160,33 +160,8 @@
     {
       "severity": "warning",
       "check": "Link touches a proposed (unpublished) entity",
-      "count": 6,
-      "rows": [
-        [
-          552,
-          "abolition-slavery-britain preceded britain-abolishes-colonial-slavery"
-        ],
-        [
-          551,
-          "indian-ocean-slave-trade contributed_to zanj-rebellion"
-        ],
-        [
-          554,
-          "league-of-nations-founded enabled slavery-convention"
-        ],
-        [
-          553,
-          "russia-emancipates-serfs part_of russian-empire"
-        ],
-        [
-          549,
-          "spartacus-revolt part_of roman-republic"
-        ],
-        [
-          550,
-          "zanj-rebellion part_of abbasid-caliphate"
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "warning",
@@ -227,29 +202,8 @@
     {
       "severity": "review",
       "check": "Proposed events awaiting approval (not exported; manage.py approve <id>)",
-      "count": 5,
-      "rows": [
-        [
-          "britain-abolishes-colonial-slavery",
-          "1833 · Britain Abolishes Slavery in Its Colonies — Passed 28 August 1833; in force 1 August 1834. It excluded the East India Company's territories, Ceylon and Saint Helena. Apprenticeship ended in 1838."
-        ],
-        [
-          "russia-emancipates-serfs",
-          "1861 · Russia Emancipates the Serfs — Manifesto of 3 March 1861 (19 February Old Style). State peasants were freed separately in 1866."
-        ],
-        [
-          "brazil-abolishes-slavery",
-          "1888 · Brazil Abolishes Slavery — Signed 13 May 1888. Brazil received about 4.9 million of the 10.7 million Africans landed in the Americas (SlaveVoyages). No good link target exists in the db (no Empire of Brazil span)."
-        ],
-        [
-          "slavery-convention",
-          "1926 · League of Nations Adopts the Slavery Convention — Signed 25 September 1926; in force 1927. The 1956 Supplementary Convention covers debt bondage, serfdom, servile marriage and child exploitation."
-        ],
-        [
-          "mauritania-abolishes-slavery",
-          "1981 · Mauritania Abolishes Slavery — Slavery was criminalised in 2007, and the law strengthened in 2015. The ILO, Walk Free and IOM Global Estimates (2022) put modern slavery at 50 million in 2021."
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "review",
@@ -495,33 +449,8 @@
     {
       "severity": "review",
       "check": "Links awaiting review (dashboard Review → Links, or approve-links / reject-links)",
-      "count": 6,
-      "rows": [
-        [
-          549,
-          "spartacus-revolt part_of roman-republic — The revolt was fought in Italy against the armies of the late Republic."
-        ],
-        [
-          550,
-          "zanj-rebellion part_of abbasid-caliphate — The revolt held southern Iraq against the Abbasid caliphs for fourteen years."
-        ],
-        [
-          551,
-          "indian-ocean-slave-trade contributed_to zanj-rebellion — Many rebels were enslaved East Africans shipped to Iraq to clear the salt flats near Basra."
-        ],
-        [
-          552,
-          "abolition-slavery-britain preceded britain-abolishes-colonial-slavery — Britain banned the slave trade first, and slavery itself in its colonies twenty-six years later."
-        ],
-        [
-          553,
-          "russia-emancipates-serfs part_of russian-empire — The emancipation was Alexander II's reform within the Russian Empire."
-        ],
-        [
-          554,
-          "league-of-nations-founded enabled slavery-convention — The League's Temporary Slavery Commission prepared the treaty its members signed."
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "warning",
@@ -544,13 +473,8 @@
     {
       "severity": "review",
       "check": "Journeys awaiting approval (not exported; dashboard Review → Journeys)",
-      "count": 1,
-      "rows": [
-        [
-          "history-of-slavery",
-          "The History of Slavery"
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "warning",
@@ -688,49 +612,8 @@
     {
       "severity": "review",
       "check": "Country tags awaiting review (manage.py approve-countries)",
-      "count": 10,
-      "rows": [
-        [
-          "brazil-abolishes-slavery",
-          "high"
-        ],
-        [
-          "britain-abolishes-colonial-slavery",
-          "high"
-        ],
-        [
-          "indian-ocean-slave-trade",
-          "high"
-        ],
-        [
-          "mauritania-abolishes-slavery",
-          "high"
-        ],
-        [
-          "russia-emancipates-serfs",
-          "high"
-        ],
-        [
-          "slavery-convention",
-          "high"
-        ],
-        [
-          "slavery-greece-rome",
-          "high"
-        ],
-        [
-          "spartacus-revolt",
-          "high"
-        ],
-        [
-          "trans-saharan-slave-trade",
-          "high"
-        ],
-        [
-          "zanj-rebellion",
-          "high"
-        ]
-      ]
+      "count": 0,
+      "rows": []
     },
     {
       "severity": "info",
