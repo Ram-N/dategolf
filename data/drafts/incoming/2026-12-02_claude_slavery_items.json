@@ -1,0 +1,307 @@
+{
+  "origin": "ai_drafted:claude-opus-5-5",
+  "about": "The slavery journey's gap items (164-173): ancient slavery, two Islamic-era trades, two revolts, four abolitions and the 1926 convention.",
+  "events": [
+    {
+      "id": "britain-abolishes-colonial-slavery",
+      "name": "Britain Abolishes Slavery in Its Colonies",
+      "year": 1833,
+      "approximate": false,
+      "region": "Europe",
+      "categories": [
+        "Social",
+        "Politics"
+      ],
+      "aliases": [
+        "Slavery Abolition Act",
+        "British emancipation",
+        "Emancipation Act",
+        "abolition of slavery in the British Empire"
+      ],
+      "description": "Parliament passes the Slavery Abolition Act, freeing about eight hundred thousand enslaved people in most of the British Empire, mainly in the Caribbean. The freed must first serve years of unpaid 'apprenticeship', and the government pays slave owners twenty million pounds in compensation; the formerly enslaved receive nothing.",
+      "difficulty": "medium",
+      "importance": 5,
+      "countries": [
+        "GB"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+      "significance": "Ended slavery in the British Caribbean and strengthened Britain's campaign against the slave trade and slavery abroad. The compensation was so large that the loans raised to pay it were finally paid off by British taxpayers only in 2015.",
+      "note": "Passed 28 August 1833; in force 1 August 1834. It excluded the East India Company's territories, Ceylon and Saint Helena. Apprenticeship ended in 1838.",
+      "fills_missing": 169
+    },
+    {
+      "id": "russia-emancipates-serfs",
+      "name": "Russia Emancipates the Serfs",
+      "year": 1861,
+      "approximate": false,
+      "region": "Europe",
+      "categories": [
+        "Social",
+        "Politics"
+      ],
+      "aliases": [
+        "Emancipation Reform",
+        "Emancipation Manifesto",
+        "end of serfdom in Russia",
+        "Alexander II's emancipation"
+      ],
+      "description": "Tsar Alexander II frees about twenty-three million privately owned serfs across the Russian Empire. Serfs were bound to their lords and the land, and in Russia could even be sold, which made serfdom there close to slavery. The freed peasants must pay for their land through decades of redemption payments.",
+      "difficulty": "medium",
+      "importance": 6,
+      "countries": [
+        "RU"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861",
+      "significance": "Ended serfdom, the last large system of unfree labour in Europe, and began Alexander II's Great Reforms of courts, local government and the army. Heavy land payments left many peasants poor and resentful, one of the pressures behind the revolutions of the early twentieth century.",
+      "note": "Manifesto of 3 March 1861 (19 February Old Style). State peasants were freed separately in 1866.",
+      "fills_missing": 170
+    },
+    {
+      "id": "brazil-abolishes-slavery",
+      "name": "Brazil Abolishes Slavery",
+      "year": 1888,
+      "approximate": false,
+      "region": "South America",
+      "categories": [
+        "Social",
+        "Politics"
+      ],
+      "aliases": [
+        "Golden Law",
+        "Lei Áurea",
+        "Princess Isabel",
+        "Brazilian abolition"
+      ],
+      "description": "Princess Isabel, ruling while her father Emperor Pedro II is abroad, signs the Golden Law, freeing all of Brazil's roughly seven hundred thousand remaining slaves at once, without compensation for owners. Brazil, which had received more enslaved Africans than any other country, is the last nation in the Americas to abolish slavery.",
+      "difficulty": "medium",
+      "importance": 5,
+      "countries": [
+        "BR"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lei_%C3%81urea",
+      "significance": "Ended more than three centuries of slavery in Brazil. The freed received no land or support, which left a lasting racial gap in wealth, and planters' anger at abolition helped bring down the monarchy the following year.",
+      "note": "Signed 13 May 1888. Brazil received about 4.9 million of the 10.7 million Africans landed in the Americas (SlaveVoyages). No good link target exists in the db (no Empire of Brazil span).",
+      "fills_missing": 171
+    },
+    {
+      "id": "slavery-convention",
+      "name": "League of Nations Adopts the Slavery Convention",
+      "year": 1926,
+      "approximate": false,
+      "region": "Global",
+      "categories": [
+        "Politics",
+        "Social"
+      ],
+      "aliases": [
+        "Slavery Convention",
+        "Geneva Slavery Convention",
+        "International Slavery Convention"
+      ],
+      "description": "Meeting in Geneva, members of the League of Nations sign the Slavery Convention, the first international treaty to define slavery and to commit governments to end it 'in all its forms', progressively and as soon as possible, together with the slave trade.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "CH"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1926_Slavery_Convention",
+      "significance": "Its definition of slavery, as exercising the powers of ownership over a person, is still the basis of international law. The United Nations took over the convention in 1953 and extended it in 1956 to debt bondage, serfdom and forced marriage.",
+      "note": "Signed 25 September 1926; in force 1927. The 1956 Supplementary Convention covers debt bondage, serfdom, servile marriage and child exploitation.",
+      "fills_missing": 172
+    },
+    {
+      "id": "mauritania-abolishes-slavery",
+      "name": "Mauritania Abolishes Slavery",
+      "year": 1981,
+      "approximate": false,
+      "region": "Africa",
+      "categories": [
+        "Social",
+        "Politics"
+      ],
+      "aliases": [
+        "abolition in Mauritania",
+        "last country to abolish slavery"
+      ],
+      "description": "Mauritania becomes the last country in the world to abolish slavery by law, by decree of its military government. No penalties follow until slavery is made a crime decades later, and campaigners report that hereditary slavery, passed down through families, continues in parts of the country.",
+      "difficulty": "hard",
+      "importance": 3,
+      "countries": [
+        "MR"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Slavery_in_Mauritania",
+      "significance": "Marks the formal end of legal slavery worldwide, but shows that abolition on paper is not the end of slavery. The International Labour Organization estimates that about fifty million people lived in modern slavery, including forced labour and forced marriage, in 2021.",
+      "note": "Slavery was criminalised in 2007, and the law strengthened in 2015. The ILO, Walk Free and IOM Global Estimates (2022) put modern slavery at 50 million in 2021.",
+      "fills_missing": 173
+    }
+  ],
+  "spans": [
+    {
+      "id": "slavery-greece-rome",
+      "kind": "period",
+      "name": "Slavery in Ancient Greece and Rome",
+      "start_year": -800,
+      "end_year": 500,
+      "approximate": true,
+      "date_display": "c. 800 BCE–500 CE (a frame: slavery existed before and continued after)",
+      "region": "Europe",
+      "categories": [
+        "Social",
+        "Economy"
+      ],
+      "description": "Chattel slavery, in which people were owned as property, was a normal part of Greek and Roman society: enslaved people, many of them war captives, worked in households, farms, mines and workshops. Some were freed, and in Rome a freed slave could become a citizen.",
+      "importance": 6,
+      "countries": [
+        "GR",
+        "IT"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Rome",
+      "significance": "Greek and Roman writers treated slavery as natural. Aristotle's idea of 'natural slaves' and Roman slave law were later cited to justify slavery in medieval and early modern Europe and in its American colonies, for example in the Valladolid debate.",
+      "note": "The dates are a frame (archaic Greece to the end of the Western Empire), not a beginning or end of slavery. Freed slaves of Roman citizens generally became citizens, with some limits.",
+      "fills_missing": 164
+    },
+    {
+      "id": "spartacus-revolt",
+      "kind": "period",
+      "name": "Spartacus's Revolt",
+      "start_year": -73,
+      "end_year": -71,
+      "approximate": false,
+      "region": "Europe",
+      "categories": [
+        "War",
+        "Social"
+      ],
+      "description": "The Third Servile War, in which the gladiator Spartacus and other escaped slaves raised an army of tens of thousands in Italy and defeated several Roman forces before Crassus crushed them; about six thousand captives were crucified along the Appian Way.",
+      "importance": 4,
+      "countries": [
+        "IT"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Third_Servile_War",
+      "significance": "The largest of Rome's slave revolts frightened Rome's elite, but there is no sign it aimed to end slavery, which went on unchanged. Since the eighteenth century Spartacus has become a symbol of resistance to oppression, in politics, novels and films.",
+      "note": "Army size estimates run from about 70,000 to 120,000. The crucifixion figure comes from Appian.",
+      "fills_missing": 165
+    },
+    {
+      "id": "trans-saharan-slave-trade",
+      "kind": "period",
+      "name": "Trans-Saharan Slave Trade",
+      "start_year": 650,
+      "end_year": 1900,
+      "approximate": true,
+      "date_display": "c. 650–1900 (it existed earlier and lingered into the twentieth century)",
+      "region": "Africa",
+      "categories": [
+        "Economy",
+        "Social"
+      ],
+      "description": "Caravans across the Sahara carried enslaved people, many of them women and children, from West and Central Africa to North Africa and the Middle East, alongside gold, salt and other goods. Estimates of the numbers run to several million over more than a thousand years, with wide uncertainty.",
+      "importance": 5,
+      "countries": [
+        "ML",
+        "NE",
+        "NG",
+        "LY",
+        "MA",
+        "EG"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Trans-Saharan_slave_trade",
+      "significance": "Together with the Red Sea and Indian Ocean trades, it moved millions of Africans over many centuries and enriched Sahelian states and North African cities. Some historians trace ideas linking dark skin with slavery to this trade, before the Atlantic one.",
+      "note": "Totals are estimates (Austen's figures are often cited) and vary widely; the description gives no single number. The start is the growth of trade after the Arab conquest of North Africa.",
+      "fills_missing": 166
+    },
+    {
+      "id": "indian-ocean-slave-trade",
+      "kind": "period",
+      "name": "Indian Ocean Slave Trade",
+      "start_year": 650,
+      "end_year": 1900,
+      "approximate": true,
+      "date_display": "c. 650–1900 (trading existed earlier; the dates frame its main phase)",
+      "region": "Africa",
+      "categories": [
+        "Economy",
+        "Social"
+      ],
+      "description": "Traders shipped enslaved people from East Africa to Arabia, the Persian Gulf and India, and in the nineteenth century to clove plantations on Zanzibar. European traders also carried enslaved people to plantation islands such as Mauritius and Réunion.",
+      "importance": 5,
+      "countries": [
+        "TZ",
+        "KE",
+        "MZ",
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Indian_Ocean_slave_trade",
+      "significance": "It linked East Africa to the economies of Arabia, Persia and India for over a thousand years, leaving African-descended communities such as the Siddis of India. Britain's pressure on the Sultan of Zanzibar to close its slave market in 1873 marked its long decline.",
+      "note": "The trade predates Islam; the 650 start frames the main phase. Oman is left out of countries (not yet in the countries table).",
+      "fills_missing": 167
+    },
+    {
+      "id": "zanj-rebellion",
+      "kind": "period",
+      "name": "Zanj Rebellion",
+      "start_year": 869,
+      "end_year": 883,
+      "approximate": false,
+      "region": "Middle East",
+      "categories": [
+        "War",
+        "Social"
+      ],
+      "description": "A revolt in southern Iraq, centred on enslaved East Africans forced to clear salt flats near Basra and led by Ali ibn Muhammad. The rebels held much of the region for over a decade and sacked Basra before Abbasid armies defeated them.",
+      "importance": 4,
+      "countries": [
+        "IQ"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Zanj_Rebellion",
+      "significance": "One of the largest slave revolts in history, it drained Abbasid resources during a time of crisis and helped weaken the caliphate's central power. Historians debate how far it was a slave revolt, since free Arabs and others also joined it.",
+      "note": "Basra was sacked in 871. The rebels' make-up and the death toll are debated.",
+      "fills_missing": 168
+    }
+  ],
+  "links": [
+    {
+      "source": "spartacus-revolt",
+      "type": "part_of",
+      "target": "roman-republic",
+      "why": "The revolt was fought in Italy against the armies of the late Republic.",
+      "confidence": "high"
+    },
+    {
+      "source": "zanj-rebellion",
+      "type": "part_of",
+      "target": "abbasid-caliphate",
+      "why": "The revolt held southern Iraq against the Abbasid caliphs for fourteen years.",
+      "confidence": "high"
+    },
+    {
+      "source": "indian-ocean-slave-trade",
+      "type": "contributed_to",
+      "target": "zanj-rebellion",
+      "why": "Many rebels were enslaved East Africans shipped to Iraq to clear the salt flats near Basra.",
+      "confidence": "medium"
+    },
+    {
+      "source": "abolition-slavery-britain",
+      "type": "preceded",
+      "target": "britain-abolishes-colonial-slavery",
+      "why": "Britain banned the slave trade first, and slavery itself in its colonies twenty-six years later.",
+      "confidence": "high"
+    },
+    {
+      "source": "russia-emancipates-serfs",
+      "type": "part_of",
+      "target": "russian-empire",
+      "why": "The emancipation was Alexander II's reform within the Russian Empire.",
+      "confidence": "high"
+    },
+    {
+      "source": "league-of-nations-founded",
+      "type": "enabled",
+      "target": "slavery-convention",
+      "why": "The League's Temporary Slavery Commission prepared the treaty its members signed.",
+      "confidence": "high"
+    }
+  ],
+  "significance": []
+}

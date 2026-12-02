@@ -1,7 +1,7 @@
 {
   "counts": {
-    "events": 521,
-    "time_spans": 201,
+    "events": 526,
+    "time_spans": 206,
     "eras": 5,
     "datelinks_keys": 28,
     "datelinks_groups": 91,
@@ -10,7 +10,7 @@
     "daily_challenge_dates": 366,
     "csv_rows": 310,
     "significance_reviewed": 305,
-    "significance_proposed": 0
+    "significance_proposed": 10
   },
   "checks": [
     {
@@ -160,8 +160,33 @@
     {
       "severity": "warning",
       "check": "Link touches a proposed (unpublished) entity",
-      "count": 0,
-      "rows": []
+      "count": 6,
+      "rows": [
+        [
+          552,
+          "abolition-slavery-britain preceded britain-abolishes-colonial-slavery"
+        ],
+        [
+          551,
+          "indian-ocean-slave-trade contributed_to zanj-rebellion"
+        ],
+        [
+          554,
+          "league-of-nations-founded enabled slavery-convention"
+        ],
+        [
+          553,
+          "russia-emancipates-serfs part_of russian-empire"
+        ],
+        [
+          549,
+          "spartacus-revolt part_of roman-republic"
+        ],
+        [
+          550,
+          "zanj-rebellion part_of abbasid-caliphate"
+        ]
+      ]
     },
     {
       "severity": "warning",
@@ -202,8 +227,29 @@
     {
       "severity": "review",
       "check": "Proposed events awaiting approval (not exported; manage.py approve <id>)",
-      "count": 0,
-      "rows": []
+      "count": 5,
+      "rows": [
+        [
+          "britain-abolishes-colonial-slavery",
+          "1833 · Britain Abolishes Slavery in Its Colonies — Passed 28 August 1833; in force 1 August 1834. It excluded the East India Company's territories, Ceylon and Saint Helena. Apprenticeship ended in 1838."
+        ],
+        [
+          "russia-emancipates-serfs",
+          "1861 · Russia Emancipates the Serfs — Manifesto of 3 March 1861 (19 February Old Style). State peasants were freed separately in 1866."
+        ],
+        [
+          "brazil-abolishes-slavery",
+          "1888 · Brazil Abolishes Slavery — Signed 13 May 1888. Brazil received about 4.9 million of the 10.7 million Africans landed in the Americas (SlaveVoyages). No good link target exists in the db (no Empire of Brazil span)."
+        ],
+        [
+          "slavery-convention",
+          "1926 · League of Nations Adopts the Slavery Convention — Signed 25 September 1926; in force 1927. The 1956 Supplementary Convention covers debt bondage, serfdom, servile marriage and child exploitation."
+        ],
+        [
+          "mauritania-abolishes-slavery",
+          "1981 · Mauritania Abolishes Slavery — Slavery was criminalised in 2007, and the law strengthened in 2015. The ILO, Walk Free and IOM Global Estimates (2022) put modern slavery at 50 million in 2021."
+        ]
+      ]
     },
     {
       "severity": "review",
@@ -449,8 +495,33 @@
     {
       "severity": "review",
       "check": "Links awaiting review (dashboard Review → Links, or approve-links / reject-links)",
-      "count": 0,
-      "rows": []
+      "count": 6,
+      "rows": [
+        [
+          549,
+          "spartacus-revolt part_of roman-republic — The revolt was fought in Italy against the armies of the late Republic."
+        ],
+        [
+          550,
+          "zanj-rebellion part_of abbasid-caliphate — The revolt held southern Iraq against the Abbasid caliphs for fourteen years."
+        ],
+        [
+          551,
+          "indian-ocean-slave-trade contributed_to zanj-rebellion — Many rebels were enslaved East Africans shipped to Iraq to clear the salt flats near Basra."
+        ],
+        [
+          552,
+          "abolition-slavery-britain preceded britain-abolishes-colonial-slavery — Britain banned the slave trade first, and slavery itself in its colonies twenty-six years later."
+        ],
+        [
+          553,
+          "russia-emancipates-serfs part_of russian-empire — The emancipation was Alexander II's reform within the Russian Empire."
+        ],
+        [
+          554,
+          "league-of-nations-founded enabled slavery-convention — The League's Temporary Slavery Commission prepared the treaty its members signed."
+        ]
+      ]
     },
     {
       "severity": "warning",
@@ -473,8 +544,13 @@
     {
       "severity": "review",
       "check": "Journeys awaiting approval (not exported; dashboard Review → Journeys)",
-      "count": 0,
-      "rows": []
+      "count": 1,
+      "rows": [
+        [
+          "history-of-slavery",
+          "The History of Slavery"
+        ]
+      ]
     },
     {
       "severity": "warning",
@@ -503,7 +579,7 @@
     {
       "severity": "review",
       "check": "Missing events and spans to decide (dashboard Review → Missing)",
-      "count": 34,
+      "count": 24,
       "rows": [
         [
           174,
@@ -514,20 +590,12 @@
           "event · Egyptian–Hittite Peace Treaty (-1259) · wanted"
         ],
         [
-          164,
-          "span · Slavery in Ancient Greece and Rome (-800) · wanted"
-        ],
-        [
           148,
           "event · Fall of Nineveh (-612) · wanted"
         ],
         [
           154,
           "span · Hellenistic Kingdoms (-323) · wanted"
-        ],
-        [
-          165,
-          "span · Spartacus's Revolt (-73) · wanted"
         ],
         [
           175,
@@ -538,20 +606,8 @@
           "span · Early Muslim Conquests (622) · wanted"
         ],
         [
-          166,
-          "span · Trans-Saharan Slave Trade (650) · wanted"
-        ],
-        [
-          167,
-          "span · Indian Ocean Slave Trade (700) · wanted"
-        ],
-        [
           186,
           "span · Reconquista (718) · wanted"
-        ],
-        [
-          168,
-          "span · Zanj Rebellion (869) · wanted"
         ],
         [
           187,
@@ -598,28 +654,12 @@
           "event · The Year Without a Summer (1816) · wanted"
         ],
         [
-          169,
-          "event · Britain Abolishes Slavery in Its Colonies (1833) · wanted"
-        ],
-        [
           181,
           "span · Great Irish Famine (1845) · wanted"
         ],
         [
           192,
           "span · Taiping Rebellion (1850) · wanted"
-        ],
-        [
-          170,
-          "event · Russia Emancipates the Serfs (1861) · wanted"
-        ],
-        [
-          171,
-          "event · Brazil Abolishes Slavery (1888) · wanted"
-        ],
-        [
-          172,
-          "event · League of Nations Slavery Convention (1926) · wanted"
         ],
         [
           182,
@@ -632,10 +672,6 @@
         [
           183,
           "event · Bhola Cyclone (1970) · wanted"
-        ],
-        [
-          173,
-          "event · Mauritania Abolishes Slavery (1981) · wanted"
         ],
         [
           184,
@@ -652,8 +688,49 @@
     {
       "severity": "review",
       "check": "Country tags awaiting review (manage.py approve-countries)",
-      "count": 0,
-      "rows": []
+      "count": 10,
+      "rows": [
+        [
+          "brazil-abolishes-slavery",
+          "high"
+        ],
+        [
+          "britain-abolishes-colonial-slavery",
+          "high"
+        ],
+        [
+          "indian-ocean-slave-trade",
+          "high"
+        ],
+        [
+          "mauritania-abolishes-slavery",
+          "high"
+        ],
+        [
+          "russia-emancipates-serfs",
+          "high"
+        ],
+        [
+          "slavery-convention",
+          "high"
+        ],
+        [
+          "slavery-greece-rome",
+          "high"
+        ],
+        [
+          "spartacus-revolt",
+          "high"
+        ],
+        [
+          "trans-saharan-slave-trade",
+          "high"
+        ],
+        [
+          "zanj-rebellion",
+          "high"
+        ]
+      ]
     },
     {
       "severity": "info",
@@ -662,7 +739,7 @@
       "rows": [
         [
           "Europe",
-          "europe · 205 records"
+          "europe · 209 records"
         ],
         [
           "South Asia",
@@ -678,15 +755,15 @@
         ],
         [
           "Middle East",
-          "middle-east · 66 records"
+          "middle-east · 67 records"
         ],
         [
           "Africa",
-          "africa · 58 records"
+          "africa · 61 records"
         ],
         [
           "Global",
-          "global · 41 records"
+          "global · 42 records"
         ],
         [
           "Southeast Asia",
@@ -698,7 +775,7 @@
         ],
         [
           "South America",
-          "americas · 7 records"
+          "americas · 8 records"
         ],
         [
           "Americas",
@@ -788,11 +865,11 @@
       "rows": [
         [
           "events",
-          "343 at import -> 521 now"
+          "343 at import -> 526 now"
         ],
         [
           "time_spans",
-          "98 at import -> 201 now"
+          "98 at import -> 206 now"
         ],
         [
           "datelinks_keys",
