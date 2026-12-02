@@ -353,7 +353,7 @@
     ],
     "description": "The city of Troy, located in present-day northwest Turkey, falls to a coalition of Greek forces after a legendary ten-year siege, according to ancient tradition immortalized in Homer's Iliad. The Trojan horse — a giant wooden horse concealing Greek soldiers — becomes one of history's most enduring stories of deception in warfare. Archaeological excavations at Hisarlik confirm a real Bronze Age city was violently destroyed around this period, lending historical weight to the legend.",
     "difficulty": "easy",
-    "importance": 6,
+    "importance": 4,
     "approximate": true,
     "dateDisplay": "c. 1250–1180 BCE (legendary; Troy VIIa destroyed c. 1180)"
   },
@@ -622,7 +622,7 @@
     ],
     "description": "Siddhartha Gautama is born in Lumbini into a royal family of the Shakya clan. He would later renounce his privileged life and attain enlightenment, becoming the Buddha and founding one of the world's major religions.",
     "difficulty": "easy",
-    "importance": 5,
+    "importance": 3,
     "dateflowOnly": true,
     "approximate": true,
     "dateDisplay": "c. 563 or c. 480 BCE (disputed)"
@@ -646,7 +646,7 @@
     ],
     "description": "Kong Qiu, known to the world as Confucius, is born in the state of Lu in present-day Shandong, China. His teachings on ethics, social harmony, filial piety, and good governance — collected by his disciples in the Analects — shape Chinese civilization for over two millennia. Confucianism becomes the dominant philosophical and political framework across East Asia, profoundly influencing law, education, family structure, and governance from China to Korea, Japan, and Vietnam.",
     "difficulty": "easy",
-    "importance": 8,
+    "importance": 3,
     "significance": "Gave rise to Confucianism, whose emphasis on social harmony, filial piety, and moral governance shaped East Asian society, education, and statecraft for over two millennia.",
     "approximate": true,
     "dateDisplay": "551 BCE (traditional; some sources give 552 BCE)"
@@ -826,7 +826,7 @@
     ],
     "description": "After conquering Egypt from the Persians, Alexander the Great founds the city of Alexandria on the Mediterranean coast, envisioning a great center of Hellenistic culture and commerce linking Greece with Egypt. The city grows into one of the ancient world's largest metropolises and home to the legendary Library of Alexandria, an institution that attracts scholars from across the known world and preserves the accumulated knowledge of antiquity. Alexandria remains the intellectual capital of the Mediterranean world for centuries after Alexander's death.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 6,
     "significance": "Created the foremost intellectual and commercial hub of the Hellenistic world, home to the Great Library and a thriving center of Greek, Egyptian, and Jewish scholarship."
   },
   {
@@ -1315,7 +1315,7 @@
     ],
     "description": "Jesus of Nazareth is executed by crucifixion under the Roman prefect Pontius Pilate in Jerusalem, an event recorded in both Christian scripture and Roman historical sources. His followers' belief in his subsequent resurrection becomes the central doctrine of Christianity, transforming a small Jewish sect into a religion that spreads across the Roman Empire and eventually to every corner of the world. The crucifixion and its theological interpretation remain the defining moment of the Christian faith, observed by over two billion people today.",
     "difficulty": "easy",
-    "importance": 9,
+    "importance": 6,
     "significance": "Belief in his death and resurrection became the core of Christianity, which spread through the Roman Empire, became its official religion in 380, and shaped European art, law, calendars and moral thought for centuries.",
     "approximate": true,
     "dateDisplay": "c. 30–33 CE (most scholars favour 30 or 33)"
@@ -1401,7 +1401,7 @@
     ],
     "description": "Cai Lun, a court official of the Eastern Han dynasty, refines and standardizes the process of making paper from bark, hemp, rags, and fishing nets, presenting his improved method to the emperor. Paper rapidly replaces more expensive and cumbersome writing materials such as silk and bamboo strips. Papermaking spreads westward via the Silk Road over subsequent centuries, transforming record-keeping, administration, literature, and communication across Eurasia.",
     "difficulty": "medium",
-    "importance": 8,
+    "importance": 6,
     "significance": "Provided a lightweight, affordable writing medium that replaced bamboo strips and silk, revolutionizing record-keeping, bureaucracy, and the preservation of knowledge worldwide."
   },
   {
@@ -1837,7 +1837,7 @@
     ],
     "description": "Muhammad ibn Abdullah is born in Mecca, in the Arabian Peninsula, into the Quraysh tribe, the guardians of the Kaaba. He would receive his first divine revelation at the age of forty, beginning the delivery of the message that becomes the Quran. As the founder of Islam, Muhammad's life and teachings shape one of the world's largest religions and transform the political, cultural, and spiritual landscape of the Middle East, Africa, and far beyond.",
     "difficulty": "easy",
-    "importance": 9,
+    "importance": 3,
     "significance": "Began the life of the religious and political leader whose teachings unified the tribes of the Arabian Peninsula and gave rise to Islam, reshaping the spiritual and political map of the Middle East and beyond."
   },
   {
@@ -2183,7 +2183,7 @@
     ],
     "description": "In central Java, builders under the Sailendra dynasty finish Borobudur, a vast Buddhist monument of stone terraces crowned with stupas. Pilgrims climb it in a spiral, passing more than two thousand carved relief panels that tell Buddhist stories, until they reach the open circular terraces at the top.",
     "difficulty": "medium",
-    "importance": 6,
+    "importance": 5,
     "significance": "Borobudur is the largest Buddhist monument in the world and a high point of the Hindu-Buddhist civilization of early Java. Neglected for centuries after the centre of Javanese power moved east, it was restored in the twentieth century and is now a UNESCO World Heritage Site.",
     "approximate": true,
     "dateDisplay": "c. 780–830 (built in stages under the Sailendra dynasty)"
@@ -2519,7 +2519,7 @@
     ],
     "description": "Khmer Emperor Suryavarman II begins building Angkor Wat near Yasodharapura in present-day Cambodia as a vast sandstone temple complex dedicated to the Hindu god Vishnu and intended as his state temple and mausoleum.",
     "difficulty": "easy",
-    "importance": 7,
+    "importance": 5,
     "significance": "Covering more than four hundred acres, Angkor Wat stands as the largest religious monument in the world and the pinnacle of classical Khmer architecture. Later adapted to Theravada Buddhism, it remained an active spiritual center and became Cambodia's enduring national symbol.",
     "approximate": true,
     "dateDisplay": "c. 1113–1150"
@@ -2954,7 +2954,7 @@
     ],
     "description": "Plague, probably originating in Central Asia, spreads across the Mongol world; Chinese records of a great epidemic may mark its early toll, though historians debate this. Carried by fleas on rodents, it travels westward along trade routes, reaches Europe via Crimea and kills an estimated 75-200 million people across Eurasia.",
     "difficulty": "hard",
-    "importance": 4,
+    "importance": 5,
     "approximate": true,
     "dateDisplay": "c. 1331–1346 (where the plague began is debated)"
   },
@@ -3987,7 +3987,7 @@
     ],
     "description": "Queen Elizabeth I grants a royal charter to the East India Company, giving it a monopoly on English trade with the East Indies and the power to wage war and make treaties. Initially focused on spices and textiles, the company gradually transforms into a political and military power, eventually governing large swaths of South Asia directly on behalf of the British Crown. The East India Company becomes the world's most powerful private enterprise and the primary instrument of British colonialism in Asia, ruling India for over 250 years.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 4,
     "significance": "Created a chartered trading monopoly that grew from a commercial venture into a territorial ruler, laying the administrative and military groundwork for British colonial dominance across South Asia."
   },
   {
@@ -5037,7 +5037,7 @@
     ],
     "description": "Scottish economist Adam Smith publishes An Inquiry into the Nature and Causes of the Wealth of Nations on the same day the American colonies declare independence, laying the foundations of modern economic theory. Smith argues that free markets, driven by individual self-interest and coordinated by the 'invisible hand' of price signals, generate prosperity more efficiently than state direction of the economy. The book becomes the foundational text of classical economics, its ideas shaping capitalist policy from the Industrial Revolution to the present day.",
     "difficulty": "medium",
-    "importance": 8,
+    "importance": 6,
     "significance": "Systematized classical economics by arguing that division of labor, competition, and free markets generate national prosperity more effectively than mercantilist tariffs, shaping economic policy across Europe and North America."
   },
   {
@@ -5506,7 +5506,7 @@
     ],
     "description": "George Stephenson's Stockton and Darlington Railway opens in northern England, becoming the first public railway to use steam locomotives to carry passengers and freight on a regular commercial service. The success of the line launches the railway age, with networks expanding rapidly across Britain and then the world, transforming the cost and speed of overland transport beyond anything previously imaginable. Cheap, fast railways reshape economies, settlement patterns, and the conduct of warfare, accelerating the Industrial Revolution and binding global trade together.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 6,
     "significance": "Showed that steam locomotives could haul goods on a public railway, starting a railway age that slashed overland transport costs, connected inland markets and, as networks spread, standardized clock time across whole countries."
   },
   {
@@ -6352,7 +6352,7 @@
     ],
     "description": "Italian inventor Guglielmo Marconi successfully demonstrates wireless telegraphy over increasing distances, building on the theoretical foundations of Maxwell and Hertz to create the first practical radio communication system. Within years he sends signals across the Atlantic Ocean, and the technology is rapidly adopted for maritime communication, military operations, and eventually mass broadcasting. Radio transforms how information is transmitted, making possible the broadcast media that define twentieth-century public life and culture.",
     "difficulty": "medium",
-    "importance": 7,
+    "importance": 6,
     "significance": "Demonstrated practical long-distance wireless signalling with radio waves, bringing ship-to-shore communication and maritime safety, and laying the groundwork for broadcast radio and modern wireless communications."
   },
   {
@@ -6705,7 +6705,7 @@
     ],
     "description": "Bosnian Serb nationalist Gavrilo Princip shoots and kills Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, and his wife Sophie during an official visit to Sarajevo in Bosnia and Herzegovina.",
     "difficulty": "easy",
-    "importance": 8,
+    "importance": 6,
     "significance": "The killings set off the July Crisis, during which Austria-Hungary issued an ultimatum to Serbia and declared war a month later. Europe's interlocking alliance systems rapidly drew Germany, Russia, France and Britain into the First World War."
   },
   {
@@ -7458,7 +7458,7 @@
     ],
     "description": "World War Two concludes with Germany's unconditional surrender in May and Japan's surrender in September following the atomic bombings of Hiroshima and Nagasaki. The war's end reshapes the global order, establishing the United States and Soviet Union as superpowers and laying the groundwork for the Cold War.",
     "difficulty": "easy",
-    "importance": 5
+    "importance": 6
   },
   {
     "id": "nuremberg-trials",
