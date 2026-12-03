@@ -196,6 +196,7 @@ Spans are preferred as stops where a process lasted (the gradual-process rule), 
 | Item | What | Needs |
 |---|---|---|
 | Map view | A map beside the timeline, synced to the view; country tags (116 countries) already exist | Map tiles or a simple world SVG; design |
+| Calendar heat map (#10) | A new view (Ram, 2026-12-03): history as a GitHub-style grid of cells, one per year zoomed in or one per decade zoomed out (5,000 years ≈ 500 cells), shaded by how many events fall in each | Design; how spans fit (open question) |
 | Images | A picture per event or span from Wikimedia, with licences recorded like sources | A media table, licence review |
 | Regional significance | Regional vs. global importance, so regionally important events don't vanish at world zoom | A second importance field, reviewed |
 | Civilization explorer | A dedicated view of one empire: rulers, phases, successors, connections | Rulers as spans (reigns) |
