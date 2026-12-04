@@ -6113,8 +6113,8 @@ INSERT INTO "entity_sources" VALUES('french-revolution-storming-bastille',338,'r
 INSERT INTO "entity_sources" VALUES('haitian-revolution',339,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('abolition-slavery-france',340,'reviewed','ai_drafted','medium',NULL);
 INSERT INTO "entity_sources" VALUES('tipu-sultan-killed',341,'reviewed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('modern',342,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('napoleonic-wars',343,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('modern',342,'reviewed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('napoleonic-wars',343,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('battle-of-trafalgar',344,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('abolition-slavery-britain',345,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('latin-american-independence',346,'reviewed','ai_drafted','high',NULL);
@@ -6125,7 +6125,7 @@ INSERT INTO "entity_sources" VALUES('first-steam-railway',350,'reviewed','ai_dra
 INSERT INTO "entity_sources" VALUES('indian-removal-act',351,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('great-reform-act',352,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('queen-victoria-accession',353,'reviewed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('chinese-opium-ban',354,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('chinese-opium-ban',354,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('opium-wars',355,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('opium-wars-china',356,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('california-gold-rush',357,'reviewed','title_match','high',NULL);
@@ -6140,16 +6140,16 @@ INSERT INTO "entity_sources" VALUES('abolition-slavery-us',365,'proposed','ai_dr
 INSERT INTO "entity_sources" VALUES('lincoln-assassination',366,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('meiji-restoration',367,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('meiji-restoration-japan',368,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('gandhi-born',119,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('suez-canal-opens',369,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('gandhi-born',119,'reviewed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('suez-canal-opens',369,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('battle-of-little-bighorn',371,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('cricket-test-first',372,'reviewed','ai_drafted','medium',NULL);
 INSERT INTO "entity_sources" VALUES('zulu-war',373,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('scramble-for-africa',374,'reviewed','title_match','high',NULL);
-INSERT INTO "entity_sources" VALUES('colonial-africa-berlin',375,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('benz-motorwagen',376,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('indian-national-congress-founded',377,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('construction-eiffel-tower',379,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('colonial-africa-berlin',375,'reviewed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('benz-motorwagen',376,'reviewed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('indian-national-congress-founded',377,'reviewed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('construction-eiffel-tower',379,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('ramanujan-born',380,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('tesla-ac-electricity',381,'reviewed','ai_drafted','medium',NULL);
 INSERT INTO "entity_sources" VALUES('japan-meiji-constitution',382,'proposed','ai_drafted','high',NULL);
@@ -6173,12 +6173,12 @@ INSERT INTO "entity_sources" VALUES('world-war-one',398,'proposed','ai_drafted',
 INSERT INTO "entity_sources" VALUES('russian-revolution',399,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('bolshevik-civil-war',400,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('first-world-war-ends',401,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('spanish-flu',402,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('spanish-flu',402,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('jallianwala-bagh-massacre',403,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('treaty-of-versailles',404,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('indian-independence-movement',131,'reviewed','ai_drafted','medium','The article covers the whole movement; this span is its Gandhian phase.');
 INSERT INTO "entity_sources" VALUES('league-of-nations-founded',405,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('non-cooperation-movement',406,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('non-cooperation-movement',406,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('women-suffrage-us',407,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('ottoman-empire-falls',408,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('soviet-union',409,'reviewed','title_match','high',NULL);
@@ -6187,10 +6187,10 @@ INSERT INTO "entity_sources" VALUES('chinese-civil-war',411,'reviewed','title_ma
 INSERT INTO "entity_sources" VALUES('great-depression',412,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('discovery-of-pluto',413,'proposed','ai_drafted','high','The name redirected to Planets beyond Neptune');
 INSERT INTO "entity_sources" VALUES('first-football-world-cup',414,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('gandhi-salt-march',415,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('gandhi-salt-march',415,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('japanese-empire-manchuria',416,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('hitler-rise-chancellor',417,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('long-march-china',418,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('long-march-china',418,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('rise-of-nazism',419,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('spanish-civil-war',420,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('world-war-2',421,'reviewed','title_match','high',NULL);
@@ -6211,7 +6211,7 @@ INSERT INTO "entity_sources" VALUES('nuremberg-trials',433,'reviewed','title_mat
 INSERT INTO "entity_sources" VALUES('united-nations-founded',434,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('cold-war-begins',132,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('indian-independence',435,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('partition-india-pakistan',436,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('partition-india-pakistan',436,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('apartheid-south-africa',58,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('burma-independence',437,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('ceylon-independence',438,'proposed','ai_drafted','high',NULL);
@@ -6224,8 +6224,8 @@ INSERT INTO "entity_sources" VALUES('korean-war',444,'reviewed','title_match','h
 INSERT INTO "entity_sources" VALUES('eisenhower-elected',445,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('cuban-revolution',446,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('dna-structure-discovered',447,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('civil-rights-movement',448,'proposed','title_match','medium',NULL);
-INSERT INTO "entity_sources" VALUES('french-colonial-algeria',449,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('civil-rights-movement',448,'reviewed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('french-colonial-algeria',449,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('vietnam-partition',450,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('bandung-conference',451,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('vietnam-war',452,'reviewed','title_match','high',NULL);
@@ -6247,15 +6247,15 @@ INSERT INTO "entity_sources" VALUES('cuban-missile-crisis',468,'reviewed','title
 INSERT INTO "entity_sources" VALUES('india-china-war',469,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('south-korea-economic-miracle',470,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('formation-of-malaysia',471,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('jfk-assassination',472,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('jfk-assassination',472,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('partial-test-ban-treaty',474,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('civil-rights-act-us',475,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('death-of-churchill',476,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('death-of-churchill',476,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('green-revolution-india',477,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('singapore-independence',478,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('us-civil-rights-march-selma',479,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('chinese-cultural-revolution',480,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('cultural-revolution',480,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('cultural-revolution',480,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('six-day-war',481,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('moon-landing',482,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('bangladesh-liberation-war',483,'reviewed','title_match','high',NULL);
@@ -6272,7 +6272,7 @@ INSERT INTO "entity_sources" VALUES('tiananmen-one',493,'reviewed','ai_drafted',
 INSERT INTO "entity_sources" VALUES('bhutto-executed',494,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('iran-islamic-revolution',492,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('khmer-rouge-overthrown',495,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('soviet-afghan-war',496,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('soviet-afghan-war',496,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('thatcher-becomes-pm',497,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('iran-iraq-war',498,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('reagan-elected',499,'proposed','ai_drafted','high',NULL);
@@ -6280,7 +6280,7 @@ INSERT INTO "entity_sources" VALUES('aids-epidemic',501,'proposed','ai_drafted',
 INSERT INTO "entity_sources" VALUES('falklands-war',502,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('india-wins-cricket-world-cup',503,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('us-invasion-of-grenada',504,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('bhopal-gas-tragedy',505,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('bhopal-gas-tragedy',505,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('ethiopian-famine',506,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('indira-gandhi-assassination',507,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('operation-blue-star',508,'reviewed','title_match','high',NULL);
@@ -6292,8 +6292,8 @@ INSERT INTO "entity_sources" VALUES('spitak-earthquake',513,'proposed','ai_draft
 INSERT INTO "entity_sources" VALUES('zia-ul-haq-killed',514,'reviewed','ai_drafted','medium',NULL);
 INSERT INTO "entity_sources" VALUES('berlin-wall-falls',515,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('sachin-tendulkar-debut',516,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('tiananmen-square',517,'proposed','title_match','medium',NULL);
-INSERT INTO "entity_sources" VALUES('apartheid-end',518,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('tiananmen-square',517,'reviewed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('apartheid-end',518,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('human-genome-project-period',519,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('mandela-freed',520,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('dissolution-soviet-union',522,'reviewed','title_match','high',NULL);
@@ -6322,7 +6322,7 @@ INSERT INTO "entity_sources" VALUES('suharto-resigns',544,'proposed','ai_drafted
 INSERT INTO "entity_sources" VALUES('kargil-war',545,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('kosovo-war-ends',546,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('brahmos-missile-india',547,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('gujarat-earthquake',548,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('gujarat-earthquake',548,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('september-11-attacks',549,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('war-on-terror',550,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('human-genome-project',519,'proposed','ai_drafted','high',NULL);
@@ -6331,7 +6331,7 @@ INSERT INTO "entity_sources" VALUES('space-shuttle-columbia',552,'reviewed','tit
 INSERT INTO "entity_sources" VALUES('indian-ocean-tsunami-india',553,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('iphone-launched',554,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('chandrayaan-1-launched',555,'proposed','ai_drafted','high',NULL);
-INSERT INTO "entity_sources" VALUES('global-financial-crisis',556,'proposed','title_match','medium',NULL);
+INSERT INTO "entity_sources" VALUES('global-financial-crisis',556,'reviewed','title_match','medium',NULL);
 INSERT INTO "entity_sources" VALUES('mumbai-terrorist-attacks',557,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('arab-spring',558,'reviewed','title_match','high',NULL);
 INSERT INTO "entity_sources" VALUES('osama-bin-laden-killed',559,'proposed','ai_drafted','high',NULL);
@@ -6458,7 +6458,7 @@ INSERT INTO "entity_sources" VALUES('austria-hungary',677,'reviewed','ai_drafted
 INSERT INTO "entity_sources" VALUES('nazi-germany',419,'reviewed','ai_drafted',NULL,NULL);
 INSERT INTO "entity_sources" VALUES('indus-valley-mature',151,'proposed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('mahmud-ghazni-somnath',679,'proposed','ai_drafted','high','Covers Mahmud''s raid of 1026; Mahmud of Ghazni is the alternative');
-INSERT INTO "entity_sources" VALUES('protestant-reformation',680,'proposed','ai_drafted','high',NULL);
+INSERT INTO "entity_sources" VALUES('protestant-reformation',680,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('invention-of-zero',681,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('opium-trade-china-east-india',682,'reviewed','ai_drafted','high',NULL);
 INSERT INTO "entity_sources" VALUES('atlantic-slave-trade',322,'reviewed','ai_drafted',NULL,NULL);
@@ -10707,22 +10707,22 @@ INSERT INTO "journey_stop_items" VALUES('how-the-modern-world-emerged',9,1,'inte
 INSERT INTO "journey_stop_items" VALUES('how-the-modern-world-emerged',9,2,'wto-founded');
 INSERT INTO "journey_stop_items" VALUES('history-of-slavery',0,0,'code-of-hammurabi');
 INSERT INTO "journey_stop_items" VALUES('history-of-slavery',1,0,'slavery-greece-rome');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',1,1,'spartacus-revolt');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',2,0,'trans-saharan-slave-trade');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',2,1,'indian-ocean-slave-trade');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',3,0,'zanj-rebellion');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',4,0,'atlantic-slave-trade');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',4,1,'trans-atlantic-slave-trade-peak');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',5,0,'haitian-revolution');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',6,0,'abolition-slavery-france');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',6,1,'abolition-slavery-britain');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',7,0,'britain-abolishes-colonial-slavery');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',8,0,'russia-emancipates-serfs');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',9,0,'emancipation-proclamation');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',9,1,'abolition-slavery-us');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',10,0,'brazil-abolishes-slavery');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',11,0,'slavery-convention');
-INSERT INTO "journey_stop_items" VALUES('history-of-slavery',11,1,'mauritania-abolishes-slavery');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',2,0,'spartacus-revolt');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',3,0,'trans-saharan-slave-trade');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',3,1,'indian-ocean-slave-trade');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',4,0,'zanj-rebellion');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',5,0,'atlantic-slave-trade');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',5,1,'trans-atlantic-slave-trade-peak');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',6,0,'haitian-revolution');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',7,0,'abolition-slavery-france');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',7,1,'abolition-slavery-britain');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',8,0,'britain-abolishes-colonial-slavery');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',9,0,'russia-emancipates-serfs');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',10,0,'emancipation-proclamation');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',10,1,'abolition-slavery-us');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',11,0,'brazil-abolishes-slavery');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',12,0,'slavery-convention');
+INSERT INTO "journey_stop_items" VALUES('history-of-slavery',12,1,'mauritania-abolishes-slavery');
 CREATE TABLE journey_stops (
   journey_id TEXT NOT NULL REFERENCES journeys(id) ON DELETE CASCADE,
   position   INTEGER NOT NULL,
@@ -10758,17 +10758,18 @@ INSERT INTO "journey_stops" VALUES('how-the-modern-world-emerged',7,'The World W
 INSERT INTO "journey_stops" VALUES('how-the-modern-world-emerged',8,NULL,'Weakened by the war and facing strong independence movements, European powers gave up most of their colonies within a generation, some through negotiation and others after long wars. India and Pakistan, Indonesia, Ghana and Algeria were among dozens of new states, and the membership of the United Nations nearly tripled.',NULL);
 INSERT INTO "journey_stops" VALUES('how-the-modern-world-emerged',9,'A connected world','When the Soviet Union broke up and the Cold War ended, most of the world joined a single global market, and the World Trade Organization was set up to make its rules. In the same years the World Wide Web went public, and goods, money, people and information began to move around the world faster than ever. Historians debate when globalization began; some date it to the voyages at the start of this journey.',NULL);
 INSERT INTO "journey_stops" VALUES('history-of-slavery',0,NULL,'Some of the oldest written laws, from Babylon in Mesopotamia, already treat slavery as normal. Hammurabi''s code sets penalties for helping slaves escape, and limits debt slavery: a man who sold his wife or children to pay a debt could have them back after three years. From the start, law did more to protect owners than the enslaved.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',1,'Slavery in Greece and Rome','In Greece and Rome, many enslaved people were prisoners of war, and they worked everywhere: in homes, fields, mines and workshops. Some were freed, and Rome''s freed slaves could become citizens. In the largest revolt, Spartacus and his followers defeated Roman armies for two years before they were crushed.','Why might societies that prized freedom, like Athens and Rome, also depend on slavery?');
-INSERT INTO "journey_stops" VALUES('history-of-slavery',2,'The Saharan and Indian Ocean trades','For more than a thousand years, enslaved Africans were carried north across the Sahara and east across the Red Sea and the Indian Ocean, to North Africa, Arabia, Persia and India. Many were women and children working in households; some men served as soldiers. The numbers are uncertain, but they ran to millions.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',3,NULL,'In southern Iraq, enslaved East Africans forced to clear the salt flats near Basra rose up and held the region for fourteen years against the Abbasid caliphs. Historians still debate how far it was a slave revolt, because free people joined it too.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',4,'The Atlantic slave trade','From the early 1500s, European traders shipped about 12.5 million Africans across the Atlantic to work on plantations in the Americas; about 10.7 million survived the crossing. In the Americas slavery was hereditary and tied to race: a child of an enslaved mother was born enslaved. The trade peaked in the late eighteenth century.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',5,NULL,'In Saint-Domingue, France''s richest colony, enslaved people rose up and, after thirteen years of war, founded Haiti: the only state born of a successful slave revolt, where slavery was abolished for good.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',6,'France and Britain take the first steps','Abolition came step by step. Revolutionary France abolished slavery in its colonies in 1794, but Napoleon restored it eight years later, and it ended for good only half a century after that. Britain banned its slave trade in 1807 but kept slavery itself, while its navy began patrolling against other nations'' slave ships.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',7,NULL,'Campaigners at home and revolts by the enslaved, such as the great Jamaican rising two years earlier, pushed Britain to abolish slavery in most of its colonies. Slave owners were paid compensation; the freed received nothing and had to work years more as ''apprentices''.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',8,NULL,'Serfdom was a different form of unfree labour: serfs were tied to the land and owed work to their lords. In Russia they could even be sold, which made it close to slavery. In 1861 the tsar freed about twenty-three million of them, but they had to pay for their land for decades.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',9,'Civil war ends slavery in the United States','In the United States, slavery ended through civil war. Lincoln''s Emancipation Proclamation declared enslaved people in the rebelling states free, and the Thirteenth Amendment abolished slavery across the country in 1865. About four million people were freed.','Why did ending slavery in the United States take a war, when Britain ended it by an Act of Parliament?');
-INSERT INTO "journey_stops" VALUES('history-of-slavery',10,NULL,'Brazil, which had received more enslaved Africans than any other country, was the last nation in the Americas to end slavery. The Golden Law freed everyone at once, but gave the freed no land or help.',NULL);
-INSERT INTO "journey_stops" VALUES('history-of-slavery',11,'Slavery in international law','In the twentieth century, ending slavery became international law. The Slavery Convention defined slavery and committed states to end it, and in 1981 Mauritania became the last country to abolish it by law. But a law is not the end: forced labour, debt bondage and forced marriage continue today.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',1,NULL,'In Greece and Rome, many enslaved people were prisoners of war, and they worked everywhere: in homes, fields, mines and workshops. Some were freed, and Rome''s freed slaves could become citizens. Greek and Roman writers treated slavery as a natural part of life.','Why might societies that prized freedom, like Athens and Rome, also depend on slavery?');
+INSERT INTO "journey_stops" VALUES('history-of-slavery',2,NULL,'In the largest slave revolt against Rome, the gladiator Spartacus broke out of a training school at Capua with about seventy companions. Escaped slaves joined him until his army numbered tens of thousands, and it beat several Roman forces up and down Italy. In the end the general Crassus crushed it, and about six thousand captives were crucified along the Appian Way. Films show Spartacus on a cross, but ancient writers say he died fighting and his body was never found.','The rebels beat Roman armies, yet slavery in Rome went on as before. Why might winning battles not be enough to end slavery?');
+INSERT INTO "journey_stops" VALUES('history-of-slavery',3,'The Saharan and Indian Ocean trades','For more than a thousand years, enslaved Africans were carried north across the Sahara and east across the Red Sea and the Indian Ocean, to North Africa, Arabia, Persia and India. Many were women and children working in households; some men served as soldiers. The numbers are uncertain, but they ran to millions.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',4,NULL,'In southern Iraq, enslaved East Africans forced to clear the salt flats near Basra rose up and held the region for fourteen years against the Abbasid caliphs. Historians still debate how far it was a slave revolt, because free people joined it too.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',5,'The Atlantic slave trade','From the early 1500s, European traders shipped about 12.5 million Africans across the Atlantic to work on plantations in the Americas; about 10.7 million survived the crossing. In the Americas slavery was hereditary and tied to race: a child of an enslaved mother was born enslaved. The trade peaked in the late eighteenth century.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',6,NULL,'In Saint-Domingue, France''s richest colony, enslaved people rose up and, after thirteen years of war, founded Haiti: the only state born of a successful slave revolt, where slavery was abolished for good.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',7,'France and Britain take the first steps','Abolition came step by step. Revolutionary France abolished slavery in its colonies in 1794, but Napoleon restored it eight years later, and it ended for good only half a century after that. Britain banned its slave trade in 1807 but kept slavery itself, while its navy began patrolling against other nations'' slave ships.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',8,NULL,'Campaigners at home and revolts by the enslaved, such as the great Jamaican rising two years earlier, pushed Britain to abolish slavery in most of its colonies. Slave owners were paid compensation; the freed received nothing and had to work years more as ''apprentices''.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',9,NULL,'Serfdom was a different form of unfree labour: serfs were tied to the land and owed work to their lords. In Russia they could even be sold, which made it close to slavery. In 1861 the tsar freed about twenty-three million of them, but they had to pay for their land for decades.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',10,'Civil war ends slavery in the United States','In the United States, slavery ended through civil war. Lincoln''s Emancipation Proclamation declared enslaved people in the rebelling states free, and the Thirteenth Amendment abolished slavery across the country in 1865. About four million people were freed.','Why did ending slavery in the United States take a war, when Britain ended it by an Act of Parliament?');
+INSERT INTO "journey_stops" VALUES('history-of-slavery',11,NULL,'Brazil, which had received more enslaved Africans than any other country, was the last nation in the Americas to end slavery. The Golden Law freed everyone at once, but gave the freed no land or help.',NULL);
+INSERT INTO "journey_stops" VALUES('history-of-slavery',12,'Slavery in international law','In the twentieth century, ending slavery became international law. The Slavery Convention defined slavery and committed states to end it, and in 1981 Mauritania became the last country to abolish it by law. But a law is not the end: forced labour, debt bondage and forced marriage continue today.',NULL);
 CREATE TABLE journeys (
   id         TEXT PRIMARY KEY,                    -- slug, used in ?journey=
   title      TEXT NOT NULL CHECK (trim(title) <> ''),
@@ -10784,7 +10785,7 @@ CREATE TABLE journeys (
 INSERT INTO "journeys" VALUES('rise-and-fall-of-empires','The Rise and Fall of Empires','An empire is a state that rules many different peoples, usually after conquering them. This journey visits eight empires over about two and a half thousand years. At each stop, look at the bar: how quickly the empire grew, how long it held together, and what came after it. Not every empire simply fell. Some split apart, some changed into something new, and some were taken apart piece by piece.','Look back along the row of bars. Persia and Byzantium were conquered; Alexander''s empire and the Mongols'' split apart; Rome''s western half broke up while its eastern half went on; the Ottoman and Mughal empires changed over centuries before their final end; and the British Empire was dismantled colony by colony. Many of them left languages, laws and religions that outlived them by centuries.','Which empire lasted longest, and what do the long-lived ones have in common?',0,'reviewed','ai_drafted:claude-opus-5-5','Ottoman stop added (has phases; the bridge from Byzantium). The British Empire span is proposed with this batch: approve it first, or the journey waits.','2026-11-22 03:11:23');
 INSERT INTO "journeys" VALUES('history-of-ideas','The History of Ideas','Some of history''s biggest changes happened in people''s heads. This journey follows ideas about how to live, how to rule and how the world works, from teachers in India, China and Greece to the scientists and philosophers of early modern Europe. Look for the moments when ideas travelled: translated, argued over and built on by people far away.','Ideas travelled along this journey. Greek philosophy was preserved and extended in Arabic, translated into Latin in medieval Europe and studied anew in the Renaissance. Meanwhile the teachings of the Buddha and Confucius spread across Asia, where they still shape the lives of hundreds of millions of people.','Which of these ideas do you still meet in everyday life?',1,'reviewed','ai_drafted:claude-opus-5-5','Starts with the Axial Age as a frame, then India, China and Greece as contemporaries (Confucius was born before Socrates, so doc 16''s order isn''t chronological). Mahavira and the Greek philosophy span are proposed with this batch.','2026-11-22 03:11:23');
 INSERT INTO "journeys" VALUES('how-the-modern-world-emerged','How the Modern World Emerged','The world you live in, with its nation-states, factories, global trade and ideas about rights, took shape over the last five centuries. This journey follows the main threads: ocean voyages that connected the continents, empires and slavery, new science and machines, revolutions, two world wars and the end of empires. Watch how the bars crowd together as you get closer to today.','In about five hundred years the world went from regions linked by a few sea routes to one connected system. Many of its features, from global trade and nation-states to industrial technology and ideas of equal rights, appeared along this journey, and so did its wars and inequalities.','Which stop do you think changed the most people''s lives, and why?',2,'reviewed','ai_drafted:claude-opus-5-5','Colonial expansion is split in two: conquest and slavery early, the Scramble for Africa after the Industrial Revolution (whose steamships, quinine and guns made it possible). Globalization is a stop of three events, not a span: historians date its start anywhere from 1500 to 1990.','2026-11-22 03:11:23');
-INSERT INTO "journeys" VALUES('history-of-slavery','The History of Slavery','Slavery, in which people are owned or forced to work by others, existed in many societies around the world for thousands of years. This journey follows it from ancient law codes, through the great slave trades, to the long and uneven work of abolition and its legacies today. It also looks at how enslaved people resisted. Watch how slavery took different forms: chattel slavery, serfdom and debt bondage were not the same.','Slavery was once found almost everywhere and accepted by most societies; within about two centuries it was outlawed everywhere. Resistance by enslaved people, religious and moral campaigns, economic change and war all played a part, in different mixes in different places. Its legacies remain, in the African diasporas of the Americas, the Middle East and India, and in inequalities that outlived abolition.','Choose one country on this journey. What mattered most in ending slavery there: resistance by the enslaved, campaigns, economics or war?',3,'reviewed','ai_drafted:claude-opus-5-5','Stops 2, 3, 4, 8, 9, 11 and 12 use items proposed in the same batch (2026-12-02_claude_slavery_items.json): approve those first, or the journey waits. Accuracy choices: serfdom is named as distinct from slavery; numbers are ranges or SlaveVoyages figures; resistance has its own stops (Spartacus, the Zanj, Haiti).','2026-12-02 13:23:14');
+INSERT INTO "journeys" VALUES('history-of-slavery','The History of Slavery','Slavery, in which people are owned or forced to work by others, existed in many societies around the world for thousands of years. This journey follows it from ancient law codes, through the great slave trades, to the long and uneven work of abolition and its legacies today. It also looks at how enslaved people resisted. Watch how slavery took different forms: chattel slavery, serfdom and debt bondage were not the same.','Slavery was once found almost everywhere and accepted by most societies; within about two centuries it was outlawed everywhere. Resistance by enslaved people, religious and moral campaigns, economic change and war all played a part, in different mixes in different places. Its legacies remain, in the African diasporas of the Americas, the Middle East and India, and in inequalities that outlived abolition.','Choose one country on this journey. What mattered most in ending slavery there: resistance by the enslaved, campaigns, economics or war?',3,'reviewed','ai_drafted:claude-opus-5-5','Spartacus split into his own stop (Ram, 2026-12-04: memorable, and many students know the film), so resistance has three stops of its own: Spartacus, the Zanj and Haiti. Accuracy: serfdom is named as distinct from slavery; numbers are ranges or SlaveVoyages figures; the film''s crucified Spartacus is corrected (Appian: he died in battle, his body was not found).','2026-12-04 21:01:49');
 CREATE TABLE learning_content_groups (
   id            INTEGER PRIMARY KEY,
   entity_id     TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,
@@ -15505,6 +15506,35 @@ INSERT INTO "review_log" VALUES(2624,'2026-12-02 13:30:24','approve-draft','braz
 INSERT INTO "review_log" VALUES(2625,'2026-12-02 13:30:24','approve-draft','slavery-convention',NULL,'dashboard');
 INSERT INTO "review_log" VALUES(2626,'2026-12-02 13:30:24','approve-draft','mauritania-abolishes-slavery',NULL,'dashboard');
 INSERT INTO "review_log" VALUES(2627,'2026-12-04 03:08:13','set-importance-event','magna-carta','''King John Seals Magna Carta'': 5 → 6: Ram 2026-12-03: large legacy (rule of law), W10 63 at the 5/6 boundary; not a ''major event'' (7+): annulled within weeks, one kingdom','cli');
+INSERT INTO "review_log" VALUES(2628,'2026-12-04 21:01:42','remove-journey','history-of-slavery','''The History of Slavery'' (12 stops) — Replaced by v2: Spartacus becomes his own stop (Ram, 2026-12-04)','cli');
+INSERT INTO "review_log" VALUES(2629,'2026-12-04 21:01:49','load-journey','history-of-slavery','''The History of Slavery'': 13 stops from ai_drafted:claude-opus-5-5','cli');
+INSERT INTO "review_log" VALUES(2630,'2026-12-04 21:04:33','approve-journey','history-of-slavery','','dashboard');
+INSERT INTO "review_log" VALUES(2631,'2026-12-04 21:04:54','approve-source','gandhi-salt-march','Salt March','dashboard');
+INSERT INTO "review_log" VALUES(2632,'2026-12-04 21:05:44','approve-source','chinese-opium-ban','Destruction of opium at Humen','dashboard');
+INSERT INTO "review_log" VALUES(2633,'2026-12-04 21:05:57','approve-source','napoleonic-wars','Napoleonic Wars','dashboard');
+INSERT INTO "review_log" VALUES(2634,'2026-12-04 21:05:57','approve-source','suez-canal-opens','Suez Canal','dashboard');
+INSERT INTO "review_log" VALUES(2635,'2026-12-04 21:06:16','approve-source','modern','Modern era','dashboard');
+INSERT INTO "review_log" VALUES(2636,'2026-12-04 21:06:36','approve-source','bhopal-gas-tragedy','Bhopal disaster','dashboard');
+INSERT INTO "review_log" VALUES(2637,'2026-12-04 21:06:36','approve-source','tiananmen-square','1989 Tiananmen Square protests and massacre','dashboard');
+INSERT INTO "review_log" VALUES(2638,'2026-12-04 21:06:36','approve-source','apartheid-end','Negotiations to end apartheid in South Africa','dashboard');
+INSERT INTO "review_log" VALUES(2639,'2026-12-04 21:06:36','approve-source','gujarat-earthquake','2001 Gujarat earthquake','dashboard');
+INSERT INTO "review_log" VALUES(2640,'2026-12-04 21:06:36','approve-source','global-financial-crisis','2008 financial crisis','dashboard');
+INSERT INTO "review_log" VALUES(2641,'2026-12-04 21:06:49','approve-source','protestant-reformation','Reformation','dashboard');
+INSERT INTO "review_log" VALUES(2642,'2026-12-04 21:06:49','approve-source','gandhi-born','Mahatma Gandhi','dashboard');
+INSERT INTO "review_log" VALUES(2643,'2026-12-04 21:07:16','approve-source','spanish-flu','Spanish flu','dashboard');
+INSERT INTO "review_log" VALUES(2644,'2026-12-04 21:07:16','approve-source','non-cooperation-movement','Non-cooperation movement (1919–1922)','dashboard');
+INSERT INTO "review_log" VALUES(2645,'2026-12-04 21:07:16','approve-source','long-march-china','Long March','dashboard');
+INSERT INTO "review_log" VALUES(2646,'2026-12-04 21:07:16','approve-source','partition-india-pakistan','Partition of India','dashboard');
+INSERT INTO "review_log" VALUES(2647,'2026-12-04 21:07:16','approve-source','civil-rights-movement','Civil rights movement','dashboard');
+INSERT INTO "review_log" VALUES(2648,'2026-12-04 21:07:16','approve-source','french-colonial-algeria','Algerian War','dashboard');
+INSERT INTO "review_log" VALUES(2649,'2026-12-04 21:07:16','approve-source','jfk-assassination','Assassination of John F. Kennedy','dashboard');
+INSERT INTO "review_log" VALUES(2650,'2026-12-04 21:07:16','approve-source','death-of-churchill','Death and state funeral of Winston Churchill','dashboard');
+INSERT INTO "review_log" VALUES(2651,'2026-12-04 21:07:16','approve-source','cultural-revolution','Cultural Revolution','dashboard');
+INSERT INTO "review_log" VALUES(2652,'2026-12-04 21:07:16','approve-source','soviet-afghan-war','Soviet–Afghan War','dashboard');
+INSERT INTO "review_log" VALUES(2653,'2026-12-04 21:07:32','approve-source','colonial-africa-berlin','Berlin Conference','dashboard');
+INSERT INTO "review_log" VALUES(2654,'2026-12-04 21:07:32','approve-source','benz-motorwagen','Benz Patent-Motorwagen','dashboard');
+INSERT INTO "review_log" VALUES(2655,'2026-12-04 21:07:32','approve-source','indian-national-congress-founded','Indian National Congress','dashboard');
+INSERT INTO "review_log" VALUES(2656,'2026-12-04 21:07:32','approve-source','construction-eiffel-tower','Eiffel Tower','dashboard');
 CREATE TABLE sources (
   id         INTEGER PRIMARY KEY,
   kind       TEXT NOT NULL DEFAULT 'wikipedia' CHECK (kind IN ('wikipedia', 'web', 'book')),

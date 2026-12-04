@@ -211,12 +211,17 @@
       },
       {
         "items": [
-          "slavery-greece-rome",
+          "slavery-greece-rome"
+        ],
+        "narration": "In Greece and Rome, many enslaved people were prisoners of war, and they worked everywhere: in homes, fields, mines and workshops. Some were freed, and Rome's freed slaves could become citizens. Greek and Roman writers treated slavery as a natural part of life.",
+        "question": "Why might societies that prized freedom, like Athens and Rome, also depend on slavery?"
+      },
+      {
+        "items": [
           "spartacus-revolt"
         ],
-        "title": "Slavery in Greece and Rome",
-        "narration": "In Greece and Rome, many enslaved people were prisoners of war, and they worked everywhere: in homes, fields, mines and workshops. Some were freed, and Rome's freed slaves could become citizens. In the largest revolt, Spartacus and his followers defeated Roman armies for two years before they were crushed.",
-        "question": "Why might societies that prized freedom, like Athens and Rome, also depend on slavery?"
+        "narration": "In the largest slave revolt against Rome, the gladiator Spartacus broke out of a training school at Capua with about seventy companions. Escaped slaves joined him until his army numbered tens of thousands, and it beat several Roman forces up and down Italy. In the end the general Crassus crushed it, and about six thousand captives were crucified along the Appian Way. Films show Spartacus on a cross, but ancient writers say he died fighting and his body was never found.",
+        "question": "The rebels beat Roman armies, yet slavery in Rome went on as before. Why might winning battles not be enough to end slavery?"
       },
       {
         "items": [

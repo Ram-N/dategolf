@@ -1,0 +1,106 @@
+{
+  "origin": "ai_drafted:claude-opus-5-5",
+  "journeys": [
+    {
+      "id": "history-of-slavery",
+      "title": "The History of Slavery",
+      "intro": "Slavery, in which people are owned or forced to work by others, existed in many societies around the world for thousands of years. This journey follows it from ancient law codes, through the great slave trades, to the long and uneven work of abolition and its legacies today. It also looks at how enslaved people resisted. Watch how slavery took different forms: chattel slavery, serfdom and debt bondage were not the same.",
+      "note": "Spartacus split into his own stop (Ram, 2026-12-04: memorable, and many students know the film), so resistance has three stops of its own: Spartacus, the Zanj and Haiti. Accuracy: serfdom is named as distinct from slavery; numbers are ranges or SlaveVoyages figures; the film's crucified Spartacus is corrected (Appian: he died in battle, his body was not found).",
+      "stops": [
+        {
+          "items": [
+            "code-of-hammurabi"
+          ],
+          "narration": "Some of the oldest written laws, from Babylon in Mesopotamia, already treat slavery as normal. Hammurabi's code sets penalties for helping slaves escape, and limits debt slavery: a man who sold his wife or children to pay a debt could have them back after three years. From the start, law did more to protect owners than the enslaved."
+        },
+        {
+          "items": [
+            "slavery-greece-rome"
+          ],
+          "narration": "In Greece and Rome, many enslaved people were prisoners of war, and they worked everywhere: in homes, fields, mines and workshops. Some were freed, and Rome's freed slaves could become citizens. Greek and Roman writers treated slavery as a natural part of life.",
+          "question": "Why might societies that prized freedom, like Athens and Rome, also depend on slavery?"
+        },
+        {
+          "items": [
+            "spartacus-revolt"
+          ],
+          "narration": "In the largest slave revolt against Rome, the gladiator Spartacus broke out of a training school at Capua with about seventy companions. Escaped slaves joined him until his army numbered tens of thousands, and it beat several Roman forces up and down Italy. In the end the general Crassus crushed it, and about six thousand captives were crucified along the Appian Way. Films show Spartacus on a cross, but ancient writers say he died fighting and his body was never found.",
+          "question": "The rebels beat Roman armies, yet slavery in Rome went on as before. Why might winning battles not be enough to end slavery?"
+        },
+        {
+          "items": [
+            "trans-saharan-slave-trade",
+            "indian-ocean-slave-trade"
+          ],
+          "narration": "For more than a thousand years, enslaved Africans were carried north across the Sahara and east across the Red Sea and the Indian Ocean, to North Africa, Arabia, Persia and India. Many were women and children working in households; some men served as soldiers. The numbers are uncertain, but they ran to millions.",
+          "title": "The Saharan and Indian Ocean trades"
+        },
+        {
+          "items": [
+            "zanj-rebellion"
+          ],
+          "narration": "In southern Iraq, enslaved East Africans forced to clear the salt flats near Basra rose up and held the region for fourteen years against the Abbasid caliphs. Historians still debate how far it was a slave revolt, because free people joined it too."
+        },
+        {
+          "items": [
+            "atlantic-slave-trade",
+            "trans-atlantic-slave-trade-peak"
+          ],
+          "narration": "From the early 1500s, European traders shipped about 12.5 million Africans across the Atlantic to work on plantations in the Americas; about 10.7 million survived the crossing. In the Americas slavery was hereditary and tied to race: a child of an enslaved mother was born enslaved. The trade peaked in the late eighteenth century.",
+          "title": "The Atlantic slave trade"
+        },
+        {
+          "items": [
+            "haitian-revolution"
+          ],
+          "narration": "In Saint-Domingue, France's richest colony, enslaved people rose up and, after thirteen years of war, founded Haiti: the only state born of a successful slave revolt, where slavery was abolished for good."
+        },
+        {
+          "items": [
+            "abolition-slavery-france",
+            "abolition-slavery-britain"
+          ],
+          "narration": "Abolition came step by step. Revolutionary France abolished slavery in its colonies in 1794, but Napoleon restored it eight years later, and it ended for good only half a century after that. Britain banned its slave trade in 1807 but kept slavery itself, while its navy began patrolling against other nations' slave ships.",
+          "title": "France and Britain take the first steps"
+        },
+        {
+          "items": [
+            "britain-abolishes-colonial-slavery"
+          ],
+          "narration": "Campaigners at home and revolts by the enslaved, such as the great Jamaican rising two years earlier, pushed Britain to abolish slavery in most of its colonies. Slave owners were paid compensation; the freed received nothing and had to work years more as 'apprentices'."
+        },
+        {
+          "items": [
+            "russia-emancipates-serfs"
+          ],
+          "narration": "Serfdom was a different form of unfree labour: serfs were tied to the land and owed work to their lords. In Russia they could even be sold, which made it close to slavery. In 1861 the tsar freed about twenty-three million of them, but they had to pay for their land for decades."
+        },
+        {
+          "items": [
+            "emancipation-proclamation",
+            "abolition-slavery-us"
+          ],
+          "narration": "In the United States, slavery ended through civil war. Lincoln's Emancipation Proclamation declared enslaved people in the rebelling states free, and the Thirteenth Amendment abolished slavery across the country in 1865. About four million people were freed.",
+          "question": "Why did ending slavery in the United States take a war, when Britain ended it by an Act of Parliament?",
+          "title": "Civil war ends slavery in the United States"
+        },
+        {
+          "items": [
+            "brazil-abolishes-slavery"
+          ],
+          "narration": "Brazil, which had received more enslaved Africans than any other country, was the last nation in the Americas to end slavery. The Golden Law freed everyone at once, but gave the freed no land or help."
+        },
+        {
+          "items": [
+            "slavery-convention",
+            "mauritania-abolishes-slavery"
+          ],
+          "narration": "In the twentieth century, ending slavery became international law. The Slavery Convention defined slavery and committed states to end it, and in 1981 Mauritania became the last country to abolish it by law. But a law is not the end: forced labour, debt bondage and forced marriage continue today.",
+          "title": "Slavery in international law"
+        }
+      ],
+      "closing": "Slavery was once found almost everywhere and accepted by most societies; within about two centuries it was outlawed everywhere. Resistance by enslaved people, religious and moral campaigns, economic change and war all played a part, in different mixes in different places. Its legacies remain, in the African diasporas of the Americas, the Middle East and India, and in inequalities that outlived abolition.",
+      "question": "Choose one country on this journey. What mattered most in ending slavery there: resistance by the enslaved, campaigns, economics or war?"
+    }
+  ]
+}
