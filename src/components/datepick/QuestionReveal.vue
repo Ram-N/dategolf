@@ -36,6 +36,9 @@
       </div>
     </div>
 
+    <!-- Why the chosen year was wrong, and dated clues to place the event -->
+    <GuessFeedback :note="note" :chosen-label="chosenLabel" :clues="clues" />
+
     <!-- date-LINKS section -->
     <DateLinksSection :eventId="question.eventId" :year="question.eventYear" />
 
@@ -53,6 +56,7 @@
 import { computed } from 'vue'
 import type { DatePickQuestion } from '@/types/datepick'
 import DateLinksSection from '@/components/DateLinksSection.vue'
+import GuessFeedback from './GuessFeedback.vue'
 import ApproxNote from '@/components/ApproxNote.vue'
 import { formatEventYear } from '@/utils/formatYear'
 
@@ -60,6 +64,8 @@ const props = defineProps<{
   question: DatePickQuestion
   selectedIndex: number | null
   isLastQuestion: boolean
+  note: string | null // why the chosen year was wrong (null when right)
+  clues: string[]
 }>()
 
 const emit = defineEmits<{
@@ -69,6 +75,9 @@ const emit = defineEmits<{
 const isCorrect = computed(() => props.selectedIndex === props.question.correctIndex)
 
 const year = (y: number) => formatEventYear(y, props.question.eventApproximate)
+const chosenLabel = computed(() =>
+  props.selectedIndex === null ? undefined : year(props.question.choices[props.selectedIndex] ?? 0),
+)
 
 function choiceRevealClass(index: number): string {
   if (index === props.question.correctIndex) {

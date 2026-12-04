@@ -85,6 +85,8 @@
             :question="store.currentQuestion"
             :selected-index="store.currentAnswer?.selectedIndex ?? null"
             :is-last-question="store.progress.current === store.progress.total - 1"
+            :note="store.wrongChoiceNote(store.currentQuestion, store.currentAnswer?.selectedIndex ?? null)"
+            :clues="store.cluesFor(store.currentQuestion.eventId)"
             @next="store.advanceFromReveal()"
           />
         </div>
@@ -97,6 +99,7 @@
             v-if="store.gameState"
             :game-state="store.gameState"
             :stats="store.stats"
+            :learn="learn"
           />
         </div>
       </template>
@@ -105,14 +108,24 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { useDatePickStore } from '@/stores/datepick'
 import DatePickHeader from '@/components/datepick/DatePickHeader.vue'
 import QuestionCard from '@/components/datepick/QuestionCard.vue'
 import QuestionReveal from '@/components/datepick/QuestionReveal.vue'
 import DatePickResults from '@/components/datepick/DatePickResults.vue'
+import type { ResultLearning } from '@/components/datepick/DatePickResults.vue'
 
 const store = useDatePickStore()
+
+// For the results cards: each event's full record, why a wrong year was wrong, and dated clues
+const learn = computed<ResultLearning[]>(() =>
+  (store.gameState?.questions ?? []).map((q, i) => ({
+    event: store.eventById(q.eventId),
+    note: store.wrongChoiceNote(q, store.gameState?.answers[i]?.selectedIndex ?? null),
+    clues: store.cluesFor(q.eventId),
+  })),
+)
 const todayDate = ref('')
 
 onMounted(() => {

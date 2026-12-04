@@ -26,11 +26,14 @@
     <!-- Per-question summary -->
     <div class="space-y-2">
       <div class="text-xs uppercase tracking-widest text-zinc-600 mb-1">Answers</div>
-      <div
+      <button
         v-for="(answer, i) in gameState.answers"
         :key="i"
-        class="flex items-start gap-3 p-3 rounded-xl"
-        :class="answer.isCorrect ? 'bg-green-900/20 border border-green-900' : 'bg-red-900/20 border border-red-900'"
+        type="button"
+        class="w-full flex items-start gap-3 p-3 rounded-xl text-left transition-colors"
+        :class="answer.isCorrect ? 'bg-green-900/20 border border-green-900 hover:bg-green-900/40' : 'bg-red-900/20 border border-red-900 hover:bg-red-900/40'"
+        :aria-label="`More about ${gameState.questions[i]?.eventName}`"
+        @click="openIndex = i"
       >
         <span class="text-lg mt-0.5">{{ answer.isCorrect ? '✅' : '❌' }}</span>
         <div class="min-w-0">
@@ -42,8 +45,22 @@
             Correct: <span class="font-bold text-white">{{ formatEventYear(gameState.questions[i]?.eventYear ?? 0, gameState.questions[i]?.eventApproximate) }}</span>
           </div>
         </div>
-      </div>
+        <span class="ml-auto self-center text-zinc-500 text-lg" aria-hidden="true">›</span>
+      </button>
+      <div class="text-xs text-zinc-600 text-center">Tap an answer to learn more</div>
     </div>
+
+    <!-- The event's card, with why the chosen year was wrong and dated clues -->
+    <EventInfoCard v-if="opened?.event" :event="opened.event" @close="openIndex = null">
+      <GuessFeedback
+        :note="opened.note"
+        :chosen-label="openedChoice"
+        :clues="opened.clues"
+        :event-id="opened.event.id"
+        dateflow-link
+        class="mt-4"
+      />
+    </EventInfoCard>
 
     <!-- Share / copy buttons -->
     <div class="flex gap-3">
@@ -63,16 +80,39 @@
   </div>
 </template>
 
+<script lang="ts">
+import type { Event } from '@/types'
+
+/** What a results card opens: the full event, why a wrong year was wrong, and dated clues. */
+export interface ResultLearning {
+  event: Event | null
+  note: string | null
+  clues: string[]
+}
+</script>
+
 <script setup lang="ts">
 import { formatEventYear } from '@/utils/formatYear'
 import { computed, ref } from 'vue'
 import type { DatePickGameState, DatePickStats } from '@/types/datepick'
 import { copyResult, shareResult } from '@/services/datepickSharing'
+import EventInfoCard from '@/components/EventInfoCard.vue'
+import GuessFeedback from './GuessFeedback.vue'
 
 const props = defineProps<{
   gameState: DatePickGameState
   stats: DatePickStats | null
+  learn: ResultLearning[]
 }>()
+
+const openIndex = ref<number | null>(null)
+const opened = computed(() => (openIndex.value === null ? null : (props.learn[openIndex.value] ?? null)))
+const openedChoice = computed(() => {
+  if (openIndex.value === null) return undefined
+  const q = props.gameState.questions[openIndex.value]
+  const sel = props.gameState.answers[openIndex.value]?.selectedIndex
+  return q && sel !== null && sel !== undefined ? formatEventYear(q.choices[sel] ?? 0, q.eventApproximate) : undefined
+})
 
 const shareStatus = ref<'idle' | 'shared' | 'copied' | 'error'>('idle')
 const copyLabel = ref('Copy Results')

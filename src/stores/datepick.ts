@@ -1,8 +1,10 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
 import type { Event } from '@/types'
-import type { DatePickGameState, DatePickStats } from '@/types/datepick'
+import type { DatePickGameState, DatePickQuestion, DatePickStats } from '@/types/datepick'
+import type { RelationshipData, Span } from '@/types/dateflow'
 import { generateDatePickChallenge } from '@/engine/datepick/challengeGenerator'
+import { describeWrongChoice, placementClues } from '@/engine/datepick/feedback'
 import { quizEvents } from '@/engine/eventPool'
 import {
   saveSession,
@@ -14,6 +16,10 @@ import {
 export const useDatePickStore = defineStore('datepick', () => {
   // ── State ──────────────────────────────────────────────────────────────────
   const events = ref<Event[]>([])
+  // For the learning feedback after each guess: every event (clues may name DateFlow-only ones), spans and links
+  const allEvents = ref<Event[]>([])
+  const spans = ref<Span[]>([])
+  const relationships = ref<RelationshipData>({ types: {}, links: [] })
   const gameState = ref<DatePickGameState | null>(null)
   const phase = ref<'landing' | 'playing' | 'revealing' | 'complete'>('landing')
   const isLoading = ref(true)
@@ -48,8 +54,15 @@ export const useDatePickStore = defineStore('datepick', () => {
     isLoading.value = true
 
     // Load events from JSON
-    const eventsModule = await import('@/data/events.json')
-    events.value = quizEvents(eventsModule.default as Event[])
+    const [eventsModule, spansModule, relModule] = await Promise.all([
+      import('@/data/events.json'),
+      import('@/data/durations.json'),
+      import('@/data/relationships.json'),
+    ])
+    allEvents.value = eventsModule.default as Event[]
+    events.value = quizEvents(allEvents.value)
+    spans.value = spansModule.default as Span[]
+    relationships.value = relModule.default as RelationshipData
 
     // Try to resume a saved session for today
     const saved = loadSession(todayDate)
@@ -117,6 +130,21 @@ export const useDatePickStore = defineStore('datepick', () => {
     }
   }
 
+  // ── Learning feedback ──────────────────────────────────────────────────────
+  /** Why a wrong year was wrong: what that year was, and how far off it is. Null when the answer was right. */
+  function wrongChoiceNote(question: DatePickQuestion, selectedIndex: number | null): string | null {
+    if (selectedIndex === null || selectedIndex === question.correctIndex) return null
+    const chosen = question.choices[selectedIndex]
+    return chosen === undefined ? null : describeWrongChoice(question, chosen, events.value)
+  }
+
+  /** Dated clues from the event's reviewed links, to help place it next time. */
+  function cluesFor(eventId: string): string[] {
+    return placementClues(eventId, relationships.value, allEvents.value, spans.value)
+  }
+
+  const eventById = (id: string) => allEvents.value.find((e) => e.id === id) ?? null
+
   return {
     // state
     events,
@@ -135,5 +163,8 @@ export const useDatePickStore = defineStore('datepick', () => {
     startChallenge,
     pickAnswer,
     advanceFromReveal,
+    wrongChoiceNote,
+    cluesFor,
+    eventById,
   }
 })

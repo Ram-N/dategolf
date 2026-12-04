@@ -14,7 +14,7 @@
 | Game | What players do | Route | Details |
 |---|---|---|---|
 | **DateGolf** | Five target years; pick events that land as close as possible. Lowest total penalty wins. A **golden ring** marks a hole where no unused event of importance ≥ 4 was closer (the best possible pick). | `/dategolf` | doc 01, 02 |
-| **DatePick** | Eight events; pick each one's year from four choices. Score out of 8. | `/datepick` | doc 04 |
+| **DatePick** | Eight events; pick each one's year from four choices. Score out of 8. After each guess (and on any results card, which opens the event's card): **why a wrong year was wrong** (the wrong choices are real events' years, so it names that event and how far off it is) and **dated clues** from the event's reviewed links, plus *See it in DateFlow* (`/dateflow?event=<id>`). Ram, 2026-12-03. | `/datepick` | doc 04 |
 | **DateFlow** | An interactive world timeline: pan and zoom from 3500 BCE to today, events and spans in World or regional Lanes view, and filters. | `/dateflow` | doc 08, 09 |
 | **DateFlow games** | Six daily or practice games: Which Came First?, Put Them in Order, What's Missing?, What's Happening Elsewhere?, Find the Duration, and **Cause & Effect** | `/dateflow/play` | doc 09, Phases 7 and 9 |
 

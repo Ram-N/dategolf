@@ -456,7 +456,8 @@ function openFromUrl() {
 // One sync for the whole URL, built from the current state: two separate watchers each rewrote it
 // from a stale copy and left the other's keys behind.
 // Searches too: /dateflow?q=Mughal (issue #9), and journeys: /dateflow?journey=history-of-ideas (Phase 14).
-const OWN_KEYS = [...TM_KEYS, 'chain', 'story', 'dir', 'q', 'journey']
+// /dateflow?event=<id> opens that event's card (DatePick's "See it in DateFlow"); the next URL sync drops it.
+const OWN_KEYS = [...TM_KEYS, 'chain', 'story', 'dir', 'q', 'journey', 'event']
 const journeyQuery = (): Record<string, string> => (store.journey ? { journey: store.journey.id } : {})
 const storyQuery = (): Record<string, string> =>
   store.story ? { chain: store.story.rootId, dir: store.story.direction } : {}
@@ -482,6 +483,7 @@ onMounted(async () => {
   openTimeMachineFromUrl()
   if (typeof route.query.q === 'string' && route.query.q.trim()) store.searchFor(route.query.q)
   if (typeof route.query.journey === 'string') store.openJourney(route.query.journey)
+  if (typeof route.query.event === 'string') store.goToEvent(route.query.event)
 })
 onUnmounted(() => {
   window.removeEventListener('keydown', onKey)
