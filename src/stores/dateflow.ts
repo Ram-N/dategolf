@@ -271,7 +271,9 @@ export const useDateFlowStore = defineStore('dateflow', () => {
     if (!j || i === null || !j.stops[i]) return []
     const band = (k: number, current: boolean) => {
       const s = j.stops[k]!
-      return { start: s.start, end: s.end, current, stop: k + 1, range: stopRange(s) }
+      // The stop's tag opens the card of the item that frames it (its first)
+      const open = s.items[0] ? { id: s.items[0].id, kind: s.items[0].kind } : undefined
+      return { start: s.start, end: s.end, current, stop: k + 1, range: stopRange(s), open }
     }
     return i > 0 ? [band(i - 1, false), band(i, true)] : [band(i, true)]
   })

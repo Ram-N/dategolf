@@ -305,9 +305,13 @@
         <rect v-if="b.current" :x="b.x1" :y="ERA_SPACE" :width="b.x2 - b.x1" :height="height - ERA_SPACE" class="stop-fill" />
         <line v-if="b.startIn" :x1="b.x1" :x2="b.x1" :y1="ERA_SPACE" :y2="height" :class="b.current ? 'stop-edge' : 'stop-edge prev'" />
         <line v-if="b.endIn" :x1="b.x2" :x2="b.x2" :y1="ERA_SPACE" :y2="height" :class="b.current ? 'stop-edge' : 'stop-edge prev'" />
-        <!-- The last stop's tag on a row of its own, below the current one, so the two never collide -->
-        <rect :x="b.tagX" :y="ERA_SPACE + (b.current ? 2 : 24)" :width="b.tagW" height="18" rx="9" :class="b.current ? 'stop-tag' : 'stop-tag prev'" />
-        <text :x="b.tagX + b.tagW / 2" :y="ERA_SPACE + (b.current ? 15 : 37)" text-anchor="middle" :class="b.current ? 'stop-tag-text' : 'stop-tag-text prev'">{{ b.label }}</text>
+        <!-- The last stop's tag on a row of its own, below the current one, so the two never collide.
+             A click opens the card of the item that frames the stop. -->
+        <g :pointer-events="b.open ? 'all' : 'none'" :class="{ 'cursor-pointer': b.open }" @click.stop="b.open && openItem(b.open)">
+          <title v-if="b.open">Open the card</title>
+          <rect :x="b.tagX" :y="ERA_SPACE + (b.current ? 2 : 24)" :width="b.tagW" height="18" rx="9" :class="b.current ? 'stop-tag' : 'stop-tag prev'" />
+          <text :x="b.tagX + b.tagW / 2" :y="ERA_SPACE + (b.current ? 15 : 37)" text-anchor="middle" :class="b.current ? 'stop-tag-text' : 'stop-tag-text prev'">{{ b.label }}</text>
+        </g>
       </g>
 
       <!-- Time Machine marks -->
@@ -350,9 +354,13 @@
         <template v-if="sp.tag">
           <!-- A callout (name over years, outlined, with a pointer), so it can't be mistaken for a bar -->
           <line :x1="sp.tag.leader.x" :x2="sp.tag.leader.x" :y1="sp.tag.leader.y1" :y2="sp.tag.leader.y2" class="spot-leader" />
-          <rect :x="sp.tag.x" :y="sp.tag.y" :width="sp.tag.w" :height="SPOT_TAG_H" rx="5" class="spot-tag" />
-          <text :x="sp.tag.x + 8" :y="sp.tag.y + 14" class="spot-tag-name">{{ sp.tag.name }}</text>
-          <text :x="sp.tag.x + 8" :y="sp.tag.y + 27" class="spot-tag-years">{{ sp.tag.years }}</text>
+          <!-- The callout opens its item's card, like clicking the item itself -->
+          <g pointer-events="all" class="cursor-pointer" @click.stop="openItem(sp.open)">
+            <title>Open the card</title>
+            <rect :x="sp.tag.x" :y="sp.tag.y" :width="sp.tag.w" :height="SPOT_TAG_H" rx="5" class="spot-tag" />
+            <text :x="sp.tag.x + 8" :y="sp.tag.y + 14" class="spot-tag-name">{{ sp.tag.name }}</text>
+            <text :x="sp.tag.x + 8" :y="sp.tag.y + 27" class="spot-tag-years">{{ sp.tag.years }}</text>
+          </g>
         </template>
       </g>
 
@@ -452,7 +460,8 @@ const props = defineProps<{
   focusFamily?: Family | null // Phase 11 Focus: this family stays vivid, the rest fade (never hidden)
   currents?: Span[] | null // step 3d: spans that may be drawn as Historical Currents (empty = layer off)
   // Phase 10, the Time Machine: year lines, a shaded band (two spans' shared years), a bracket (two events)
-  stopBands?: { start: number; end: number; current: boolean; stop: number; range: string }[] // a journey stop's years, and the last stop's
+  // A journey stop's years, and the last stop's; `open` is the item its tag opens
+  stopBands?: { start: number; end: number; current: boolean; stop: number; range: string; open?: { id: string; kind: 'event' | 'span' } }[]
   marks?: { lines: number[]; band: [number, number] | null; bracket: [number, number] | null; label: string } | null
 }>()
 const emit = defineEmits<{
@@ -1055,11 +1064,19 @@ const SPOT_GAP = 12 // between the callout and its item (room for the pointer)
  * A spotlight callout: the name over the years, in an outlined box with a pointer to the item. A dot's sits
  * centred over it; a bar's starts at the bar's left end, so it reads as a label for that bar.
  */
+// The highest a callout may sit: under the era strip, and under a journey's stop tags (the current stop's row,
+// plus the last stop's row below it when shown), so a callout never covers a stop tag
+const spotCeiling = computed(() => {
+  const bands = stopBandsX.value
+  if (!bands.length) return ERA_SPACE
+  return ERA_SPACE + (bands.some((b) => !b.current) ? 44 : 22)
+})
+
 function spotTag(name: string, years: string, x: number, top: number, bottom: number, align: 'center' | 'start') {
   const n = name.length > SPOT_MAX_CHARS ? name.slice(0, SPOT_MAX_CHARS - 1).trimEnd() + '…' : name
   const w = Math.max(n.length * SPOT_CHAR_W, years.length * 5.8) + 16
-  // Above the item when there's room under the era strip, else below it
-  const above = top - SPOT_GAP - SPOT_TAG_H >= ERA_SPACE
+  // Above the item when there's room under the era strip and a journey's stop tags, else below it
+  const above = top - SPOT_GAP - SPOT_TAG_H >= spotCeiling.value
   const y = above ? top - SPOT_GAP - SPOT_TAG_H : bottom + SPOT_GAP
   const tx = clamp(align === 'center' ? x - w / 2 : x, 4, Math.max(4, width.value - w - 4))
   const px = clamp(align === 'center' ? x : x + 10, tx + 8, tx + w - 8)
@@ -1088,30 +1105,31 @@ function unclash(tags: SpotTag[]) {
 const spotlights = computed(() => {
   const ids = props.spotlightIds
   if (!ids?.size) return []
-  const out: { key: string; dot?: { x: number; y: number; r: number }; bar?: { x: number; y: number; w: number; h: number }; tag?: SpotTag }[] = []
+  type Open = { id: string; kind: 'event' | 'span' }
+  const out: { key: string; open: Open; dot?: { x: number; y: number; r: number }; bar?: { x: number; y: number; w: number; h: number }; tag?: SpotTag }[] = []
   const eventTag = (e: Event, x: number, top: number, bottom: number) =>
     spotTag(e.name, formatEventYear(e.year, e.approximate), x, top, bottom, 'center')
   const barSpot = (key: string, d: Span, x: number, y: number, w: number, h: number) => {
     // Clear of the track and lane names at the left, if the bar reaches past them
     const at = x < STOP_TAG_MIN_X && x + w > STOP_TAG_MIN_X + 20 ? STOP_TAG_MIN_X : Math.max(x, 0)
-    out.push({ key, bar: { x, y, w, h }, tag: spotTag(d.name, `${formatSpan(d, formatYear)} · ${spanLength(d)}`, at, y, y + h, 'start') })
+    out.push({ key, open: { id: d.id, kind: 'span' }, bar: { x, y, w, h }, tag: spotTag(d.name, `${formatSpan(d, formatYear)} · ${spanLength(d)}`, at, y, y + h, 'start') })
   }
   const c = constellation.value
   if (c) {
-    for (const d of c.dots) if (ids.has(d.event.id)) out.push({ key: d.key, dot: d, tag: eventTag(d.event, d.x, d.y - d.r, d.y + d.r) })
+    for (const d of c.dots) if (ids.has(d.event.id)) out.push({ key: d.key, open: { id: d.event.id, kind: 'event' }, dot: d, tag: eventTag(d.event, d.x, d.y - d.r, d.y + d.r) })
     for (const b of c.bars) if (ids.has(b.d.id)) barSpot(b.d.id, b.d, b.x, b.y, b.w, C_BAR_H)
     unclash(out.flatMap((o) => (o.tag ? [o.tag] : [])))
     return out
   }
   for (const t of layouts.value) {
     // A labelled marker already carries its name: the ring alone marks it
-    for (const m of t.markers) if (ids.has(m.event.id)) out.push({ key: `${t.id}:${m.event.id}`, dot: { x: m.x, y: t.axisY, r: m.radius } })
+    for (const m of t.markers) if (ids.has(m.event.id)) out.push({ key: `${t.id}:${m.event.id}`, open: { id: m.event.id, kind: 'event' }, dot: { x: m.x, y: t.axisY, r: m.radius } })
     for (const q of t.quiet) {
-      if (ids.has(q.event.id)) out.push({ key: `${t.id}:${q.event.id}`, dot: { x: q.x, y: t.axisY, r: QUIET_R }, tag: eventTag(q.event, q.x, t.axisY - QUIET_R, t.axisY + QUIET_R) })
+      if (ids.has(q.event.id)) out.push({ key: `${t.id}:${q.event.id}`, open: { id: q.event.id, kind: 'event' }, dot: { x: q.x, y: t.axisY, r: QUIET_R }, tag: eventTag(q.event, q.x, t.axisY - QUIET_R, t.axisY + QUIET_R) })
     }
     for (const h of t.hiddenDots) {
       const e = ids.has(h.id) ? t.events.find((x) => x.id === h.id) : undefined
-      if (e) out.push({ key: `${t.id}:${h.id}`, dot: { x: h.x, y: t.axisY, r: 4 }, tag: eventTag(e, h.x, t.axisY - 4, t.axisY + 4) })
+      if (e) out.push({ key: `${t.id}:${h.id}`, open: { id: e.id, kind: 'event' }, dot: { x: h.x, y: t.axisY, r: 4 }, tag: eventTag(e, h.x, t.axisY - 4, t.axisY + 4) })
     }
     for (const b of t.bars) {
       if (ids.has(b.d.id)) barSpot(`${t.id}:${b.d.id}`, b.d, b.x, b.y, b.w, BAR_H)
@@ -1400,6 +1418,12 @@ function onMarkerClick(id: string) {
 function onBarClick(id: string) {
   if (justDragged) return
   emit('selectDuration', id)
+}
+
+/** A journey's callout or stop tag: open the item's card, as clicking the item itself does. */
+function openItem(item: { id: string; kind: 'event' | 'span' }) {
+  if (item.kind === 'span') onBarClick(item.id)
+  else onMarkerClick(item.id)
 }
 
 // The connection card (doc 17): hovering a thread shows it; a click or tap pins it until closed.
