@@ -83,6 +83,19 @@ export function phaseSegments(
 export const yearsBetween = (a: number, b: number) => b - a - (a < 0 && b > 0 ? 1 : 0)
 
 /**
+ * How long a span lasted: "331 years", "about 1,300 years". An approximate span of a century or more is
+ * rounded to the nearest ten (800 BCE to 500 is 1,299 years, but neither end is exact). A life known only
+ * by its years gives the age either way: Gandhi (1869–1948) "lived to 78 or 79" (he died at 78).
+ */
+export function spanLength(d: Span): string {
+  const n = Math.max(1, yearsBetween(d.startYear, d.endYear))
+  if (d.person && !d.approximate) return `lived to ${n - 1} or ${n}`
+  const shown = d.approximate && n >= 100 ? Math.round(n / 10) * 10 : n
+  const years = `${d.approximate ? 'about ' : ''}${shown.toLocaleString('en-US')} year${shown === 1 ? '' : 's'}`
+  return d.person ? `lived ${years}` : years
+}
+
+/**
  * Other people alive at the same time as `person`, longest shared stretch first: the years their
  * lives overlapped. Only people, and only overlaps of at least a year.
  */

@@ -1,18 +1,15 @@
 import type { Event } from '@/types'
 import type { RelationshipData, Span } from '@/types/dateflow'
 import { formatEventYear, formatYear } from '@/utils/formatYear'
-import { formatSpan } from '../dateflow/durations'
+import { formatSpan, yearsBetween } from '../dateflow/durations'
 
 /**
  * Learning feedback after a DatePick guess, built only from reviewed data (never invented text).
  * Pure TS — zero Vue/Pinia deps.
  */
 
-/** Years from a to b; there is no year 0, so 1 BCE to 1 CE is one year. */
-export function yearsBetween(a: number, b: number): number {
-  const d = Math.abs(a - b)
-  return a < 0 !== b < 0 ? d - 1 : d
-}
+/** Years between two years in either order; there is no year 0, so 1 BCE to 1 CE is one year. */
+export const yearsApart = (a: number, b: number) => yearsBetween(Math.min(a, b), Math.max(a, b))
 
 export interface WrongChoice {
   other: Event | null // the most important other event dated to the chosen year (wrong choices are other events' years)
@@ -35,7 +32,7 @@ export function wrongChoice(q: QuestionRef, chosenYear: number, events: Event[])
       .sort((a, b) => b.importance - a.importance)[0] ?? null
   return {
     other,
-    years: yearsBetween(chosenYear, q.eventYear),
+    years: yearsApart(chosenYear, q.eventYear),
     later: q.eventYear > chosenYear,
     about: !!q.eventApproximate || !!other?.approximate,
   }

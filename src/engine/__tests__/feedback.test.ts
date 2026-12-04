@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { describeWrongChoice, placementClues, wrongChoice, yearsBetween } from '../datepick/feedback'
+import { describeWrongChoice, placementClues, wrongChoice, yearsApart } from '../datepick/feedback'
 import type { Event } from '@/types'
 import type { RelationshipData, Span } from '@/types/dateflow'
 
@@ -27,11 +27,11 @@ const events = [
 ]
 const q = (e: Event) => ({ eventId: e.id, eventName: e.name, eventYear: e.year, eventApproximate: e.approximate })
 
-describe('yearsBetween', () => {
-  it('skips the missing year 0', () => {
-    expect(yearsBetween(-1, 1)).toBe(1)
-    expect(yearsBetween(-44, 14)).toBe(57)
-    expect(yearsBetween(570, 628)).toBe(58)
+describe('yearsApart', () => {
+  it('skips the missing year 0, in either order', () => {
+    expect(yearsApart(-1, 1)).toBe(1)
+    expect(yearsApart(14, -44)).toBe(57)
+    expect(yearsApart(628, 570)).toBe(58)
   })
 })
 

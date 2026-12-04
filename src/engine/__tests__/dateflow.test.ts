@@ -60,6 +60,7 @@ import {
   partsOf,
   phaseSegments,
   revealedSubSpans,
+  spanLength,
   spanParents,
   topLevelSpans,
   yearsBetween,
@@ -74,6 +75,32 @@ import erasData from '@/data/eras.json'
 import relationshipsData from '@/data/relationships.json'
 
 const W = 1000
+
+describe('spanLength', () => {
+  const span = (startYear: number, endYear: number, extra: Partial<Span> = {}): Span => ({
+    id: 's', name: 's', startYear, endYear, description: '', categories: [], region: 'Europe', importance: 5,
+    kind: 'period', ...extra,
+  })
+
+  it('counts years without a year 0, exact for an exact span', () => {
+    expect(spanLength(span(1526, 1857))).toBe('331 years')
+    expect(spanLength(span(-27, 476))).toBe('502 years')
+  })
+
+  it('rounds an approximate span of a century or more to ten, and says "about"', () => {
+    expect(spanLength(span(-800, 500, { approximate: true }))).toBe('about 1,300 years')
+    expect(spanLength(span(-4, 30, { approximate: true }))).toBe('about 33 years')
+  })
+
+  it("gives a life known by its years as an age either way (Gandhi died at 78)", () => {
+    expect(spanLength(span(1869, 1948, { person: true }))).toBe('lived to 78 or 79')
+    expect(spanLength(span(-563, -483, { person: true, approximate: true }))).toBe('lived about 80 years')
+  })
+
+  it('never says 0 years', () => {
+    expect(spanLength(span(1945, 1945))).toBe('1 year')
+  })
+})
 
 describe('people (Phase 13)', () => {
   const life = (id: string, startYear: number, endYear: number, person = true): Span => ({

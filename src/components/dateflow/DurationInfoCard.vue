@@ -112,7 +112,7 @@
 import { computed, onMounted, onUnmounted } from 'vue'
 import type { Event } from '@/types'
 import type { Span } from '@/types/dateflow'
-import { PHASE_KIND_LABEL, aliveTogether, eventsDuring, formatPhase, formatSpan, yearsBetween } from '@/engine/dateflow/durations'
+import { PHASE_KIND_LABEL, aliveTogether, eventsDuring, formatPhase, formatSpan, spanLength } from '@/engine/dateflow/durations'
 import { familyFor } from '@/engine/dateflow/categoryGroups'
 import type { ConnectionGroup } from '@/engine/dateflow/connections'
 import EventConnections from './EventConnections.vue'
@@ -141,11 +141,8 @@ const eventName = (id: string) => props.events.find((e) => e.id === id)?.name
 const together = computed(() => (props.duration.person ? aliveTogether(props.duration, props.durations) : []))
 const related = computed(() => eventsDuring(props.events, props.duration))
 const lengthText = computed(() => {
-  // No year 0: a span crossing the BCE/CE boundary is one year shorter than the difference.
-  const { startYear: s, endYear: e } = props.duration
-  const years = Math.max(1, yearsBetween(s, e)).toLocaleString()
-  const about = props.duration.approximate ? (props.duration.person ? 'about ' : '~') : ''
-  return props.duration.person ? `Lived ${about}${years} years` : `${about}${years} years`
+  const t = spanLength(props.duration)
+  return t[0]!.toUpperCase() + t.slice(1)
 })
 
 function onKey(e: KeyboardEvent) {

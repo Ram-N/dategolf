@@ -413,6 +413,7 @@ import {
   packBars,
   phaseSegments,
   revealedSubSpans,
+  spanLength,
   topLevelSpans,
 } from '@/engine/dateflow/durations'
 import { pickCurrents } from '@/engine/dateflow/currents'
@@ -837,7 +838,7 @@ function layoutBars(t: Track) {
       label,
       labelX,
       family: familyFor(d.categories),
-      tooltip: `${formatSpan(d, formatYear)} — ${d.name}`,
+      tooltip: `${formatSpan(d, formatYear)} (${spanLength(d)}) — ${d.name}`,
       phases: phaseSegments(d.phases ?? [], (y) => yearToX(y, props.view, width.value), x, x + w).map((s) => ({
         ...s,
         tooltip: `${d.name} · ${PHASE_KIND_LABEL[s.phase.kind]}, ${formatPhase(s.phase, formatYear)}: ${s.phase.title}`,
@@ -883,7 +884,7 @@ function layoutSegments(t: Track, barId: string, barX1: number, barX2: number, l
       label,
       labelX,
       family: familyFor(d.categories),
-      tooltip: `${formatSpan(d, formatYear)} — ${d.name} (part of a longer span)`,
+      tooltip: `${formatSpan(d, formatYear)} (${spanLength(d)}) — ${d.name} (part of a longer span)`,
     }]
   })
 }
@@ -1017,7 +1018,7 @@ function constellationBars(tracks: { id: string; top: number; h: number; on: boo
         family: familyFor(d.categories),
         label: fitLabel(d.name, w - 8),
         labelX: Math.max(x1, 0) + 4,
-        tooltip: `${formatSpan(d, formatYear)} — ${d.name}`,
+        tooltip: `${formatSpan(d, formatYear)} (${spanLength(d)}) — ${d.name}`,
       }
     })
   })
@@ -1093,7 +1094,7 @@ const spotlights = computed(() => {
   const barSpot = (key: string, d: Span, x: number, y: number, w: number, h: number) => {
     // Clear of the track and lane names at the left, if the bar reaches past them
     const at = x < STOP_TAG_MIN_X && x + w > STOP_TAG_MIN_X + 20 ? STOP_TAG_MIN_X : Math.max(x, 0)
-    out.push({ key, bar: { x, y, w, h }, tag: spotTag(d.name, formatSpan(d, formatYear), at, y, y + h, 'start') })
+    out.push({ key, bar: { x, y, w, h }, tag: spotTag(d.name, `${formatSpan(d, formatYear)} · ${spanLength(d)}`, at, y, y + h, 'start') })
   }
   const c = constellation.value
   if (c) {
