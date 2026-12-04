@@ -456,6 +456,14 @@ export const useDateFlowStore = defineStore('dateflow', () => {
   /** What the timeline rings now, everything else dimmed. */
   const highlightIds = computed(() => overlayIds.value ?? cardIds.value ?? ringedIds.value)
   /** The stop being shown in a journey, story or Play through: spotlit and named on the timeline. */
+  /** A journey's next stop, previewed on the timeline (lighter than the current stop's spotlight). */
+  const nextStopIds = computed<Set<string> | null>(() => {
+    const j = currentJourney.value
+    const i = journeyStep.value
+    if (!j || i === null || !journeyStop.value) return null
+    const next = j.stops[i + 1]
+    return next ? new Set(next.items.map((x) => x.id)) : null
+  })
   const spotlightIds = computed<Set<string> | null>(() => {
     if (journeyStop.value) return new Set(journeyStop.value.items.map((x) => x.id))
     const node = storyStep.value === null ? null : currentStops.value[storyStep.value]?.node
@@ -1062,6 +1070,7 @@ export const useDateFlowStore = defineStore('dateflow', () => {
     journeyStop,
     journeyRing,
     journeyStopBands,
+    nextStopIds,
     journeyOffView,
     openJourney,
     journeyProgress,

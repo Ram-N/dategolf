@@ -80,6 +80,7 @@
         :selected-duration-id="store.selectedDuration?.id ?? (store.tourCurrent?.kind === 'span' ? store.tourCurrent.id : null)"
         :highlight-ids="store.highlightIds"
         :spotlight-ids="store.spotlightIds"
+        :next-ids="store.nextStopIds"
         :marks="store.tmMarks"
         :stop-bands="store.journeyStopBands"
         :story="store.currentStory"

@@ -341,15 +341,32 @@
       <StoryArcs v-if="story" data-help="story-thread" :arcs="storyArcs" :spans="storySpanMarks" :pulse="spotlights.length ? null : storyPulse" :step-edge-keys="stepEdgeKeys"
                  :active-key="cardArc?.arc.key ?? null" @hover="onArcHover" @pick="onArcClick" />
 
+      <!-- "Inside" marks: another stop item's years bracketed on a span of the current stop, so a student
+           sees where it falls within it (the next stop's dashed, like its callout) -->
+      <g v-for="m in insideMarks" :key="m.key" class="inside-mark" :class="{ next: m.role === 'next' }" aria-hidden="true">
+        <title>{{ m.title }}</title>
+        <rect :x="m.x" :y="m.y" :width="m.w" :height="m.h" rx="2" />
+        <!-- A next item that isn't drawn (no row at this zoom) is named here instead -->
+        <g v-if="m.tag" class="spotlight next" pointer-events="none">
+          <line :x1="m.tag.leader.x" :x2="m.tag.leader.x" :y1="m.tag.leader.y1" :y2="m.tag.leader.y2" class="spot-leader" />
+          <g pointer-events="all" class="cursor-pointer" @click.stop="openItem(m.open)">
+            <title>Open the card</title>
+            <rect :x="m.tag.x" :y="m.tag.y" :width="m.tag.w" :height="SPOT_TAG_H" rx="5" class="spot-tag" />
+            <text :x="m.tag.x + 8" :y="m.tag.y + 14" class="spot-tag-name">{{ m.tag.name }}</text>
+            <text :x="m.tag.x + 8" :y="m.tag.y + 27" class="spot-tag-years">{{ m.tag.years }}</text>
+          </g>
+        </g>
+      </g>
+
       <!-- Spotlight: the stop being shown in a story, journey or Play through, ringed in its own colour
-           and named on the timeline, so the eye can find it next to the card -->
-      <g v-for="sp in spotlights" :key="sp.key" class="spotlight" pointer-events="none" aria-hidden="true">
+           and named on the timeline; a journey's next stop is previewed lighter, its callout reading "Next ›" -->
+      <g v-for="sp in spotlights" :key="sp.key" class="spotlight" :class="{ next: sp.role === 'next' }" pointer-events="none" aria-hidden="true">
         <template v-if="sp.bar">
           <rect :x="sp.bar.x - 3" :y="sp.bar.y - 3" :width="sp.bar.w + 6" :height="sp.bar.h + 6" rx="5" class="spot-bar" />
         </template>
         <template v-else-if="sp.dot">
           <circle :cx="sp.dot.x" :cy="sp.dot.y" :r="sp.dot.r + 5" class="spot-ring" />
-          <circle :cx="sp.dot.x" :cy="sp.dot.y" :r="sp.dot.r + 5" class="spot-pulse" />
+          <circle v-if="sp.role === 'current'" :cx="sp.dot.x" :cy="sp.dot.y" :r="sp.dot.r + 5" class="spot-pulse" />
         </template>
         <template v-if="sp.tag">
           <!-- A callout (name over years, outlined, with a pointer), so it can't be mistaken for a bar -->
@@ -456,6 +473,7 @@ const props = defineProps<{
   story?: Story | null // Phase 9: draw this story's threads
   stepId?: string | null // the stop being played
   spotlightIds?: Set<string> | null // the current stop of a story, journey or Play through
+  nextIds?: Set<string> | null // a journey's next stop: previewed, lighter, with a "Next ›" callout
   density: Density // Simple hides span bars and milestone lines
   focusFamily?: Family | null // Phase 11 Focus: this family stays vivid, the rest fade (never hidden)
   currents?: Span[] | null // step 3d: spans that may be drawn as Historical Currents (empty = layer off)
@@ -1085,10 +1103,13 @@ function spotTag(name: string, years: string, x: number, top: number, bottom: nu
 
 type SpotTag = ReturnType<typeof spotTag>
 
-/** Callouts that would overlap step away from their item (up when above, down when below), in turn. */
-function unclash(tags: SpotTag[]) {
+/**
+ * Callouts that would overlap step away from their item (up when above, down when below), in turn.
+ * `later` callouts (a next stop's) are placed after `tags`, so they are the ones that move.
+ */
+function unclash(tags: SpotTag[], later: SpotTag[] = []) {
   const placed: SpotTag[] = []
-  for (const t of [...tags].sort((a, b) => a.x - b.x)) {
+  for (const t of [...[...tags].sort((a, b) => a.x - b.x), ...[...later].sort((a, b) => a.x - b.x)]) {
     for (let tries = 0; tries < 6; tries++) {
       const hit = placed.some((p) => t.x < p.x + p.w + 4 && p.x < t.x + t.w + 4 && t.y < p.y + SPOT_TAG_H + 4 && p.y < t.y + SPOT_TAG_H + 4)
       if (!hit) break
@@ -1102,42 +1123,115 @@ function unclash(tags: SpotTag[]) {
   }
 }
 
-const spotlights = computed(() => {
-  const ids = props.spotlightIds
-  if (!ids?.size) return []
-  type Open = { id: string; kind: 'event' | 'span' }
-  const out: { key: string; open: Open; dot?: { x: number; y: number; r: number }; bar?: { x: number; y: number; w: number; h: number }; tag?: SpotTag }[] = []
-  const eventTag = (e: Event, x: number, top: number, bottom: number) =>
-    spotTag(e.name, formatEventYear(e.year, e.approximate), x, top, bottom, 'center')
-  const barSpot = (key: string, d: Span, x: number, y: number, w: number, h: number) => {
+type SpotRole = 'current' | 'next'
+type SpotOpen = { id: string; kind: 'event' | 'span' }
+type SpotBox = { x: number; y: number; w: number; h: number }
+type Spot = { key: string; role: SpotRole; open: SpotOpen; dot?: { x: number; y: number; r: number }; bar?: SpotBox; span?: Span; tag?: SpotTag }
+
+/**
+ * The current stop's items (ringed, with callouts), and a journey's next stop previewed the same way but lighter,
+ * its callout reading "Next ›". A next item already in the current stop keeps its current spotlight.
+ */
+const spotlights = computed<Spot[]>(() => {
+  const current = props.spotlightIds
+  if (!current?.size) return []
+  const next = new Set([...(props.nextIds ?? [])].filter((id) => !current.has(id)))
+  const roleOf = (id: string): SpotRole | null => (current.has(id) ? 'current' : next.has(id) ? 'next' : null)
+  const out: Spot[] = []
+  const name = (n: string, role: SpotRole) => (role === 'next' ? `Next › ${n}` : n)
+  const eventTag = (e: Event, role: SpotRole, x: number, top: number, bottom: number) =>
+    spotTag(name(e.name, role), formatEventYear(e.year, e.approximate), x, top, bottom, 'center')
+  const barSpot = (key: string, role: SpotRole, d: Span, x: number, y: number, w: number, h: number) => {
     // Clear of the track and lane names at the left, if the bar reaches past them
     const at = x < STOP_TAG_MIN_X && x + w > STOP_TAG_MIN_X + 20 ? STOP_TAG_MIN_X : Math.max(x, 0)
-    out.push({ key, open: { id: d.id, kind: 'span' }, bar: { x, y, w, h }, tag: spotTag(d.name, `${formatSpan(d, formatYear)} · ${spanLength(d)}`, at, y, y + h, 'start') })
+    out.push({ key, role, open: { id: d.id, kind: 'span' }, span: d, bar: { x, y, w, h },
+      tag: spotTag(name(d.name, role), `${formatSpan(d, formatYear)} · ${spanLength(d)}`, at, y, y + h, 'start') })
   }
   const c = constellation.value
   if (c) {
-    for (const d of c.dots) if (ids.has(d.event.id)) out.push({ key: d.key, open: { id: d.event.id, kind: 'event' }, dot: d, tag: eventTag(d.event, d.x, d.y - d.r, d.y + d.r) })
-    for (const b of c.bars) if (ids.has(b.d.id)) barSpot(b.d.id, b.d, b.x, b.y, b.w, C_BAR_H)
-    unclash(out.flatMap((o) => (o.tag ? [o.tag] : [])))
-    return out
+    for (const d of c.dots) {
+      const role = roleOf(d.event.id)
+      if (role) out.push({ key: d.key, role, open: { id: d.event.id, kind: 'event' }, dot: d, tag: eventTag(d.event, role, d.x, d.y - d.r, d.y + d.r) })
+    }
+    for (const b of c.bars) {
+      const role = roleOf(b.d.id)
+      if (role) barSpot(b.d.id, role, b.d, b.x, b.y, b.w, C_BAR_H)
+    }
+  } else {
+    for (const t of layouts.value) {
+      for (const m of t.markers) {
+        // A labelled marker already carries its name: the ring alone marks it
+        const role = roleOf(m.event.id)
+        if (role) out.push({ key: `${t.id}:${m.event.id}`, role, open: { id: m.event.id, kind: 'event' }, dot: { x: m.x, y: t.axisY, r: m.radius } })
+      }
+      for (const q of t.quiet) {
+        const role = roleOf(q.event.id)
+        if (role) out.push({ key: `${t.id}:${q.event.id}`, role, open: { id: q.event.id, kind: 'event' }, dot: { x: q.x, y: t.axisY, r: QUIET_R }, tag: eventTag(q.event, role, q.x, t.axisY - QUIET_R, t.axisY + QUIET_R) })
+      }
+      for (const h of t.hiddenDots) {
+        const role = roleOf(h.id)
+        const e = role ? t.events.find((x) => x.id === h.id) : undefined
+        if (role && e) out.push({ key: `${t.id}:${h.id}`, role, open: { id: e.id, kind: 'event' }, dot: { x: h.x, y: t.axisY, r: 4 }, tag: eventTag(e, role, h.x, t.axisY - 4, t.axisY + 4) })
+      }
+      for (const b of t.bars) {
+        const role = roleOf(b.d.id)
+        if (role) barSpot(`${t.id}:${b.d.id}`, role, b.d, b.x, b.y, b.w, BAR_H)
+        for (const sg of b.segments) {
+          const r = roleOf(sg.d.id)
+          if (r) barSpot(`${t.id}:${sg.d.id}`, r, sg.d, sg.x, b.y, sg.w, BAR_H)
+        }
+      }
+    }
   }
-  for (const t of layouts.value) {
-    // A labelled marker already carries its name: the ring alone marks it
-    for (const m of t.markers) if (ids.has(m.event.id)) out.push({ key: `${t.id}:${m.event.id}`, open: { id: m.event.id, kind: 'event' }, dot: { x: m.x, y: t.axisY, r: m.radius } })
-    for (const q of t.quiet) {
-      if (ids.has(q.event.id)) out.push({ key: `${t.id}:${q.event.id}`, open: { id: q.event.id, kind: 'event' }, dot: { x: q.x, y: t.axisY, r: QUIET_R }, tag: eventTag(q.event, q.x, t.axisY - QUIET_R, t.axisY + QUIET_R) })
-    }
-    for (const h of t.hiddenDots) {
-      const e = ids.has(h.id) ? t.events.find((x) => x.id === h.id) : undefined
-      if (e) out.push({ key: `${t.id}:${h.id}`, open: { id: e.id, kind: 'event' }, dot: { x: h.x, y: t.axisY, r: 4 }, tag: eventTag(e, h.x, t.axisY - 4, t.axisY + 4) })
-    }
-    for (const b of t.bars) {
-      if (ids.has(b.d.id)) barSpot(`${t.id}:${b.d.id}`, b.d, b.x, b.y, b.w, BAR_H)
-      for (const sg of b.segments) if (ids.has(sg.d.id)) barSpot(`${t.id}:${sg.d.id}`, sg.d, sg.x, b.y, sg.w, BAR_H)
-    }
-  }
-  unclash(out.flatMap((o) => (o.tag ? [o.tag] : [])))
+  // The current stop's callouts are placed first, so the next stop's give way to them
+  unclash(out.filter((o) => o.role === 'current').flatMap((o) => (o.tag ? [o.tag] : [])),
+          out.filter((o) => o.role === 'next').flatMap((o) => (o.tag ? [o.tag] : [])))
   return out
+})
+
+/**
+ * "Inside" marks: where another stop item (the next stop's, or another item of this stop) falls within a span
+ * of the current stop, its years are bracketed on that span's bar, so a student sees where it sits in time.
+ */
+const insideMarks = computed(() => {
+  const spots = spotlights.value
+  if (!spots.length) return []
+  const years = (id: string): [number, number, string] | null => {
+    const d = props.durations.find((x) => x.id === id)
+    if (d) return [d.startYear, d.endYear, `${d.name} (${formatSpan(d, formatYear)})`]
+    const e = props.allEvents.find((x) => x.id === id)
+    return e ? [e.year, e.year, `${e.name} (${formatEventYear(e.year, e.approximate)})`] : null
+  }
+  // Every stop item counts, drawn or not: in Timeline a short span may get no row at this zoom
+  const others = [...new Set([...(props.spotlightIds ?? []), ...(props.nextIds ?? [])])]
+  const drawn = new Set(spots.map((s) => s.open.id))
+  const marks: { key: string; role: SpotRole; x: number; y: number; w: number; h: number; title: string; open: SpotOpen; tag?: SpotTag }[] = []
+  for (const host of spots) {
+    if (host.role !== 'current' || !host.span || !host.bar) continue
+    const d = host.span
+    for (const id of others) {
+      if (id === d.id) continue
+      const r = years(id)
+      // Strictly inside: a shorter item within the span's years (an equal span says nothing about placement)
+      if (!r || r[0] < d.startYear || r[1] > d.endYear || (r[0] === d.startYear && r[1] === d.endYear)) continue
+      const x1 = Math.max(host.bar.x, yearToX(r[0], props.view, width.value))
+      const x2 = Math.min(host.bar.x + host.bar.w, yearToX(r[1], props.view, width.value))
+      const w = Math.max(8, x2 - x1) // a short item stays visible on a long span's bar
+      const role: SpotRole = props.spotlightIds?.has(id) ? 'current' : 'next'
+      const x = x1 - (w - (x2 - x1)) / 2
+      const y = host.bar.y - 4
+      const h = host.bar.h + 8
+      const open: SpotOpen = props.durations.some((x) => x.id === id) ? { id, kind: 'span' } : { id, kind: 'event' }
+      // A next item drawn nowhere gets its "Next ›" callout here, on the mark, once
+      const named = marks.some((m) => m.open.id === id && m.tag)
+      const tag = role === 'next' && !drawn.has(id) && !named
+        ? spotTag(`Next › ${r[2].replace(/ \(.*\)$/, '')}`, r[2].match(/\((.*)\)$/)?.[1] ?? '', x + w / 2, y, y + h, 'center')
+        : undefined
+      marks.push({ key: `${host.key}>${id}`, role, x, y, w, h, title: `${r[2]}: inside ${d.name}`, open, tag })
+    }
+  }
+  unclash(spots.flatMap((o) => (o.tag ? [o.tag] : [])), marks.flatMap((m) => (m.tag ? [m.tag] : [])))
+  return marks
 })
 
 // ── Story threads (Phase 9) ──────────────────────────────────────────────────
@@ -1795,6 +1889,30 @@ function onArcClick(key: string, e: MouseEvent) {
   font-size: 10px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
+}
+/* A journey's next stop: the same colour, dashed and lighter, so the current stop still leads */
+.spotlight.next .spot-bar,
+.spotlight.next .spot-ring,
+.spotlight.next .spot-tag,
+.spotlight.next .spot-leader {
+  stroke-dasharray: 4 3;
+  stroke-width: 1.5;
+}
+.spotlight.next .spot-tag {
+  fill: var(--df-surface);
+  opacity: 0.92;
+}
+.spotlight.next .spot-tag-name {
+  font-weight: 600;
+}
+.inside-mark rect {
+  fill: var(--df-spot);
+  fill-opacity: 0.6;
+  stroke: var(--df-spot);
+  stroke-width: 2;
+}
+.inside-mark.next rect {
+  stroke-dasharray: 3 2;
 }
 @keyframes spot-pulse {
   0% {
