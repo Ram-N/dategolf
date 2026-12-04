@@ -368,18 +368,20 @@
           <circle :cx="sp.dot.x" :cy="sp.dot.y" :r="sp.dot.r + 5" class="spot-ring" />
           <circle v-if="sp.role === 'current'" :cx="sp.dot.x" :cy="sp.dot.y" :r="sp.dot.r + 5" class="spot-pulse" />
         </template>
-        <template v-if="sp.tag">
-          <!-- A callout (name over years, outlined, with a pointer), so it can't be mistaken for a bar -->
+      </g>
+      <!-- The callouts, drawn after every ring and outline so none is hidden under another item's outline.
+           A callout (name over years, outlined, with a pointer) opens its item's card, like the item itself. -->
+      <template v-for="sp in spotlights" :key="`tag:${sp.key}`">
+        <g v-if="sp.tag" class="spotlight" :class="{ next: sp.role === 'next' }" pointer-events="none" aria-hidden="true">
           <line :x1="sp.tag.leader.x" :x2="sp.tag.leader.x" :y1="sp.tag.leader.y1" :y2="sp.tag.leader.y2" class="spot-leader" />
-          <!-- The callout opens its item's card, like clicking the item itself -->
           <g pointer-events="all" class="cursor-pointer" @click.stop="openItem(sp.open)">
             <title>Open the card</title>
             <rect :x="sp.tag.x" :y="sp.tag.y" :width="sp.tag.w" :height="SPOT_TAG_H" rx="5" class="spot-tag" />
             <text :x="sp.tag.x + 8" :y="sp.tag.y + 14" class="spot-tag-name">{{ sp.tag.name }}</text>
             <text :x="sp.tag.x + 8" :y="sp.tag.y + 27" class="spot-tag-years">{{ sp.tag.years }}</text>
           </g>
-        </template>
-      </g>
+        </g>
+      </template>
 
       <!-- Shift-drag period selection -->
       <g v-if="selection" pointer-events="none">
@@ -1074,7 +1076,7 @@ const dotCard = computed(() => {
 
 // ── Spotlight: the current stop, ringed and named ─────────────────────────────
 const SPOT_CHAR_W = 7.2 // rough width of one bold character of the callout, for sizing its box
-const SPOT_MAX_CHARS = 34
+const SPOT_MAX_CHARS = 42 // "Peak of the Transatlantic Slave Trade" fits
 const SPOT_TAG_H = 33 // two lines: the name, then the years
 const SPOT_GAP = 12 // between the callout and its item (room for the pointer)
 
@@ -1107,14 +1109,16 @@ type SpotTag = ReturnType<typeof spotTag>
  * Callouts that would overlap step away from their item (up when above, down when below), in turn.
  * `later` callouts (a next stop's) are placed after `tags`, so they are the ones that move.
  */
-function unclash(tags: SpotTag[], later: SpotTag[] = []) {
+function unclash(tags: SpotTag[], later: SpotTag[] = [], obstacles: SpotBox[] = []) {
   const placed: SpotTag[] = []
+  const overlaps = (t: SpotTag, b: SpotBox) => t.x < b.x + b.w + 4 && b.x < t.x + t.w + 4 && t.y < b.y + b.h + 4 && b.y < t.y + SPOT_TAG_H + 4
   for (const t of [...[...tags].sort((a, b) => a.x - b.x), ...[...later].sort((a, b) => a.x - b.x)]) {
     for (let tries = 0; tries < 6; tries++) {
-      const hit = placed.some((p) => t.x < p.x + p.w + 4 && p.x < t.x + t.w + 4 && t.y < p.y + SPOT_TAG_H + 4 && p.y < t.y + SPOT_TAG_H + 4)
+      // Clear of the callouts already placed, and of the highlighted bars (a callout must not hide one)
+      const hit = placed.some((p) => overlaps(t, { x: p.x, y: p.y, w: p.w, h: SPOT_TAG_H })) || obstacles.some((b) => overlaps(t, b))
       if (!hit) break
       const dy = (SPOT_TAG_H + 6) * (t.above ? -1 : 1)
-      if (t.above && t.y + dy < ERA_SPACE) break
+      if (t.above && t.y + dy < spotCeiling.value) break
       t.y += dy
       if (t.above) t.leader.y1 = t.y + SPOT_TAG_H
       else t.leader.y2 = t.y
@@ -1183,9 +1187,14 @@ const spotlights = computed<Spot[]>(() => {
       }
     }
   }
-  // The current stop's callouts are placed first, so the next stop's give way to them
+  // One callout per item: an id that is both an event and a span (Haitian Revolution) keeps the span's
+  for (const o of out) {
+    if (o.tag && out.some((x) => x !== o && x.open.id === o.open.id && x.tag && (x.bar ? !o.bar : out.indexOf(x) < out.indexOf(o)))) delete o.tag
+  }
+  // The current stop's callouts are placed first, so the next stop's give way to them; none may cover a bar
   unclash(out.filter((o) => o.role === 'current').flatMap((o) => (o.tag ? [o.tag] : [])),
-          out.filter((o) => o.role === 'next').flatMap((o) => (o.tag ? [o.tag] : [])))
+          out.filter((o) => o.role === 'next').flatMap((o) => (o.tag ? [o.tag] : [])),
+          out.flatMap((o) => (o.bar ? [o.bar] : [])))
   return out
 })
 
@@ -1230,7 +1239,7 @@ const insideMarks = computed(() => {
       marks.push({ key: `${host.key}>${id}`, role, x, y, w, h, title: `${r[2]}: inside ${d.name}`, open, tag })
     }
   }
-  unclash(spots.flatMap((o) => (o.tag ? [o.tag] : [])), marks.flatMap((m) => (m.tag ? [m.tag] : [])))
+  unclash(spots.flatMap((o) => (o.tag ? [o.tag] : [])), marks.flatMap((m) => (m.tag ? [m.tag] : [])), spots.flatMap((o) => (o.bar ? [o.bar] : [])))
   return marks
 })
 
