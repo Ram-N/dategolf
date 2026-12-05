@@ -2148,7 +2148,7 @@ INSERT INTO "entities" VALUES('east-india-company-bengal','event','imported',NUL
 INSERT INTO "entities" VALUES('steam-engine-watt','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('boston-tea-party','event','imported',NULL,'2026-11-24 22:50:59');
 INSERT INTO "entities" VALUES('opium-trade-china-east-india','event','imported',NULL,'2026-11-12 00:37:17');
-INSERT INTO "entities" VALUES('american-revolution','event','reviewed',NULL,'2026-11-24 22:50:59');
+INSERT INTO "entities" VALUES('american-revolution','period','reviewed',NULL,'2026-12-05 02:49:19');
 INSERT INTO "entities" VALUES('american-declaration','event','imported',NULL,'2026-11-24 22:50:59');
 INSERT INTO "entities" VALUES('wealth-of-nations-published','event','imported',NULL,'2026-12-02 00:17:22');
 INSERT INTO "entities" VALUES('american-war-independence-ends','event','imported',NULL,'2026-11-24 22:50:59');
@@ -2213,7 +2213,7 @@ INSERT INTO "entities" VALUES('fall-of-qing-dynasty','event','imported',NULL,'20
 INSERT INTO "entities" VALUES('tagore-nobel-prize','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('world-war-one','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('panama-canal-opens','event','imported',NULL,'2026-12-02 00:13:56');
-INSERT INTO "entities" VALUES('russian-revolution','event','reviewed',NULL,'2026-11-07 21:13:03');
+INSERT INTO "entities" VALUES('russian-revolution','event','reviewed',NULL,'2026-12-05 02:49:19');
 INSERT INTO "entities" VALUES('first-world-war-ends','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('bolshevik-civil-war','event','imported',NULL,'2026-11-12 00:37:18');
 INSERT INTO "entities" VALUES('jallianwala-bagh-massacre','event','imported',NULL,NULL);
@@ -2332,7 +2332,7 @@ INSERT INTO "entities" VALUES('iphone-launched','event','imported',NULL,'2026-11
 INSERT INTO "entities" VALUES('chandrayaan-1-launched','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('mumbai-terrorist-attacks','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('global-financial-crisis','event','imported',NULL,'2026-12-02 00:13:51');
-INSERT INTO "entities" VALUES('arab-spring','event','reviewed',NULL,'2026-11-07 20:22:19');
+INSERT INTO "entities" VALUES('arab-spring','event','reviewed',NULL,'2026-12-05 02:49:20');
 INSERT INTO "entities" VALUES('osama-bin-laden-killed','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('nirbhaya-case-protests','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('mangalyaan-mars-mission','event','imported',NULL,NULL);
@@ -2988,9 +2988,6 @@ INSERT INTO "entity_categories" VALUES('steam-engine-watt','event',0,'Technology
 INSERT INTO "entity_categories" VALUES('steam-engine-watt','event',1,'Science');
 INSERT INTO "entity_categories" VALUES('boston-tea-party','event',0,'Politics');
 INSERT INTO "entity_categories" VALUES('boston-tea-party','event',1,'Social');
-INSERT INTO "entity_categories" VALUES('american-revolution','event',0,'Politics');
-INSERT INTO "entity_categories" VALUES('american-revolution','event',1,'War');
-INSERT INTO "entity_categories" VALUES('american-revolution','event',2,'Social');
 INSERT INTO "entity_categories" VALUES('american-declaration','event',0,'Politics');
 INSERT INTO "entity_categories" VALUES('american-declaration','event',1,'Social');
 INSERT INTO "entity_categories" VALUES('american-war-independence-ends','event',0,'Politics');
@@ -7130,10 +7127,6 @@ INSERT INTO "event_aliases" VALUES('opium-trade-china-east-india',0,'Bengal opiu
 INSERT INTO "event_aliases" VALUES('opium-trade-china-east-india',1,'British opium trade');
 INSERT INTO "event_aliases" VALUES('opium-trade-china-east-india',2,'drug trade imperialism');
 INSERT INTO "event_aliases" VALUES('opium-trade-china-east-india',3,'China opium import');
-INSERT INTO "event_aliases" VALUES('american-revolution',0,'American independence');
-INSERT INTO "event_aliases" VALUES('american-revolution',1,'US Declaration of Independence');
-INSERT INTO "event_aliases" VALUES('american-revolution',2,'13 colonies revolt');
-INSERT INTO "event_aliases" VALUES('american-revolution',3,'Revolutionary War');
 INSERT INTO "event_aliases" VALUES('american-declaration',0,'US independence');
 INSERT INTO "event_aliases" VALUES('american-declaration',1,'Thomas Jefferson');
 INSERT INTO "event_aliases" VALUES('american-declaration',2,'Fourth of July');
@@ -8755,6 +8748,8 @@ INSERT INTO "event_aliases" VALUES('slavery-convention',2,'International Slavery
 INSERT INTO "event_aliases" VALUES('mauritania-abolishes-slavery',0,'abolition in Mauritania');
 INSERT INTO "event_aliases" VALUES('mauritania-abolishes-slavery',1,'last country to abolish slavery');
 INSERT INTO "event_aliases" VALUES('haitian-revolution',4,'Haitian Revolution');
+INSERT INTO "event_aliases" VALUES('russian-revolution',4,'Russian Revolution');
+INSERT INTO "event_aliases" VALUES('arab-spring',5,'Arab Spring');
 CREATE TABLE event_states (
   event_id   TEXT NOT NULL REFERENCES events(entity_id) ON DELETE CASCADE,
   state_id   TEXT NOT NULL REFERENCES time_spans(entity_id) ON DELETE CASCADE,
@@ -8864,7 +8859,6 @@ INSERT INTO "event_states" VALUES('boston-tea-party','british-empire','reviewed'
 INSERT INTO "event_states" VALUES('opium-trade-china-east-india','british-empire','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-11-23 19:35:12');
 INSERT INTO "event_states" VALUES('intolerable-acts','british-empire','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-11-23 19:35:12');
 INSERT INTO "event_states" VALUES('battles-of-lexington-and-concord','british-empire','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-11-23 19:35:12');
-INSERT INTO "event_states" VALUES('american-revolution','british-empire','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-11-23 19:35:12');
 INSERT INTO "event_states" VALUES('wealth-of-nations-published','kingdom-of-great-britain','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-11-23 19:35:12');
 INSERT INTO "event_states" VALUES('american-war-independence-ends','british-empire','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-11-23 19:35:12');
 INSERT INTO "event_states" VALUES('french-revolution','kingdom-of-france','reviewed','ai_drafted:claude-opus-5-5',NULL,'2026-11-23 19:35:12');
@@ -9099,7 +9093,6 @@ INSERT INTO "events" VALUES('east-india-company-bengal','East India Company Gain
 INSERT INTO "events" VALUES('steam-engine-watt','James Watt Improves the Steam Engine',1769,'Europe','James Watt develops a dramatically improved steam engine with a separate condenser, greatly increasing its efficiency and making it practical for widespread industrial use. His invention becomes the driving force of the Industrial Revolution, powering factories, mines, locomotives, and ships.','easy',5,NULL,NULL,NULL,140);
 INSERT INTO "events" VALUES('boston-tea-party','Boston Tea Party',1773,'North America','American colonists disguised as Mohawk warriors dump 342 chests of British East India Company tea into Boston Harbor in protest of taxation without representation. The dramatic act of defiance galvanizes colonial opposition to British rule and pushes events toward the American Revolution.','easy',4,NULL,NULL,NULL,141);
 INSERT INTO "events" VALUES('opium-trade-china-east-india','East India Company Takes Over Bengal''s Opium',1773,'East Asia','The British East India Company establishes a monopoly on opium production in Bengal and begins exporting it to China, creating a highly profitable trade that generates millions of addicts. The resulting trade imbalance and Chinese attempts to suppress the trade lead to the Opium Wars.','hard',4,NULL,NULL,NULL,142);
-INSERT INTO "events" VALUES('american-revolution','American Revolution',1776,'North America','The thirteen American colonies declare independence from British rule and fight a revolutionary war, producing the Declaration of Independence and a new republican government. The revolution establishes the United States and becomes a model for democratic revolutions worldwide.','easy',5,NULL,NULL,NULL,143);
 INSERT INTO "events" VALUES('american-declaration','Declaration of Independence Adopted',1776,'North America','The Continental Congress adopts the Declaration of Independence, drafted primarily by Thomas Jefferson, proclaiming the thirteen colonies'' separation from Britain and articulating the Enlightenment principles of natural rights and government by consent. The document becomes one of history''s most influential political texts.','easy',5,NULL,NULL,NULL,144);
 INSERT INTO "events" VALUES('wealth-of-nations-published','Adam Smith Publishes The Wealth of Nations',1776,'Europe','Scottish economist Adam Smith publishes An Inquiry into the Nature and Causes of the Wealth of Nations on the same day the American colonies declare independence, laying the foundations of modern economic theory. Smith argues that free markets, driven by individual self-interest and coordinated by the ''invisible hand'' of price signals, generate prosperity more efficiently than state direction of the economy. The book becomes the foundational text of classical economics, its ideas shaping capitalist policy from the Industrial Revolution to the present day.','medium',6,NULL,NULL,NULL,145);
 INSERT INTO "events" VALUES('american-war-independence-ends','Treaty of Paris Ends American Revolution',1783,'North America','Britain signs the Treaty of Paris recognizing American independence and ceding vast territories east of the Mississippi River to the new United States. The treaty marks the successful conclusion of the American Revolution and creates the foundation for American westward expansion.','medium',4,NULL,NULL,NULL,146);
@@ -9164,7 +9157,7 @@ INSERT INTO "events" VALUES('fall-of-qing-dynasty','Xinhai Revolution Overthrows
 INSERT INTO "events" VALUES('tagore-nobel-prize','Rabindranath Tagore Wins Nobel Prize',1913,'South Asia','Rabindranath Tagore becomes the first non-European to win the Nobel Prize in Literature, awarded for his collection of poems Gitanjali. The honor brings global attention to Bengali literature and to Tagore''s philosophy blending spiritual and humanist themes.','easy',4,NULL,NULL,NULL,205);
 INSERT INTO "events" VALUES('world-war-one','World War One Begins',1914,'Europe','The assassination of Archduke Franz Ferdinand triggers a catastrophic chain of alliances that engulfs Europe in the first truly global war. The conflict kills an estimated 17 million people, topples four empires, redraws the world map, and sets the stage for the even more destructive Second World War.','easy',5,NULL,NULL,NULL,206);
 INSERT INTO "events" VALUES('panama-canal-opens','Panama Canal Opens',1914,'North America','The Panama Canal opens, connecting the Atlantic and Pacific Oceans through the Isthmus of Panama after a decade of American construction following an earlier failed French attempt. The canal revolutionizes global maritime trade by eliminating the long voyage around South America.','easy',6,NULL,NULL,NULL,207);
-INSERT INTO "events" VALUES('russian-revolution','Russian Revolution',1917,'Europe','Lenin''s Bolshevik party seizes power in Russia in October, overthrowing the Provisional Government and establishing the world''s first communist state. The revolution leads to a brutal civil war, the murder of the Tsar''s family, and the eventual formation of the Soviet Union.','easy',5,NULL,NULL,NULL,208);
+INSERT INTO "events" VALUES('russian-revolution','Bolsheviks Seize Power in Russia',1917,'Europe','Lenin''s Bolshevik party seizes power in Russia in October, overthrowing the Provisional Government and establishing the world''s first communist state. The revolution leads to a brutal civil war, the murder of the Tsar''s family, and the eventual formation of the Soviet Union.','easy',5,NULL,NULL,NULL,208);
 INSERT INTO "events" VALUES('first-world-war-ends','World War One Armistice',1918,'Europe','At the eleventh hour of the eleventh day of the eleventh month, an armistice ends the fighting on the Western Front, concluding the First World War. The war''s end reshapes the world map through the collapse of four empires and sets conditions that lead directly to the Second World War.','easy',4,NULL,NULL,NULL,209);
 INSERT INTO "events" VALUES('bolshevik-civil-war','Russian Civil War Begins',1918,'Europe','Following the Bolshevik Revolution, Russia erupts in a devastating civil war between the Bolshevik Red Army and the anti-Bolshevik White forces supported by foreign interventions. The Bolshevik victory consolidates communist rule and leads to the formation of the Soviet Union a few years later.','medium',4,NULL,NULL,NULL,210);
 INSERT INTO "events" VALUES('jallianwala-bagh-massacre','Jallianwala Bagh Massacre',1919,'South Asia','British Brigadier General Reginald Dyer orders troops to open fire on a peaceful crowd gathered at Jallianwala Bagh in Amritsar, killing hundreds of civilians. The massacre shocks the nation and world, radicalizing many Indians and galvanizing the independence movement.','easy',5,NULL,NULL,NULL,211);
@@ -9282,7 +9275,7 @@ INSERT INTO "events" VALUES('iphone-launched','iPhone Launched',2007,'North Amer
 INSERT INTO "events" VALUES('chandrayaan-1-launched','Chandrayaan-1 Launched',2008,'South Asia','India launches Chandrayaan-1, its first lunar probe, marking a major milestone in the nation''s space program. The mission discovers evidence of water molecules on the lunar surface, a significant scientific finding that reshapes understanding of the Moon.','medium',4,NULL,NULL,NULL,324);
 INSERT INTO "events" VALUES('mumbai-terrorist-attacks','Mumbai Terrorist Attacks',2008,'South Asia','Pakistani Lashkar-e-Taiba militants carry out a series of coordinated terrorist attacks across Mumbai, targeting the Taj Mahal Palace Hotel, Chhatrapati Shivaji Terminus, and other locations. The three-day siege kills over 160 people and severely strains India-Pakistan relations.','easy',4,NULL,NULL,NULL,325);
 INSERT INTO "events" VALUES('global-financial-crisis','Global Financial Crisis',2008,'Global','The collapse of investment bank Lehman Brothers triggers a global financial crisis that causes the worst economic recession since the Great Depression, wiping out trillions in wealth and causing widespread unemployment worldwide. The crisis reshapes global regulation, exposes deep systemic risks in financial markets, and fuels political populism.','medium',6,NULL,NULL,NULL,326);
-INSERT INTO "events" VALUES('arab-spring','Arab Spring',2011,'Middle East','A wave of pro-democracy protests and uprisings sweeps across the Arab world, beginning in Tunisia and spreading to Egypt, Libya, Syria, Bahrain, and Yemen. While some countries experience democratic transitions, others descend into civil war, and the movement''s legacy remains deeply contested.','easy',4,NULL,NULL,NULL,327);
+INSERT INTO "events" VALUES('arab-spring','Arab Spring Begins in Tunisia',2010,'Middle East','In Tunisia, a street vendor''s act of self-immolation sets off protests that topple President Ben Ali within a month. The uprisings spread across the Arab world, to Egypt, Libya, Syria, Bahrain and Yemen; some countries see democratic transitions, others descend into civil war, and the movement''s legacy remains deeply contested.','easy',4,NULL,NULL,NULL,327);
 INSERT INTO "events" VALUES('osama-bin-laden-killed','Osama bin Laden Killed',2011,'South Asia','US Navy SEALs kill Osama bin Laden in a raid on his compound in Abbottabad, Pakistan, a decade after the September 11 attacks. His death is a symbolic milestone in the US War on Terror though it does not end global jihadist terrorism.','easy',4,NULL,NULL,NULL,328);
 INSERT INTO "events" VALUES('nirbhaya-case-protests','Nirbhaya Rape Case and Protests',2012,'South Asia','The brutal gang rape and murder of a young woman on a Delhi bus sparks massive nationwide protests against sexual violence and demands for stronger laws protecting women. The case leads to significant reforms in Indian rape law and raises global awareness about gender-based violence in India.','easy',4,NULL,NULL,NULL,329);
 INSERT INTO "events" VALUES('mangalyaan-mars-mission','Mangalyaan Mars Mission',2013,'South Asia','India launches the Mars Orbiter Mission, making it the first Asian nation to reach Mars and the first in the world to do so on its maiden attempt. The mission is completed at a remarkably low cost, demonstrating ISRO''s capability for frugal and efficient space exploration.','medium',4,NULL,NULL,NULL,330);
@@ -15537,6 +15530,10 @@ INSERT INTO "review_log" VALUES(2654,'2026-12-04 21:07:32','approve-source','ben
 INSERT INTO "review_log" VALUES(2655,'2026-12-04 21:07:32','approve-source','indian-national-congress-founded','Indian National Congress','dashboard');
 INSERT INTO "review_log" VALUES(2656,'2026-12-04 21:07:32','approve-source','construction-eiffel-tower','Eiffel Tower','dashboard');
 INSERT INTO "review_log" VALUES(2657,'2026-12-05 02:45:20','rename-event','haitian-revolution','''Haitian Revolution'' → ''Haitian Revolution Begins''; new description','cli');
+INSERT INTO "review_log" VALUES(2658,'2026-12-05 02:49:19','identity-drop-event','american-revolution','removed event ''American Revolution'' (1776)','cli');
+INSERT INTO "review_log" VALUES(2659,'2026-12-05 02:49:19','rename-event','russian-revolution','''Russian Revolution'' → ''Bolsheviks Seize Power in Russia''','cli');
+INSERT INTO "review_log" VALUES(2660,'2026-12-05 02:49:19','set-event-date','arab-spring','2011 → 2010','cli');
+INSERT INTO "review_log" VALUES(2661,'2026-12-05 02:49:20','rename-event','arab-spring','''Arab Spring'' → ''Arab Spring Begins in Tunisia''; new description','cli');
 CREATE TABLE sources (
   id         INTEGER PRIMARY KEY,
   kind       TEXT NOT NULL DEFAULT 'wikipedia' CHECK (kind IN ('wikipedia', 'web', 'book')),

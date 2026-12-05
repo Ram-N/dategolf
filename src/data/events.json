@@ -4987,27 +4987,6 @@
     "significance": "The skirmishes turned political protest into open armed conflict, opening the American Revolutionary War. Within days, thousands of New England militiamen besieged British forces in Boston, and the Second Continental Congress soon organized a Continental Army under George Washington."
   },
   {
-    "id": "american-revolution",
-    "name": "American Revolution",
-    "year": 1776,
-    "categories": [
-      "Politics",
-      "War",
-      "Social"
-    ],
-    "region": "North America",
-    "aliases": [
-      "American independence",
-      "US Declaration of Independence",
-      "13 colonies revolt",
-      "Revolutionary War"
-    ],
-    "description": "The thirteen American colonies declare independence from British rule and fight a revolutionary war, producing the Declaration of Independence and a new republican government. The revolution establishes the United States and becomes a model for democratic revolutions worldwide.",
-    "difficulty": "easy",
-    "importance": 5,
-    "significance": "Created an independent republic founded on popular sovereignty and, soon after, a written federal constitution. Its example helped inspire revolutions in France, Haiti and Latin America."
-  },
-  {
     "id": "american-declaration",
     "name": "Declaration of Independence Adopted",
     "year": 1776,
@@ -6835,7 +6814,7 @@
   },
   {
     "id": "russian-revolution",
-    "name": "Russian Revolution",
+    "name": "Bolsheviks Seize Power in Russia",
     "year": 1917,
     "categories": [
       "Politics",
@@ -6846,7 +6825,8 @@
       "Bolshevik revolution",
       "Lenin October revolution",
       "Tsar overthrown",
-      "Soviet Union birth"
+      "Soviet Union birth",
+      "Russian Revolution"
     ],
     "description": "Lenin's Bolshevik party seizes power in Russia in October, overthrowing the Provisional Government and establishing the world's first communist state. The revolution leads to a brutal civil war, the murder of the Tsar's family, and the eventual formation of the Soviet Union.",
     "difficulty": "easy",
@@ -10031,8 +10011,8 @@
   },
   {
     "id": "arab-spring",
-    "name": "Arab Spring",
-    "year": 2011,
+    "name": "Arab Spring Begins in Tunisia",
+    "year": 2010,
     "categories": [
       "Politics",
       "Social"
@@ -10043,9 +10023,10 @@
       "Tunisia revolution",
       "Egypt uprising",
       "Mohamed Bouazizi",
-      "Jasmine Revolution"
+      "Jasmine Revolution",
+      "Arab Spring"
     ],
-    "description": "A wave of pro-democracy protests and uprisings sweeps across the Arab world, beginning in Tunisia and spreading to Egypt, Libya, Syria, Bahrain, and Yemen. While some countries experience democratic transitions, others descend into civil war, and the movement's legacy remains deeply contested.",
+    "description": "In Tunisia, a street vendor's act of self-immolation sets off protests that topple President Ben Ali within a month. The uprisings spread across the Arab world, to Egypt, Libya, Syria, Bahrain and Yemen; some countries see democratic transitions, others descend into civil war, and the movement's legacy remains deeply contested.",
     "difficulty": "easy",
     "importance": 4
   },

@@ -1,6 +1,6 @@
 {
   "counts": {
-    "events": 526,
+    "events": 525,
     "time_spans": 206,
     "eras": 5,
     "datelinks_keys": 28,
@@ -634,7 +634,7 @@
         ],
         [
           "North America",
-          "americas · 75 records"
+          "americas · 74 records"
         ],
         [
           "Middle East",
@@ -748,7 +748,7 @@
       "rows": [
         [
           "events",
-          "343 at import -> 526 now"
+          "343 at import -> 525 now"
         ],
         [
           "time_spans",

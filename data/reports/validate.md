@@ -67,7 +67,7 @@
 
 ## Counts
 
-- events: 526
+- events: 525
 - time_spans: 206
 - eras: 5
 - datelinks_keys: 28
@@ -169,7 +169,7 @@
 - `Europe` — europe · 209 records
 - `South Asia` — south-asia · 156 records
 - `East Asia` — east-asia · 76 records
-- `North America` — americas · 75 records
+- `North America` — americas · 74 records
 - `Middle East` — middle-east · 67 records
 - `Africa` — africa · 61 records
 - `Global` — global · 42 records
@@ -188,7 +188,7 @@
 
 ## [info] Counts changed since the legacy import
 
-- `events` — 343 at import -> 526 now
+- `events` — 343 at import -> 525 now
 - `time_spans` — 98 at import -> 206 now
 - `datelinks_keys` — 26 at import -> 28 now
 - `datelinks_groups` — 83 at import -> 91 now
