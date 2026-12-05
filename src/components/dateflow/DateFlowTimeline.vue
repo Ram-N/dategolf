@@ -1128,6 +1128,13 @@ function unclash(tags: SpotTag[], later: SpotTag[] = [], obstacles: SpotBox[] = 
 }
 
 type SpotRole = 'current' | 'next'
+
+/** What a callout must not cover: the highlighted bars, and the highlighted dots with their rings. */
+function spotObstacles(spots: { bar?: { x: number; y: number; w: number; h: number }; dot?: { x: number; y: number; r: number } }[]) {
+  return spots.flatMap((o) =>
+    o.bar ? [o.bar] : o.dot ? [{ x: o.dot.x - o.dot.r - 6, y: o.dot.y - o.dot.r - 6, w: 2 * (o.dot.r + 6), h: 2 * (o.dot.r + 6) }] : [],
+  )
+}
 type SpotOpen = { id: string; kind: 'event' | 'span' }
 type SpotBox = { x: number; y: number; w: number; h: number }
 type Spot = { key: string; role: SpotRole; open: SpotOpen; dot?: { x: number; y: number; r: number }; bar?: SpotBox; span?: Span; tag?: SpotTag }
@@ -1194,7 +1201,7 @@ const spotlights = computed<Spot[]>(() => {
   // The current stop's callouts are placed first, so the next stop's give way to them; none may cover a bar
   unclash(out.filter((o) => o.role === 'current').flatMap((o) => (o.tag ? [o.tag] : [])),
           out.filter((o) => o.role === 'next').flatMap((o) => (o.tag ? [o.tag] : [])),
-          out.flatMap((o) => (o.bar ? [o.bar] : [])))
+          spotObstacles(out))
   return out
 })
 
@@ -1239,7 +1246,7 @@ const insideMarks = computed(() => {
       marks.push({ key: `${host.key}>${id}`, role, x, y, w, h, title: `${r[2]}: inside ${d.name}`, open, tag })
     }
   }
-  unclash(spots.flatMap((o) => (o.tag ? [o.tag] : [])), marks.flatMap((m) => (m.tag ? [m.tag] : [])), spots.flatMap((o) => (o.bar ? [o.bar] : [])))
+  unclash(spots.flatMap((o) => (o.tag ? [o.tag] : [])), marks.flatMap((m) => (m.tag ? [m.tag] : [])), spotObstacles(spots))
   return marks
 })
 

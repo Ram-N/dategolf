@@ -5209,7 +5209,7 @@
   },
   {
     "id": "haitian-revolution",
-    "name": "Haitian Revolution",
+    "name": "Haitian Revolution Begins",
     "year": 1791,
     "categories": [
       "War",
@@ -5221,9 +5221,10 @@
       "Saint-Domingue rebellion",
       "Toussaint Louverture",
       "slave revolt Haiti",
-      "first Black republic"
+      "first Black republic",
+      "Haitian Revolution"
     ],
-    "description": "Enslaved people in the French colony of Saint-Domingue launch a massive uprising that becomes the only successful slave revolution in history, leading to the creation of Haiti as the world's first Black republic. The revolution terrifies slaveholding nations and becomes a global symbol of Black freedom.",
+    "description": "Enslaved people in the French colony of Saint-Domingue rise up in a massive revolt in the Northern Plain. Over the next thirteen years it becomes a revolution, the only slave uprising in history to found an independent state: Haiti, the first Black republic. It terrifies slaveholding nations and becomes a lasting symbol of Black freedom.",
     "difficulty": "medium",
     "importance": 5
   },

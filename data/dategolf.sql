@@ -2156,7 +2156,7 @@ INSERT INTO "entities" VALUES('founding-of-united-states','event','imported',NUL
 INSERT INTO "entities" VALUES('french-revolution','event','reviewed',NULL,'2026-11-12 00:37:19');
 INSERT INTO "entities" VALUES('french-revolution-storming-bastille','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('french-revolution-declaration','event','imported',NULL,NULL);
-INSERT INTO "entities" VALUES('haitian-revolution','event','reviewed',NULL,'2026-11-24 22:50:59');
+INSERT INTO "entities" VALUES('haitian-revolution','event','reviewed',NULL,'2026-12-05 02:45:20');
 INSERT INTO "entities" VALUES('abolition-slavery-france','event','imported',NULL,NULL);
 INSERT INTO "entities" VALUES('first-vaccine-smallpox','event','imported',NULL,'2026-11-12 00:37:17');
 INSERT INTO "entities" VALUES('tipu-sultan-killed','event','imported',NULL,NULL);
@@ -8754,6 +8754,7 @@ INSERT INTO "event_aliases" VALUES('slavery-convention',1,'Geneva Slavery Conven
 INSERT INTO "event_aliases" VALUES('slavery-convention',2,'International Slavery Convention');
 INSERT INTO "event_aliases" VALUES('mauritania-abolishes-slavery',0,'abolition in Mauritania');
 INSERT INTO "event_aliases" VALUES('mauritania-abolishes-slavery',1,'last country to abolish slavery');
+INSERT INTO "event_aliases" VALUES('haitian-revolution',4,'Haitian Revolution');
 CREATE TABLE event_states (
   event_id   TEXT NOT NULL REFERENCES events(entity_id) ON DELETE CASCADE,
   state_id   TEXT NOT NULL REFERENCES time_spans(entity_id) ON DELETE CASCADE,
@@ -9106,7 +9107,7 @@ INSERT INTO "events" VALUES('founding-of-united-states','United States Constitut
 INSERT INTO "events" VALUES('french-revolution','French Revolution Begins',1789,'Europe','The French monarchy is overthrown in a sweeping revolution driven by Enlightenment ideals of liberty and equality, leading to radical political transformation, the execution of the king, and a Reign of Terror. The revolution reverberates across Europe and reshapes modern political thought around liberty, nationalism, and democracy.','easy',5,NULL,NULL,NULL,148);
 INSERT INTO "events" VALUES('french-revolution-storming-bastille','Storming of the Bastille',1789,'Europe','Parisian revolutionaries storm the Bastille prison fortress on July 14th, freeing political prisoners and seizing weapons in the opening act of the French Revolution. The storming becomes the defining symbol of the revolution and is still commemorated annually as France''s national holiday.','easy',4,NULL,NULL,NULL,149);
 INSERT INTO "events" VALUES('french-revolution-declaration','Declaration of the Rights of Man',1789,'Europe','France''s National Assembly adopts the Declaration of the Rights of Man and of the Citizen, establishing principles of individual liberty, equality before the law, and popular sovereignty. The document becomes a foundational text of modern democracy and human rights, influencing constitutions and declarations worldwide.','medium',5,NULL,NULL,NULL,150);
-INSERT INTO "events" VALUES('haitian-revolution','Haitian Revolution',1791,'North America','Enslaved people in the French colony of Saint-Domingue launch a massive uprising that becomes the only successful slave revolution in history, leading to the creation of Haiti as the world''s first Black republic. The revolution terrifies slaveholding nations and becomes a global symbol of Black freedom.','medium',5,NULL,NULL,NULL,151);
+INSERT INTO "events" VALUES('haitian-revolution','Haitian Revolution Begins',1791,'North America','Enslaved people in the French colony of Saint-Domingue rise up in a massive revolt in the Northern Plain. Over the next thirteen years it becomes a revolution, the only slave uprising in history to found an independent state: Haiti, the first Black republic. It terrifies slaveholding nations and becomes a lasting symbol of Black freedom.','medium',5,NULL,NULL,NULL,151);
 INSERT INTO "events" VALUES('abolition-slavery-france','France Abolishes Slavery',1794,'Europe','The French National Convention abolishes slavery in all French territories, making France the first European colonial power to do so, largely driven by the slave uprising in Saint-Domingue. The decree is later reversed by Napoleon but eventually reinstated permanently.','hard',3,NULL,NULL,NULL,152);
 INSERT INTO "events" VALUES('first-vaccine-smallpox','Jenner Tests the First Smallpox Vaccine',1796,'Europe','Edward Jenner demonstrates that inoculation with cowpox material protects against smallpox, developing the world''s first vaccine. His discovery saves hundreds of millions of lives and establishes the principle of vaccination that underlies all modern immunology.','easy',5,NULL,NULL,NULL,153);
 INSERT INTO "events" VALUES('tipu-sultan-killed','Tipu Sultan Falls at Seringapatam',1799,'South Asia','Tipu Sultan, the ''Tiger of Mysore'' and one of India''s most formidable opponents of British expansion, is killed defending his capital Seringapatam. His defeat ends the Kingdom of Mysore as a significant power and opens much of southern India to British control.','medium',4,NULL,NULL,NULL,154);
@@ -15535,6 +15536,7 @@ INSERT INTO "review_log" VALUES(2653,'2026-12-04 21:07:32','approve-source','col
 INSERT INTO "review_log" VALUES(2654,'2026-12-04 21:07:32','approve-source','benz-motorwagen','Benz Patent-Motorwagen','dashboard');
 INSERT INTO "review_log" VALUES(2655,'2026-12-04 21:07:32','approve-source','indian-national-congress-founded','Indian National Congress','dashboard');
 INSERT INTO "review_log" VALUES(2656,'2026-12-04 21:07:32','approve-source','construction-eiffel-tower','Eiffel Tower','dashboard');
+INSERT INTO "review_log" VALUES(2657,'2026-12-05 02:45:20','rename-event','haitian-revolution','''Haitian Revolution'' → ''Haitian Revolution Begins''; new description','cli');
 CREATE TABLE sources (
   id         INTEGER PRIMARY KEY,
   kind       TEXT NOT NULL DEFAULT 'wikipedia' CHECK (kind IN ('wikipedia', 'web', 'book')),
