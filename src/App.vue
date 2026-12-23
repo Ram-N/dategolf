@@ -6,12 +6,13 @@
       <!-- Also highlighted on the /dateflow/play game pages -->
       <RouterLink to="/dateflow" class="nav-link" :class="{ 'router-link-active': route.path.startsWith('/dateflow') }">DateFlow</RouterLink>
     </template>
-    <!-- Welcome popup only on the daily games; key re-mounts it when the route's game changes -->
+    <!-- Welcome popup and streak/calendar only on the daily games; key re-mounts it when the route's game changes -->
     <genwise-auth
       v-if="authGame"
       :key="authGame"
       class="auth"
       :game="authGame"
+      :stats="welcomeOn ? route.path.split('/')[1] : null"
       :welcome="welcomeOn ? '' : null"
       welcome-text="Sign in to use one GenWise account across all the games, or play as a guest."
     />
