@@ -2,6 +2,8 @@
   <div class="flex flex-col gap-6 px-4 py-4 overflow-y-auto">
     <!-- Score headline -->
     <div class="text-center py-4">
+      <!-- Perfect score: a crown drops onto the score (the calendar's golden halo marks the day later) -->
+      <div v-if="score === total" class="perfect-crown text-5xl leading-none mb-1" aria-hidden="true">👑</div>
       <div class="text-6xl font-black text-white">{{ score }}<span class="text-3xl text-zinc-400"> / {{ total }}</span></div>
       <div class="mt-2 text-zinc-400 text-sm">{{ scoreLabel }}</div>
       <div class="mt-1 text-xs text-zinc-600">{{ gameState.challengeDate }}</div>
@@ -141,3 +143,18 @@ async function copy() {
   setTimeout(() => (copyLabel.value = 'Copy Results'), 2500)
 }
 </script>
+
+<style scoped>
+.perfect-crown {
+  animation: crown-drop 0.6s ease-out;
+}
+
+@keyframes crown-drop {
+  from { transform: translateY(-24px) scale(0.6); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .perfect-crown { animation: none; }
+}
+</style>
