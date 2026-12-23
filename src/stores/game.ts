@@ -6,6 +6,7 @@ import { generateDailyChallenge } from '@/engine/challengeGenerator'
 import { quizEvents } from '@/engine/eventPool'
 import { saveSession, loadSession, recordCompletion, loadStats } from '@/services/persistence'
 import { initSearch } from '@/services/eventSearch'
+import { dategolfAnswers, saveAttempt } from '@/services/gamesApi'
 
 export const useGameStore = defineStore('game', () => {
   // ── State ──────────────────────────────────────────────────────────────────
@@ -58,6 +59,7 @@ export const useGameStore = defineStore('game', () => {
       gameState.value = saved
       // Resume mid-game directly; completed or fresh → show landing
       phase.value = saved.completed ? 'landing' : 'playing'
+      if (saved.completed) void saveAttempt('dategolf', saved.challengeDate, dategolfAnswers(saved))
     } else {
       gameState.value = createGame(challenge.value)
       phase.value = 'landing'
@@ -79,6 +81,7 @@ export const useGameStore = defineStore('game', () => {
 
     if (newState.completed) {
       playerStats.value = recordCompletion(newState)
+      void saveAttempt('dategolf', newState.challengeDate, dategolfAnswers(newState))
     }
   }
 

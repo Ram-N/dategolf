@@ -12,6 +12,7 @@ import {
   recordCompletion,
   loadStats,
 } from '@/services/datepickPersistence'
+import { datepickAnswers, saveAttempt } from '@/services/gamesApi'
 
 export const useDatePickStore = defineStore('datepick', () => {
   // ── State ──────────────────────────────────────────────────────────────────
@@ -70,6 +71,7 @@ export const useDatePickStore = defineStore('datepick', () => {
       gameState.value = saved
       if (saved.completed) {
         phase.value = 'landing'
+        void saveAttempt('datepick', saved.challengeDate, datepickAnswers(saved))
       } else if (saved.answers[saved.currentQuestion]) {
         phase.value = 'revealing'
       } else {
@@ -123,6 +125,7 @@ export const useDatePickStore = defineStore('datepick', () => {
       gameState.value.completed = true
       saveSession(gameState.value)
       stats.value = recordCompletion(gameState.value)
+      void saveAttempt('datepick', gameState.value.challengeDate, datepickAnswers(gameState.value))
       phase.value = 'complete'
     } else {
       gameState.value.currentQuestion = nextIndex
