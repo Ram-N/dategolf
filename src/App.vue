@@ -1,11 +1,11 @@
 <template>
   <nav class="game-nav">
-    <template v-if="showNav">
+    <div v-if="showNav" class="nav-links">
       <RouterLink to="/dategolf" class="nav-link">DateGolf</RouterLink>
       <RouterLink to="/datepick" class="nav-link">DatePick</RouterLink>
       <!-- Also highlighted on the /dateflow/play game pages -->
       <RouterLink to="/dateflow" class="nav-link" :class="{ 'router-link-active': route.path.startsWith('/dateflow') }">DateFlow</RouterLink>
-    </template>
+    </div>
     <!-- Welcome popup and streak/calendar only on the daily games; key re-mounts it when the route's game changes -->
     <genwise-auth
       v-if="authGame"
@@ -42,14 +42,19 @@ const welcomeOn = computed(() => route.path.startsWith('/dategolf') || route.pat
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.5rem;
   height: 40px;
   padding: 0 1rem;
   background: #09090b;
   border-bottom: 1px solid #27272a;
 }
 
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
 .nav-link {
+  white-space: nowrap;
   font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -79,5 +84,32 @@ const welcomeOn = computed(() => route.path.startsWith('/dategolf') || route.pat
 .nav-link.router-link-active {
   color: #fff;
   background: #27272a;
+}
+
+/* Phones: the sign-in button joins the row instead of floating over the links; links scroll if still too wide */
+@media (max-width: 640px) {
+  .game-nav {
+    gap: 0.5rem;
+    padding: 0 0.5rem;
+  }
+
+  .nav-links {
+    flex: 1;
+    min-width: 0;
+    gap: 0.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .nav-link {
+    padding: 0.25rem 0.5rem;
+    letter-spacing: 0.05em;
+  }
+
+  .auth {
+    position: static;
+    flex-shrink: 0;
+    margin-left: auto;
+  }
 }
 </style>
