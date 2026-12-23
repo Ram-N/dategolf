@@ -18,7 +18,7 @@
 | **DateFlow** | An interactive world timeline: pan and zoom from 3500 BCE to today, events and spans in World or regional Lanes view, and filters. | `/dateflow` | doc 08, 09 |
 | **DateFlow games** | Six daily or practice games: Which Came First?, Put Them in Order, What's Missing?, What's Happening Elsewhere?, Find the Duration, and **Cause & Effect** | `/dateflow/play` | doc 09, Phases 7 and 9 |
 
-All three are seeded by date (same date = same challenge for everyone). There's no backend: static JSON plus localStorage.
+All three are seeded by date (same date = same challenge for everyone). There's no backend: static JSON plus localStorage. Optional GenWise sign-in (2026-12-23) comes from games-api's shared `auth.js` (the bar's Sign in button, plus a welcome popup on DateGolf and DatePick); scores aren't saved to an account yet.
 
 ### What DateFlow can do
 

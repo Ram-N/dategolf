@@ -1,5 +1,5 @@
 <template>
-  <div class="flex flex-col h-screen max-w-lg mx-auto overflow-hidden bg-zinc-950 text-white">
+  <div class="flex flex-col h-[calc(100dvh-40px)] max-w-lg mx-auto overflow-hidden bg-zinc-950 text-white">
     <!-- Loading -->
     <div v-if="store.isLoading" class="flex-1 flex items-center justify-center">
       <div class="text-zinc-500 text-sm">Loading…</div>
