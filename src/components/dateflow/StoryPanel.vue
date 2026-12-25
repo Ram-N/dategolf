@@ -188,20 +188,6 @@ async function copyLink() {
   color: var(--df-text);
   min-height: 0;
 }
-@media (max-width: 640px) {
-  /* Phones: a bottom sheet over the timeline */
-  .story-panel {
-    position: fixed;
-    inset: auto 0 0 0;
-    width: auto;
-    max-height: 48vh;
-    border-right: 0;
-    border-top: 1px solid var(--df-border);
-    border-radius: 1rem 1rem 0 0;
-    box-shadow: 0 -10px 30px rgb(0 0 0 / 0.3);
-    z-index: 40;
-  }
-}
 .head {
   padding: 0.75rem 1rem;
   border-bottom: 1px solid var(--df-border-soft);
@@ -240,6 +226,7 @@ async function copyLink() {
   font-variant-numeric: tabular-nums;
 }
 .controls {
+  flex-wrap: wrap; /* a phone hasn't room for all of them on one row */
   display: flex;
   align-items: center;
   gap: 0.375rem;

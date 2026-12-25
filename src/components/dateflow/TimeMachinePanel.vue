@@ -266,19 +266,6 @@ async function copyLink() {
   color: var(--df-text);
   min-height: 0;
 }
-@media (max-width: 640px) {
-  .tm-panel {
-    position: fixed;
-    inset: auto 0 0 0;
-    width: auto;
-    max-height: 52vh;
-    border-right: 0;
-    border-top: 1px solid var(--df-border);
-    border-radius: 1rem 1rem 0 0;
-    box-shadow: 0 -10px 30px rgb(0 0 0 / 0.3);
-    z-index: 40;
-  }
-}
 .head {
   padding: 0.75rem 1rem 0.5rem;
   border-bottom: 1px solid var(--df-border-soft);

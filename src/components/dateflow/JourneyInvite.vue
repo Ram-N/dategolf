@@ -33,6 +33,8 @@ const emit = defineEmits<{ open: [id: string]; dismiss: [] }>()
 <style scoped>
 .invite {
   position: absolute;
+  max-height: calc(100% - 2rem); /* stays inside the timeline, off the menus; a long list scrolls */
+  overflow-y: auto;
   left: 1rem;
   bottom: 1rem;
   z-index: 30;

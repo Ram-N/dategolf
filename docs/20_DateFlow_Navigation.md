@@ -51,7 +51,7 @@ The toolbar grew one button at a time: about 30 controls in one wrapping row (`D
 ```
 (The Header is one row on a wide screen; it's drawn on two lines here only to fit.)
 
-**The panel slot is left of the chart** (Ram, 2026-12-24; it was on the right): people read the stop first, then look to the timeline it points to. All the panels share the slot, so it never changes sides. On phones they stay bottom sheets.
+**The panel slot is left of the chart** (Ram, 2026-12-24; it was on the right): people read the stop first, then look to the timeline it points to. All the panels share the slot, so it never changes sides. On phones the timeline and the panel share one screenful, timeline above (48 : 52), and opening a panel scrolls to them; the control bands keep their places, one swipe up. (The old bottom sheet hid the bars and labels the text was about.)
 
 **The layout's own slot** in Band 3:
 - **Timeline:** empty.
@@ -94,7 +94,7 @@ Band 1 keeps Journeys ▾, Chains ▾, Time Machine and What happened?. **Play t
 ├──────────────────────────────────┤
 │ [Timeline|Lanes|Const.]  View ▾  │ 3   View ▾ = a sheet: axes or lanes, detail, filters
 ├──────────────────────────────────┤
-│            the chart             │ 4   side panels stay bottom sheets, as today
+│            the chart             │ 4   an open panel shares one screenful with the chart
 └──────────────────────────────────┘
 ```
 🔍 opens the search box across the header.

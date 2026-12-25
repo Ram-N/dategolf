@@ -1,5 +1,5 @@
 <template>
-  <div class="dateflow flex flex-col h-[calc(100dvh-40px)]" :class="{ 'help-mode': helpOn }" :data-theme="store.theme"
+  <div class="dateflow flex flex-col h-[calc(100dvh-40px)]" :class="{ 'help-mode': helpOn, 'panel-open': openPanel }" :data-theme="store.theme"
        :data-colors="store.colorMode">
     <!-- The control bands (doc 20): no control moves when the layout or a panel changes -->
     <DateFlowHeader
@@ -58,7 +58,7 @@
     <div v-if="store.isLoading" class="flex-1 flex items-center justify-center text-sm muted">
       Loading…
     </div>
-    <div v-else class="flex-1 min-h-[320px] flex">
+    <div v-else ref="stage" class="stage flex-1 min-h-[320px] flex" :class="{ 'with-panel': openPanel }">
       <!-- One panel slot, left of the chart: read the stop, then look right to it (doc 20) -->
       <TimeMachinePanel
         v-if="store.timeMachine && store.tmWorld"
@@ -124,7 +124,7 @@
         @reroot="(id) => store.openStory(id, store.story?.direction ?? 'back')"
         @extend="store.extendStory()"
       />
-      <div class="flex-1 min-w-0 relative">
+      <div class="chart flex-1 min-w-0 relative">
       <DateFlowTimeline
         ref="timeline"
         :events="store.timelineEvents"
@@ -302,8 +302,26 @@ const eventYears = computed(() => store.filteredEvents.map((e) => e.year))
 const showInvite = computed(
   () =>
     !store.inviteDismissed && store.journeys.length > 0 && !Object.keys(store.journeyProgress).length &&
-    !store.currentJourney && !store.currentStory && !store.timeMachine && !store.tourCurrent &&
+    !openPanel.value && !store.timeMachine &&
     !store.selectedEvent && !store.selectedDuration,
+)
+
+// On a phone the chart and an open panel fill the screen together (see the styles); opening one scrolls to them
+const stage = useTemplateRef<HTMLElement>('stage')
+const openPanel = computed(() => {
+  if (store.currentJourney) return `journey:${store.currentJourney.id}`
+  if (store.currentStory) return `chain:${store.story?.rootId}`
+  if (store.tour) return `tour:${store.tour.source}:${store.tour.query}`
+  return store.timeMachine && store.tmWorld ? 'time-machine' : null
+})
+watch(
+  [openPanel, stage],
+  ([panel, el]) => {
+    if (!panel || !el || !matchMedia('(max-width: 640px)').matches) return
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
+    el.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' })
+  },
+  { flush: 'post', immediate: true },
 )
 
 // The legend's Focus, named in the view bar's "Showing:" line with the filters
@@ -493,3 +511,30 @@ onUnmounted(() => {
   window.removeEventListener('click', onHelpClick, true)
 })
 </script>
+
+<style scoped>
+/* Phones: the timeline above, the open panel below it, sharing one screenful so neither hides the other.
+   The control bands keep their places, one swipe up. */
+@media (max-width: 640px) {
+  .dateflow.panel-open {
+    height: auto;
+  }
+  .stage.with-panel {
+    flex: none;
+    flex-direction: column-reverse; /* the panel comes first in the page, as on a wide screen */
+    height: 100svh;
+  }
+  .stage.with-panel > .chart {
+    width: 100%;
+    min-height: 0;
+  }
+  .stage.with-panel > :not(.chart) {
+    width: auto;
+    height: 52%;
+    border-right: 0;
+    border-top: 1px solid var(--df-border);
+    box-shadow: 0 -6px 18px rgb(0 0 0 / 0.18);
+    z-index: 1;
+  }
+}
+</style>

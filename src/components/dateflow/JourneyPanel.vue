@@ -163,20 +163,6 @@ async function copyLink() {
   color: var(--df-text);
   min-height: 0;
 }
-@media (max-width: 640px) {
-  /* Phones: a bottom sheet over the timeline */
-  .journey-panel {
-    position: fixed;
-    inset: auto 0 0 0;
-    width: auto;
-    max-height: 48vh;
-    border-right: 0;
-    border-top: 1px solid var(--df-border);
-    border-radius: 1rem 1rem 0 0;
-    box-shadow: 0 -10px 30px rgb(0 0 0 / 0.3);
-    z-index: 40;
-  }
-}
 .head {
   padding: 0.75rem 1rem;
   border-bottom: 1px solid var(--df-border-soft);
@@ -417,5 +403,24 @@ async function copyLink() {
   margin-top: 0.75rem;
   font-size: 0.75rem;
   color: var(--df-text-2);
+}
+@media (max-width: 640px) {
+  /* A phone's panel is half a screen: keep the header short, for the stop's text */
+  .head {
+    padding: 0.5rem 1rem;
+  }
+  .head .kicker,
+  .head .sub {
+    display: none;
+  }
+  .title {
+    font-size: 1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .controls {
+    margin-top: 0.25rem;
+  }
 }
 </style>
