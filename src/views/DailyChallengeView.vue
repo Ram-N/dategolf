@@ -46,12 +46,7 @@
 
         <!-- Not yet played -->
         <template v-else>
-          <button
-            class="w-full max-w-sm py-5 rounded-2xl bg-green-500 text-white font-black text-xl hover:bg-green-400 transition-colors mb-10 shadow-lg shadow-green-900/40"
-            @click="store.startChallenge()"
-          >
-            Start Daily Challenge
-          </button>
+          <DailyPuzzleButton class="max-w-sm mb-10" @click="store.startChallenge()" />
         </template>
 
         <!-- Stats (shown for all players) -->
@@ -153,6 +148,7 @@ import { ref, onMounted } from 'vue'
 import type { Event } from '@/types'
 import { useGameStore } from '@/stores/game'
 import GameHeader from '@/components/GameHeader.vue'
+import DailyPuzzleButton from '@/components/DailyPuzzleButton.vue'
 import TargetYear from '@/components/TargetYear.vue'
 import EventFinder from '@/components/EventFinder.vue'
 import ConfirmSelection from '@/components/ConfirmSelection.vue'

@@ -42,15 +42,9 @@
               <div class="text-xs text-zinc-500 mt-0.5">Best score</div>
             </div>
           </div>
-          <button
-            class="w-full py-4 rounded-xl bg-white text-black font-bold hover:bg-zinc-200 active:scale-95 transition-all"
-            @click="store.startChallenge()"
-          >
-            Start Challenge
-          </button>
+          <DailyPuzzleButton @click="store.startChallenge()" />
         </div>
 
-        <div class="text-xs text-zinc-700">{{ todayDate }}</div>
       </div>
 
       <!-- Playing -->
@@ -110,6 +104,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 import { useDatePickStore } from '@/stores/datepick'
+import DailyPuzzleButton from '@/components/DailyPuzzleButton.vue'
 import DatePickHeader from '@/components/datepick/DatePickHeader.vue'
 import QuestionCard from '@/components/datepick/QuestionCard.vue'
 import QuestionReveal from '@/components/datepick/QuestionReveal.vue'
