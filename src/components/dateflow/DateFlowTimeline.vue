@@ -423,6 +423,7 @@ import type { Span } from '@/types/dateflow'
 import erasData from '@/data/eras.json'
 import milestoneIds from '@/data/milestones.json'
 import milestoneLabels from '@/data/milestone_labels.json'
+import { placeCallouts } from '@/engine/dateflow/callouts'
 import { formatTick, span, ticks, xToYear, yearToX, type View } from '@/engine/dateflow/timeScale'
 import { importanceThreshold, type Density } from '@/engine/dateflow/filters'
 import {
@@ -1081,14 +1082,13 @@ const dotCard = computed(() => {
 
 // ── Spotlight: the current stop, ringed and named ─────────────────────────────
 const SPOT_CHAR_W = 7.2 // rough width of one bold character of the callout, for sizing its box
-const SPOT_MAX_CHARS = 42 // "Peak of the Transatlantic Slave Trade" fits
+const SPOT_MAX_CHARS = 48 // "Pallavas Capture the Chalukya Capital Vatapi" fits
 const SPOT_TAG_H = 33 // two lines: the name, then the years
 const SPOT_GAP = 12 // between the callout and its item (room for the pointer)
 
-/**
- * A spotlight callout: the name over the years, in an outlined box with a pointer to the item. A dot's sits
- * centred over it; a bar's starts at the bar's left end, so it reads as a label for that bar.
- */
+// A spotlight callout: the name over the years, in an outlined box with a pointer to the item. A dot's sits
+// centred over it; a bar's starts at the bar's left end, so it reads as a label for that bar.
+
 // The highest a callout may sit: under the era strip, and under a journey's stop tags (the current stop's row,
 // plus the last stop's row below it when shown), so a callout never covers a stop tag
 const spotCeiling = computed(() => {
@@ -1097,39 +1097,24 @@ const spotCeiling = computed(() => {
   return ERA_SPACE + (bands.some((b) => !b.current) ? 44 : 22)
 })
 
+/** A callout's content and size; layCallouts gives it its place. */
 function spotTag(name: string, years: string, x: number, top: number, bottom: number, align: 'center' | 'start') {
   const n = name.length > SPOT_MAX_CHARS ? name.slice(0, SPOT_MAX_CHARS - 1).trimEnd() + '…' : name
-  const w = Math.max(n.length * SPOT_CHAR_W, years.length * 5.8) + 16
-  // Above the item when there's room under the era strip and a journey's stop tags, else below it
-  const above = top - SPOT_GAP - SPOT_TAG_H >= spotCeiling.value
-  const y = above ? top - SPOT_GAP - SPOT_TAG_H : bottom + SPOT_GAP
-  const tx = clamp(align === 'center' ? x - w / 2 : x, 4, Math.max(4, width.value - w - 4))
-  const px = clamp(align === 'center' ? x : x + 10, tx + 8, tx + w - 8)
-  return { x: tx, y, w, name: n, years, above, leader: { x: px, y1: above ? y + SPOT_TAG_H : bottom + 1, y2: above ? top - 1 : y } }
+  const w = Math.min(Math.max(n.length * SPOT_CHAR_W, years.length * 5.8) + 16, width.value - 8)
+  return { w, name: n, years, item: { w, x, top, bottom, align }, x: 0, y: 0, leader: { x: 0, y1: 0, y2: 0 } }
 }
 
 type SpotTag = ReturnType<typeof spotTag>
 
-/**
- * Callouts that would overlap step away from their item (up when above, down when below), in turn.
- * `later` callouts (a next stop's) are placed after `tags`, so they are the ones that move.
- */
-function unclash(tags: SpotTag[], later: SpotTag[] = [], obstacles: SpotBox[] = []) {
-  const placed: SpotTag[] = []
-  const overlaps = (t: SpotTag, b: SpotBox) => t.x < b.x + b.w + 4 && b.x < t.x + t.w + 4 && t.y < b.y + b.h + 4 && b.y < t.y + SPOT_TAG_H + 4
-  for (const t of [...[...tags].sort((a, b) => a.x - b.x), ...[...later].sort((a, b) => a.x - b.x)]) {
-    for (let tries = 0; tries < 6; tries++) {
-      // Clear of the callouts already placed, and of the highlighted bars (a callout must not hide one)
-      const hit = placed.some((p) => overlaps(t, { x: p.x, y: p.y, w: p.w, h: SPOT_TAG_H })) || obstacles.some((b) => overlaps(t, b))
-      if (!hit) break
-      const dy = (SPOT_TAG_H + 6) * (t.above ? -1 : 1)
-      if (t.above && t.y + dy < spotCeiling.value) break
-      t.y += dy
-      if (t.above) t.leader.y1 = t.y + SPOT_TAG_H
-      else t.leader.y2 = t.y
-    }
-    placed.push(t)
-  }
+/** Place callouts clear of each other, of those already placed and of the highlighted items; `tags` come first. */
+function layCallouts(tags: SpotTag[], later: SpotTag[], obstacles: SpotBox[], fixed: SpotTag[] = []) {
+  const byX = (a: SpotTag, b: SpotTag) => a.item.x - b.item.x
+  const all = [...[...tags].sort(byX), ...[...later].sort(byX)]
+  const places = placeCallouts(all.map((t) => t.item), {
+    width: width.value, top: spotCeiling.value, bottom: height.value - (props.mode === 'world' ? 0 : TICK_STRIP) - 4,
+    h: SPOT_TAG_H, gap: SPOT_GAP, obstacles, fixed: fixed.map((t) => ({ x: t.x, y: t.y, w: t.w, h: SPOT_TAG_H })),
+  })
+  all.forEach((t, i) => Object.assign(t, places[i]))
 }
 
 type SpotRole = 'current' | 'next'
@@ -1160,7 +1145,8 @@ const spotlights = computed<Spot[]>(() => {
   const barSpot = (key: string, role: SpotRole, d: Span, x: number, y: number, w: number, h: number) => {
     // Clear of the track and lane names at the left, if the bar reaches past them
     const at = x < STOP_TAG_MIN_X && x + w > STOP_TAG_MIN_X + 20 ? STOP_TAG_MIN_X : Math.max(x, 0)
-    out.push({ key, role, open: { id: d.id, kind: 'span' }, span: d, bar: { x, y, w, h },
+    // `bar:` because an event and a span can share an id: with one key, Vue leaves a stale ring behind
+    out.push({ key: `bar:${key}`, role, open: { id: d.id, kind: 'span' }, span: d, bar: { x, y, w, h },
       tag: spotTag(name(d.name, role), `${formatSpan(d, formatYear)} · ${spanLength(d)}`, at, y, y + h, 'start') })
   }
   const c = constellation.value
@@ -1204,9 +1190,9 @@ const spotlights = computed<Spot[]>(() => {
     if (o.tag && out.some((x) => x !== o && x.open.id === o.open.id && x.tag && (x.bar ? !o.bar : out.indexOf(x) < out.indexOf(o)))) delete o.tag
   }
   // The current stop's callouts are placed first, so the next stop's give way to them; none may cover a bar
-  unclash(out.filter((o) => o.role === 'current').flatMap((o) => (o.tag ? [o.tag] : [])),
-          out.filter((o) => o.role === 'next').flatMap((o) => (o.tag ? [o.tag] : [])),
-          spotObstacles(out))
+  layCallouts(out.filter((o) => o.role === 'current').flatMap((o) => (o.tag ? [o.tag] : [])),
+              out.filter((o) => o.role === 'next').flatMap((o) => (o.tag ? [o.tag] : [])),
+              spotObstacles(out))
   return out
 })
 
@@ -1251,7 +1237,7 @@ const insideMarks = computed(() => {
       marks.push({ key: `${host.key}>${id}`, role, x, y, w, h, title: `${r[2]}: inside ${d.name}`, open, tag })
     }
   }
-  unclash(spots.flatMap((o) => (o.tag ? [o.tag] : [])), marks.flatMap((m) => (m.tag ? [m.tag] : [])), spotObstacles(spots))
+  layCallouts([], marks.flatMap((m) => (m.tag ? [m.tag] : [])), spotObstacles(spots), spots.flatMap((o) => (o.tag ? [o.tag] : [])))
   return marks
 })
 
