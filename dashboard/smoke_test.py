@@ -87,6 +87,12 @@ draft.write_text(json.dumps({"origin": "test", "events": [{
 drafts.load(draft)
 problems += check("views/review.py")
 
+# Changing a draft's source through the dashboard keeps the draft.
+ok, output = actions.change_source("smoke-test-draft", "https://example.com/page", "A Test Page", False, None)
+if not ok:
+    problems.append(f"change_source failed: {output}")
+problems += check("views/review.py")
+
 # Span drafts have their own queue; approving one through the dashboard publishes it.
 span = TMP / "span.json"
 span.write_text(json.dumps({"origin": "test", "spans": [{

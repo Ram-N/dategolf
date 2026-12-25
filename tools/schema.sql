@@ -380,7 +380,7 @@ CREATE TABLE IF NOT EXISTS entity_sources (
   entity_id  TEXT NOT NULL REFERENCES entities(id) ON DELETE CASCADE,
   source_id  INTEGER NOT NULL REFERENCES sources(id) ON DELETE CASCADE,
   status     TEXT NOT NULL CHECK (status IN ('proposed', 'reviewed')),
-  origin     TEXT NOT NULL,                      -- csv | title_match | ai_drafted
+  origin     TEXT NOT NULL,                      -- csv | title_match | ai_drafted | hand_picked
   confidence TEXT CHECK (confidence IS NULL OR confidence IN ('high', 'medium', 'low')),
   note       TEXT,
   PRIMARY KEY (entity_id, source_id)

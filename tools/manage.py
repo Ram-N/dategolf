@@ -442,6 +442,14 @@ def main():
     p.add_argument("--reason", required=True)
     p.set_defaults(fn=lambda a: sources.reject(a.ids, a.reason))
 
+    p = sub.add_parser("change-source", help="Swap an event's or span's source for another link; nothing else changes")
+    p.add_argument("id")
+    p.add_argument("url")
+    p.add_argument("--title", help="Needed for a page that isn't on English Wikipedia")
+    p.add_argument("--book", action="store_true", help="The link is to a book, not a web page")
+    p.add_argument("--replace", type=int, help="Which source to swap out, when there are several (its number)")
+    p.set_defaults(fn=lambda a: sources.change(a.id, a.url, a.title, a.book, a.replace))
+
     p = sub.add_parser("load-significance", help="Load a batch's 'significance' texts as proposed (all-or-nothing)")
     p.add_argument("path")
     p.set_defaults(fn=lambda a: significance.load(a.path))

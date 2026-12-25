@@ -62,6 +62,38 @@ def selectable(df, key, columns=None, id_col="entity_id", column_config=None):
     return df.iloc[rows]
 
 
+def usable_reason(reason) -> bool:
+    """Rejecting deletes. A bare link as the reason most likely means "use this source instead"."""
+    if reason.strip().startswith(("http://", "https://")) and len(reason.split()) == 1:
+        st.warning("That's only a link. To use it as the source, close this and click **Change source…**. "
+                   "To reject anyway, add a few words saying why.")
+        return False
+    return bool(reason.strip())
+
+
+@st.dialog("Change source")
+def change_source_dialog(entity_id, name):
+    """Swap one source for another. Problems show here, so what was typed isn't lost."""
+    st.write(f"**{name}**: only the source changes. The text and links stay as they are.")
+    current = q("SELECT source_id, title, url FROM v_source_review WHERE entity_id = ?", entity_id)
+    titles = dict(zip(current["source_id"].tolist(), current["title"]))
+    replace = next(iter(titles), None)
+    if len(titles) > 1:
+        replace = st.selectbox("Replace which source?", list(titles), format_func=titles.get)
+    elif titles:
+        st.caption(f"Now: {current.iloc[0]['url'] or current.iloc[0]['title']}")
+    url = st.text_input("New link", placeholder="https://en.wikipedia.org/wiki/Article#Section", key="new_source_url")
+    title, book = None, False
+    if url.strip() and "wikipedia.org/wiki/" not in url:
+        title = st.text_input("Title (author, title, page or chapter)", key="new_source_title")
+        book = st.checkbox("This is a book", key="new_source_book")
+    if st.button("Change source", key="confirm_change_source", type="primary", disabled=not url.strip()):
+        ok, output = actions.change_source(entity_id, url, title, book, replace)
+        if ok:
+            finish("Change source", (ok, output))
+        st.error(output.strip())
+
+
 drafts = q("SELECT * FROM v_proposed_events")
 span_drafts = q("SELECT * FROM v_proposed_spans") if has_table("v_proposed_spans") \
     else q("SELECT NULL AS entity_id WHERE 0")
@@ -178,7 +210,7 @@ with t_drafts:
                 if (dispute := disputes.get(d["entity_id"])):
                     st.info(f"⚖ Disputed. Students see: {dispute}")
         ids = picked["entity_id"].tolist()
-        c1, c2, _ = bar.columns([1, 1, 4])
+        c1, c2, c3, _ = bar.columns([1, 1, 1, 3])
         if c1.button(f"Approve ({len(ids)})", key="approve_drafts", disabled=not ids, type="primary"):
             finish("Approve drafts", actions.approve_drafts(ids))
 
@@ -186,11 +218,14 @@ with t_drafts:
         def reject_dialog(ids):
             st.write(f"Delete {len(ids)} draft(s): " + ", ".join(f"`{i}`" for i in ids))
             reason = st.text_input("Reason (recorded in the log)")
-            if st.button("Reject", key="confirm_reject_drafts", type="primary", disabled=not reason.strip()):
+            if st.button("Reject", key="confirm_reject_drafts", type="primary", disabled=not usable_reason(reason)):
                 finish("Reject drafts", actions.reject_drafts(ids, reason))
 
         if c2.button(f"Reject ({len(ids)})…", key="reject_drafts", disabled=not ids):
             reject_dialog(ids)
+        if c3.button("Change source…", key="change_draft_source", disabled=len(ids) != 1,
+                     help="Tick one row. Swaps the link and keeps everything else."):
+            change_source_dialog(ids[0], picked.iloc[0]["name"])
 
 # ── Span drafts ──────────────────────────────────────────────────────────────
 with t_spans:
@@ -228,7 +263,7 @@ with t_spans:
                 if (wiki := source_links(d["entity_id"])):
                     st.markdown(wiki)
         ids = picked["entity_id"].tolist()
-        c1, c2, _ = bar.columns([1, 1, 4])
+        c1, c2, c3, _ = bar.columns([1, 1, 1, 3])
         if c1.button(f"Approve ({len(ids)})", key="approve_spans", disabled=not ids, type="primary"):
             finish("Approve spans", actions.approve_drafts(ids))
 
@@ -236,11 +271,14 @@ with t_spans:
         def reject_spans_dialog(ids):
             st.write(f"Delete {len(ids)} span draft(s), with their links: " + ", ".join(f"`{i}`" for i in ids))
             reason = st.text_input("Reason (recorded in the log)")
-            if st.button("Reject", key="confirm_reject_spans", type="primary", disabled=not reason.strip()):
+            if st.button("Reject", key="confirm_reject_spans", type="primary", disabled=not usable_reason(reason)):
                 finish("Reject span drafts", actions.reject_drafts(ids, reason))
 
         if c2.button(f"Reject ({len(ids)})…", key="reject_spans", disabled=not ids):
             reject_spans_dialog(ids)
+        if c3.button("Change source…", key="change_span_source", disabled=len(ids) != 1,
+                     help="Tick one row. Swaps the link and keeps everything else."):
+            change_source_dialog(ids[0], picked.iloc[0]["name"])
 
 # ── Country tags ─────────────────────────────────────────────────────────────
 with t_tags:
@@ -372,7 +410,7 @@ with t_sources:
                 st.markdown(f"**{d['name']}** ({d['year']}) → 📖 [{d['title']}]({d['url']})")
                 st.caption(f"`{d['entity_id']}` · {d['origin']} · confidence {d['confidence'] or '—'}")
         ids = list(dict.fromkeys(picked["entity_id"]))
-        c1, c2, c3, _ = bar.columns([1, 1, 2, 2])
+        c1, c2, c3, c4 = bar.columns([1, 1, 1, 2])
         if c1.button(f"Approve ({len(ids)})", disabled=not ids, type="primary", key="approve_sources"):
             finish("Approve sources", actions.approve_sources(ids))
 
@@ -380,12 +418,15 @@ with t_sources:
         def reject_sources_dialog(ids):
             st.write(f"Remove the proposed source from {len(ids)} entity(s). They'll show as unsourced again.")
             reason = st.text_input("Reason (recorded in the log)")
-            if st.button("Reject", key="confirm_reject_sources", type="primary", disabled=not reason.strip()):
+            if st.button("Reject", key="confirm_reject_sources", type="primary", disabled=not usable_reason(reason)):
                 finish("Reject sources", actions.reject_sources(ids, reason))
 
         if c2.button(f"Reject ({len(ids)})…", disabled=not ids, key="reject_sources"):
             reject_sources_dialog(ids)
-        if c3.button(f"Approve all exact name matches ({len(exact)})", key="approve_exact_sources", disabled=exact.empty,
+        if c3.button("Change source…", key="change_source", disabled=len(ids) != 1,
+                     help="Tick one row. Swaps the link and keeps everything else."):
+            change_source_dialog(ids[0], picked.iloc[0]["name"])
+        if c4.button(f"Approve all exact name matches ({len(exact)})", key="approve_exact_sources", disabled=exact.empty,
                      help="Is this the article about this event or span? Exact name matches are listed last: "
                           "skim them, then approve in bulk. Open a link to check."):
             finish("Approve exact name matches", actions.approve_sources([], True))

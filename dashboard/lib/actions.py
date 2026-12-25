@@ -108,6 +108,10 @@ def reject_sources(ids, reason):
     return _run(sources.reject, ids, reason, "dashboard")
 
 
+def change_source(entity_id, url, title, book, replace):
+    return _run(sources.change, entity_id, url, title, book, replace, "dashboard")
+
+
 def approve_significance(ids):
     return _run(significance.approve, ids, "dashboard")
 

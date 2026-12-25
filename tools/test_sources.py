@@ -184,6 +184,46 @@ class TestDraftSources(unittest.TestCase):
         self.assertIsNone(db().execute("SELECT 1 FROM sources WHERE url LIKE '%source-test-b'").fetchone())
 
 
+class TestChangeSource(unittest.TestCase):
+    draft = TestDraftSources.draft
+    HASTINGS = "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+
+    def test_draft_keeps_everything_but_its_source(self):
+        self.draft("change-a")
+        event = db().execute("SELECT * FROM events WHERE entity_id = 'change-a'").fetchone()
+        self.assertEqual(quiet(sources.change, "change-a", self.HASTINGS.replace("en.", "en.m.") + "#Aftermath"), 0)
+        self.assertEqual(entity_sources("change-a"), [
+            ("Battle of Hastings", self.HASTINGS + "#Aftermath", "proposed", "hand_picked")])
+        self.assertEqual(db().execute("SELECT * FROM events WHERE entity_id = 'change-a'").fetchone(), event)
+        self.assertIsNone(db().execute("SELECT 1 FROM sources WHERE url LIKE '%change-a'").fetchone())  # orphan gone
+        quiet(drafts.approve, ["change-a"], "test")
+        self.assertEqual(entity_sources("change-a")[0][2], "reviewed")
+
+    def test_bad_links_change_nothing(self):
+        self.draft("change-b")
+        before = entity_sources("change-b")
+        for url in ("", "not a link", "https://en.wikipedia.org/wiki/Mercury", "https://en.wikipedia.org/wiki/Nope",
+                    "https://example.com/no-title", before[0][1]):
+            self.assertEqual(quiet(sources.change, "change-b", url), 1, url)
+        self.assertEqual(quiet(sources.change, "no-such-id", self.HASTINGS), 1)
+        self.assertEqual(entity_sources("change-b"), before)
+
+    def test_several_sources_need_a_choice(self):
+        self.draft("change-c")
+        conn = db()
+        sources.attach(conn, "change-c", "A Book", None, "proposed", "ai_drafted", kind="book")
+        conn.commit()
+        self.assertEqual(quiet(sources.change, "change-c", self.HASTINGS), 1)
+        book = conn.execute("SELECT id FROM sources WHERE title = 'A Book'").fetchone()[0]
+        self.assertEqual(quiet(sources.change, "change-c", "https://example.com/b", "B, ch. 2", True, book), 0)
+        self.assertEqual({r[0] for r in entity_sources("change-c")}, {"Test change-c", "B, ch. 2"})
+
+    def test_published_item_counts_as_reviewed(self):
+        (a,), _ = some_event()
+        self.assertEqual(quiet(sources.change, a, "https://en.wikipedia.org/wiki/Fall_of_Rome"), 0)
+        self.assertEqual(entity_sources(a)[0][::2], ("Fall of the Western Roman Empire", "reviewed"))
+
+
 class TestMissingUrls(unittest.TestCase):
     def test_links_are_checked_and_all_or_nothing(self):
         items = TMP / "missing_items.json"

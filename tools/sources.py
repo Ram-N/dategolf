@@ -22,6 +22,7 @@ from pathlib import Path
 
 from common import DATA, connect, ensure_schema, log
 
+MOBILE_WIKI = "https://en.m.wikipedia.org/wiki/"
 API = "https://en.wikipedia.org/w/api.php"
 WIKI = "https://en.wikipedia.org/wiki/"
 # Wikipedia asks for a descriptive User-Agent with a contact; no personal data is sent.
@@ -282,6 +283,73 @@ def approve(ids, via="cli", title_matches=False):
     conn.commit()
     conn.close()
     return 0 if ok else 1
+
+
+def from_url(url, title=None, book=False):
+    """A pasted link as {kind, title, url}. An English Wikipedia page is checked (it must exist, not be a
+    disambiguation page; redirects are followed) and names itself; its #section is kept, not checked.
+    Any other page needs a title. Raises ValueError with what's wrong."""
+    url, title = (url or "").strip(), (title or "").strip()
+    if url.startswith(MOBILE_WIKI):
+        url = WIKI + url[len(MOBILE_WIKI):]
+    if not url.startswith(WIKI):
+        return parse({"kind": "book" if book else "web", "title": title, "url": url})[0]
+    asked = title_from_url(url)
+    if not asked:
+        raise ValueError("that link has no article name")
+    try:
+        answer = resolve([asked])[asked]
+    except OSError as exc:  # URLError and timeouts included
+        raise ValueError(f"couldn't reach Wikipedia to check the page ({exc}); try again") from exc
+    if "problem" in answer:
+        raise ValueError(f"{asked}: {answer['problem']}")
+    section = urllib.parse.unquote(urllib.parse.urlsplit(url).fragment) or answer["fragment"]
+    return {"kind": "wikipedia", "title": answer["title"], "url": wiki_url(answer["title"], section)}
+
+
+def change(entity_id, url, title=None, book=False, replace=None, via="cli"):
+    """Swap one of an entity's sources for another; the entity and its links are untouched.
+
+    replace: the source_id to swap out, needed only when there are several. On a draft the new source stays
+    proposed and is approved with it; on a published item it counts as reviewed, since a person picked it.
+    """
+    try:
+        new = from_url(url, title, book)
+    except ValueError as exc:
+        print(f"  ✗ {exc}")
+        return 1
+    conn = connect()
+    try:
+        entity = conn.execute("SELECT editorial_status FROM entities WHERE id = ?", (entity_id,)).fetchone()
+        if not entity:
+            print(f"  ✗ unknown id {entity_id}")
+            return 1
+        current = {i: (t, u) for i, t, u in conn.execute(
+            "SELECT o.id, o.title, o.url FROM entity_sources x JOIN sources o ON o.id = x.source_id "
+            "WHERE x.entity_id = ? ORDER BY o.id", (entity_id,))}
+        if replace is None and len(current) > 1:
+            print(f"  ✗ {entity_id} has several sources; say which to replace:")
+            for i, (t, u) in current.items():
+                print(f"      {i}: {t} {u or ''}")
+            return 1
+        if replace is not None and replace not in current:
+            print(f"  ✗ {entity_id} has no source {replace}")
+            return 1
+        if new["url"] in [u for _, u in current.values()]:
+            print(f"  ✗ {entity_id} already has {new['url']}")
+            return 1
+        old_id = replace if replace is not None else next(iter(current), None)
+        conn.execute("DELETE FROM entity_sources WHERE entity_id = ? AND source_id = ?", (entity_id, old_id))
+        attach(conn, entity_id, new["title"], new["url"], "proposed" if entity[0] == "proposed" else "reviewed",
+               "hand_picked", kind=new["kind"])
+        drop_orphans(conn)
+        old = (current[old_id][1] or current[old_id][0]) if old_id is not None else "no source"
+        log(conn, "change-source", entity_id, f"{old} → {new['url']}", via=via)
+        conn.commit()
+        print(f"  ✓ {entity_id}: {old} → {new['url']}")
+        return 0
+    finally:
+        conn.close()
 
 
 def reject(ids, reason, via="cli"):
