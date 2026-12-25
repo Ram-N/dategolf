@@ -198,4 +198,14 @@ const summary = computed(() => {
 .summary {
   color: var(--df-text-2);
 }
+@media (max-width: 640px) {
+  /* The layout switch and View ▾ share one row on a phone, down to 360px wide */
+  .row {
+    gap: 0.5rem;
+  }
+  .row > .df-seg > .df-seg-btn {
+    padding: 0 0.4375rem;
+    font-size: 0.8125rem;
+  }
+}
 </style>
