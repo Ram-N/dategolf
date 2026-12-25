@@ -136,6 +136,14 @@ Instead of a flat bar, an empire is drawn as a silhouette of its size over time:
 - Rough capacity: at a 300-year view, a 70-year life is about a quarter of the screen, so the two rows hold 6–10 lives. With ~110 people, the busiest centuries (1700–1900) would show roughly 1 in 4; ancient views would show nearly everyone.
 - Size: M (data) + S–M (display).
 
+### 6b. Outside contributions, with the Pallavas as the pilot (Ram, 2026-12-24)
+Trusted people suggest topics; Ram approves everything.
+- ✅ **Disputed marker:** the *⚖ Disputed* note on cards, journey stops and *Play through* (doc 21, `manage.py set-disputed`).
+- ✅ **Contributor form:** `docs/22_Contributing_to_DateFlow.md`.
+- ✅ **Drafts can cite books and web pages**, not only Wikipedia (doc 15, `sources.parse`).
+- ✅ **Pilot data, approved 2026-12-24:** 16 events, 16 spans, 35 links, and three journeys: *The Pallavas* (9 stops), *Tamil Bhakti* (8 stops) and the contributor's *The Pallavas and the Dating of Mamallapuram* (9 stops).
+- **Next:** the rest of the contributor's 91-entry pack, in batches of up to 20 (`data/drafts/incoming/2026-12-24_contributor_pallava_pack.json`); put the form online.
+
 ### 7. Three more curated journeys (Ram, 2026-12-01)
 Ram wants three more journeys, next to the three published ones (*The Rise and Fall of Empires*, *The History of Ideas*, *How the Modern World Emerged*). Each is made the usual way:
 1. **Gap list first:** the missing items below went on the gap list on 2026-12-01 (#164–193, all marked wanted by Ram). They are drafted through doc 15 and reviewed.
