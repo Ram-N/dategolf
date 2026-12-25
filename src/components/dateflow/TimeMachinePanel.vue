@@ -261,7 +261,7 @@ async function copyLink() {
   flex-direction: column;
   width: 400px;
   flex-shrink: 0;
-  border-left: 1px solid var(--df-border-soft);
+  border-right: 1px solid var(--df-border-soft);
   background: var(--df-surface);
   color: var(--df-text);
   min-height: 0;
@@ -272,7 +272,7 @@ async function copyLink() {
     inset: auto 0 0 0;
     width: auto;
     max-height: 52vh;
-    border-left: 0;
+    border-right: 0;
     border-top: 1px solid var(--df-border);
     border-radius: 1rem 1rem 0 0;
     box-shadow: 0 -10px 30px rgb(0 0 0 / 0.3);

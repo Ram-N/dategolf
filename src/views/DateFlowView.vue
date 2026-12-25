@@ -59,50 +59,7 @@
       Loading…
     </div>
     <div v-else class="flex-1 min-h-[320px] flex">
-      <div class="flex-1 min-w-0 relative">
-      <DateFlowTimeline
-        ref="timeline"
-        :events="store.timelineEvents"
-        :all-events="store.events"
-        :durations="store.timelineDurations"
-        :span-parents="store.subSpanParents"
-        :currents="store.currentSpans"
-        :detail="store.detailLevel"
-        :density="store.density"
-        :view="store.view"
-        :mode="store.mode"
-        :lanes="store.lanes"
-        :track-axis="store.trackAxis"
-        :hidden-tracks="store.trackSwitches"
-        :event-states="store.eventStates"
-        :state-spans="store.stateSpans"
-        :selected-id="store.selectedEvent?.id ?? (store.tourCurrent?.kind === 'event' ? store.tourCurrent.id : null)"
-        :selected-duration-id="store.selectedDuration?.id ?? (store.tourCurrent?.kind === 'span' ? store.tourCurrent.id : null)"
-        :highlight-ids="store.highlightIds"
-        :spotlight-ids="store.spotlightIds"
-        :next-ids="store.nextStopIds"
-        :marks="store.tmMarks"
-        :stop-bands="store.journeyStopBands"
-        :story="store.currentStory"
-        :focus-family="store.focusFamily"
-        :step-id="store.storyStep === null ? null : (store.currentStops[store.storyStep]?.node.id ?? null)"
-        @zoom-at="store.zoomAt"
-        @pan-by="store.panBy"
-        @select="store.select"
-        @select-duration="store.selectDuration"
-        @select-range="store.openSummary"
-        @toggle-track="store.toggleTrack"
-        @background-click="store.clearRinged()"
-        @select-stop="(id) => store.goToStep(store.currentStops.findIndex((s) => s.node.id === id), false)"
-      />
-      <JourneyInvite
-        v-if="showInvite"
-        data-help="journeys"
-        :journeys="store.journeys"
-        @open="(id) => store.openJourney(id)"
-        @dismiss="store.inviteDismissed = true"
-      />
-      </div>
+      <!-- One panel slot, left of the chart: read the stop, then look right to it (doc 20) -->
       <TimeMachinePanel
         v-if="store.timeMachine && store.tmWorld"
         data-help="time-machine"
@@ -167,6 +124,50 @@
         @reroot="(id) => store.openStory(id, store.story?.direction ?? 'back')"
         @extend="store.extendStory()"
       />
+      <div class="flex-1 min-w-0 relative">
+      <DateFlowTimeline
+        ref="timeline"
+        :events="store.timelineEvents"
+        :all-events="store.events"
+        :durations="store.timelineDurations"
+        :span-parents="store.subSpanParents"
+        :currents="store.currentSpans"
+        :detail="store.detailLevel"
+        :density="store.density"
+        :view="store.view"
+        :mode="store.mode"
+        :lanes="store.lanes"
+        :track-axis="store.trackAxis"
+        :hidden-tracks="store.trackSwitches"
+        :event-states="store.eventStates"
+        :state-spans="store.stateSpans"
+        :selected-id="store.selectedEvent?.id ?? (store.tourCurrent?.kind === 'event' ? store.tourCurrent.id : null)"
+        :selected-duration-id="store.selectedDuration?.id ?? (store.tourCurrent?.kind === 'span' ? store.tourCurrent.id : null)"
+        :highlight-ids="store.highlightIds"
+        :spotlight-ids="store.spotlightIds"
+        :next-ids="store.nextStopIds"
+        :marks="store.tmMarks"
+        :stop-bands="store.journeyStopBands"
+        :story="store.currentStory"
+        :focus-family="store.focusFamily"
+        :step-id="store.storyStep === null ? null : (store.currentStops[store.storyStep]?.node.id ?? null)"
+        @zoom-at="store.zoomAt"
+        @pan-by="store.panBy"
+        @select="store.select"
+        @select-duration="store.selectDuration"
+        @select-range="store.openSummary"
+        @toggle-track="store.toggleTrack"
+        @background-click="store.clearRinged()"
+        @select-stop="(id) => store.goToStep(store.currentStops.findIndex((s) => s.node.id === id), false)"
+      />
+      <JourneyInvite
+        v-if="showInvite"
+        data-help="journeys"
+        :journeys="store.journeys"
+        @open="(id) => store.openJourney(id)"
+        @dismiss="store.inviteDismissed = true"
+      />
+      </div>
     </div>
 
     <div v-if="store.ringedName && store.highlightIds === store.ringedIds" data-help="connections" class="focus flex items-center justify-center gap-3 px-4 py-1.5 border-t text-sm">

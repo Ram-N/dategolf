@@ -25,7 +25,7 @@ The toolbar grew one button at a time: about 30 controls in one wrapping row (`D
 | 1. Header | *What can I do?* | Search, guided paths, games, settings, help |
 | 2. Time | *When am I looking?* | Era chips, zoom, the years on screen, the History overview |
 | 3. View | *How is it drawn, and what's shown?* | Layout, that layout's own controls, detail, filters |
-| 4. Chart | | The timeline and its side panels |
+| 4. Chart | | One panel slot on the left (journey, chain, Play through or search results, Time Machine), then the timeline |
 | 5. Footer | *What do the marks mean?* | Legend (Focus), keys, hints |
 
 ## 3. Desktop (1440px and wider)
@@ -42,14 +42,16 @@ The toolbar grew one button at a time: about 30 controls in one wrapping row (`D
 │ [Timeline|Lanes|Constellation] (layout's own slot)       [Simple|Standard|Detailed] Filters ▾ │ 3
 │                                                          Only Science · without Africa · Clear│
 ├───────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                               │ Journey / Chain /              │ 4
-│                         the chart                             │ Search results /               │
-│                                                               │ Time Machine panel             │
+│ Journey / Chain /             │                                                               │ 4
+│ Search results /              │            the chart                                          │
+│ Time Machine panel            │                                                               │
 ├───────────────────────────────────────────────────────────────────────────────────────────────┤
 │ ● Politics ▲ Wars ◆ Science ✚ Exploration ★ Arts ⬢ Religion ■ Economy ▼ Society · keys · hints│ 5
 └───────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 (The Header is one row on a wide screen; it's drawn on two lines here only to fit.)
+
+**The panel slot is left of the chart** (Ram, 2026-12-24; it was on the right): people read the stop first, then look to the timeline it points to. All the panels share the slot, so it never changes sides. On phones they stay bottom sheets.
 
 **The layout's own slot** in Band 3:
 - **Timeline:** empty.
