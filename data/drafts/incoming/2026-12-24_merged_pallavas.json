@@ -1,0 +1,469 @@
+{
+  "origin": "ai_drafted:claude-opus-5-6",
+  "about": "The Pallavas of Kanchi, their monuments at Mamallapuram, and their rivalry with the Chalukyas of Badami. Merged with the contributor's list.",
+  "events": [
+    {
+      "id": "pulakeshin-ii-halts-harsha",
+      "name": "Pulakeshin II Halts Harsha at the Narmada",
+      "year": 618,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "War",
+        "Politics"
+      ],
+      "aliases": [
+        "Battle of Narmada",
+        "Battle of the Narmada",
+        "Harsha defeated by Pulakeshin",
+        "Chalukya victory over Harsha"
+      ],
+      "description": "Harsha, the most powerful king in northern India, pushes south towards the Deccan and is beaten back by the Chalukya king Pulakeshin II. The Narmada River becomes the rough boundary between the two powers, leaving Pulakeshin free to turn against his southern neighbours, the Pallavas.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Narmada",
+      "note": "Date: winter 618-619 follows the study of a Chalukya copper plate announced by the Bhandarkar Oriental Research Institute; older books give c. 612, 620, 630 or 634. Our main evidence is Chalukya (the Aihole inscription), so it's the winner's account.",
+      "significance": "The defeat checked Harsha's southward expansion and confirmed the Chalukyas as the leading power of the Deccan. For the rest of his reign the subcontinent had several strong rival kingdoms, with the Chalukyas and Pallavas competing for the south.",
+      "date_display": "c. 618–619"
+    },
+    {
+      "id": "mandagapattu-cave-temple",
+      "name": "Mahendravarman I Has the Mandagapattu Temple Cut from Rock",
+      "year": 615,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Mandagapattu Tirumurti Temple",
+        "Mandagapattu inscription",
+        "Vichitrachitta's cave temple",
+        "Pallava rock-cut cave"
+      ],
+      "description": "The Pallava king Mahendravarman I has a shrine to Brahma, Shiva and Vishnu cut into a rocky hillside in the Tamil country. His Sanskrit inscription boasts that it was made without brick, timber, metal or mortar, the usual materials of temples that have since mostly perished.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mandagapattu_Temple",
+      "note": "No exact year: only the reign (c. 600-630) is known, and 615 is its midpoint, so DateFlow-only is worth considering. The king is named by his title Vichitrachitta. Described as the oldest dated stone shrine in Tamil Nadu, but brick temples are older, so the text claims no 'first temple'.",
+      "significance": "It is among the earliest dated stone temples in the Tamil country, and its inscription is valuable evidence that perishable temples came before it. Under later Pallava kings, stone building grew from simple caves to carved monoliths and full structural temples.",
+      "date_display": "c. 600–630"
+    },
+    {
+      "id": "pallavas-capture-vatapi",
+      "name": "Pallavas Capture the Chalukya Capital Vatapi",
+      "year": 642,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "War",
+        "Politics"
+      ],
+      "aliases": [
+        "Battle of Vatapi",
+        "Sack of Badami",
+        "Narasimhavarman defeats Pulakeshin II",
+        "Vatapikonda"
+      ],
+      "description": "Avenging earlier Chalukya attacks on his father's kingdom, the Pallava king Narasimhavarman I sends an army deep into the Deccan and takes Vatapi, today's Badami. The Chalukya king Pulakeshin II, who once turned back Harsha, is thought to have died in the fighting.",
+      "difficulty": "hard",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Vatapi",
+      "note": "642 is the usual date (some say 642-643). Pulakeshin's death in the battle is presumed, not recorded outright. Tradition names Paranjothi as the general. The occupation is usually put at about 12 years.",
+      "significance": "The victory made the Pallavas the leading power of the south for a time and threw the Chalukya kingdom into years of disorder. Narasimhavarman took the title 'Conqueror of Vatapi', and the feud between the two dynasties continued for another century.",
+      "date_display": "c. 642"
+    },
+    {
+      "id": "kailasanathar-temple-built",
+      "name": "Kailasanathar Temple Built at Kanchipuram",
+      "year": 710,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Kanchi Kailasanathar",
+        "Rajasimheshvara",
+        "Rajasimha's temple at Kanchi",
+        "Kailasanatha Temple Kanchipuram"
+      ],
+      "description": "In his capital, Kanchipuram, the Pallava king Narasimhavarman II, known as Rajasimha, builds a large sandstone temple to Shiva. A tall pyramid-shaped tower rises over the shrine, and dozens of small shrines line the courtyard wall, covered with sculpture and traces of painting.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Kanchipuram",
+      "note": "c. 710 is a common estimate within Rajasimha's reign (c. 700-728; some start it c. 690). His son Mahendravarman III is credited with the front section. Don't confuse with the rock-cut Kailasa temple at Ellora.",
+      "significance": "It showed how far southern temple building had moved from rock-cut caves to large structures of cut stone. Many art historians see its influence in the Virupaksha temple that the rival Chalukyas later built at Pattadakal, and in later Tamil temples.",
+      "date_display": "c. 700–728"
+    },
+    {
+      "id": "pallava-embassy-to-tang-china",
+      "name": "Pallava Embassy Reaches Tang China",
+      "year": 720,
+      "approximate": false,
+      "region": "Global",
+      "categories": [
+        "Politics",
+        "Exploration"
+      ],
+      "aliases": [
+        "Rajasimha's embassy to China",
+        "Narasimhavarman II and Emperor Xuanzong",
+        "Pallava envoys at the Tang court"
+      ],
+      "description": "Envoys from the Pallava king Narasimhavarman II reach the court of the Tang emperor Xuanzong. According to Chinese records, he offers to use his war elephants and cavalry against the Arabs and Tibetans, and the emperor grants him an honorary title. The two realms lie thousands of kilometres apart.",
+      "difficulty": "hard",
+      "importance": 3,
+      "countries": [
+        "CN",
+        "IN/actor"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Narasimhavarman_II",
+      "note": "720 comes from Tang records (Cefu Yuangui, Old Book of Tang), seen through secondary summaries only. Region set to Global because it joins South and East Asia; change to East Asia if preferred.",
+      "significance": "It shows that southern India belonged to a wide diplomatic world stretching to China, not only to the rivalries of the peninsula. Sea routes across the Bay of Bengal carried monks, goods and ideas as well as envoys between Indian, Southeast Asian and Chinese ports."
+    },
+    {
+      "id": "shore-temple-built",
+      "name": "Shore Temple Built at Mamallapuram",
+      "year": 725,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Shore Temple Mahabalipuram",
+        "Mamallapuram sea temple",
+        "Seven Pagodas",
+        "Pallava temple by the sea"
+      ],
+      "description": "At the port of Mamallapuram, on the Bay of Bengal, the Pallavas raise a temple from blocks of granite at the edge of the sea. Unlike the site's caves and monoliths, it is built rather than carved, with shrines to Shiva on either side of a reclining Vishnu.",
+      "difficulty": "medium",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Shore_Temple",
+      "note": "Usually credited to Narasimhavarman II (Rajasimha); c. 725 is the date often quoted, but only the reign is secure. 'Seven Pagodas' was European sailors' name for the site as a whole.",
+      "significance": "One of the oldest surviving structural stone temples in southern India, it points towards the great temple towers of the Cholas. With the site's caves, rathas and reliefs, it became part of a UNESCO World Heritage Site in 1984.",
+      "date_display": "c. 700–728"
+    },
+    {
+      "id": "chalukyas-occupy-kanchi",
+      "name": "Vikramaditya II Occupies the Pallava Capital Kanchi",
+      "year": 740,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "War",
+        "Politics"
+      ],
+      "aliases": [
+        "Chalukya capture of Kanchipuram",
+        "Vikramaditya II takes Kanchi",
+        "Chalukya revenge for Vatapi"
+      ],
+      "description": "The Chalukya prince and later king Vikramaditya II defeats the young Pallava ruler Nandivarman II and enters Kanchipuram, a century after the Pallavas had taken his own dynasty's capital. An inscription he left in the Kailasanathar temple says he returned its treasures instead of looting it.",
+      "difficulty": "hard",
+      "importance": 3,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Vikramaditya_II",
+      "note": "Date uncertain: he is credited with three campaigns, some as crown prince. The Narwan plates (December 741 or 742) are the earliest record. The generosity is his own inscription's claim.",
+      "significance": "It avenged the loss of Vatapi, but neither dynasty won lasting control of the other. The long rivalry strained both, and within about twenty years the Rashtrakutas had overthrown the Chalukyas. It also brought Chalukya rulers into close contact with Pallava architecture.",
+      "date_display": "c. 730–742"
+    },
+    {
+      "id": "cholas-defeat-last-pallava",
+      "name": "Aditya I Defeats the Last Major Pallava King",
+      "year": 897,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "War",
+        "Politics"
+      ],
+      "aliases": [
+        "Death of Aparajita",
+        "Aparajitavarman defeated",
+        "Fall of the Pallavas",
+        "Chola conquest of Tondaimandalam"
+      ],
+      "description": "The Chola king Aditya I, whose family had served as lesser allies of the Pallavas, turns on his overlord Aparajita and kills him in battle. The Pallava heartland around Kanchipuram passes to the Cholas, ending a dynasty that had shaped the Tamil country for centuries.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aparajita_Varman",
+      "note": "897 is the usual date; some king lists give c. 891. Minor chiefs claimed Pallava descent later, hence 'last major'.",
+      "significance": "Control of the rich country around Kanchipuram helped turn the Cholas from a local power on the Kaveri into the leading kingdom of the Tamil region. Chola kings went on to develop the stone temple tradition the Pallavas had fostered.",
+      "date_display": "c. 897"
+    }
+  ],
+  "spans": [
+    {
+      "id": "pallava-dynasty",
+      "kind": "state",
+      "name": "Pallava Dynasty",
+      "start_year": 275,
+      "end_year": 897,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Politics",
+        "Arts"
+      ],
+      "description": "A dynasty that ruled much of the northern Tamil country and southern Andhra from Kanchipuram. Its early history is known only from scattered records; it was at its strongest from the late 6th to the 8th century.",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pallava_dynasty",
+      "note": "The start is conventional (late 3rd or early 4th century) and poorly documented. The well-dated 'imperial' line begins with Simhavishnu, c. 575. Matching state tie needed for events.",
+      "significance": "The Pallavas made Kanchipuram a major centre of learning and religion, and their caves, monoliths and temples shaped later South Indian architecture. Writing styles related to those of their inscriptions also spread to Southeast Asia, where several scripts developed from them.",
+      "date_display": "c. 275–897"
+    },
+    {
+      "id": "chalukyas-of-badami",
+      "kind": "state",
+      "name": "Chalukyas of Badami",
+      "start_year": 543,
+      "end_year": 753,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Politics",
+        "Arts"
+      ],
+      "description": "A dynasty that ruled much of the Deccan from Vatapi (modern Badami), and the Pallavas' great rivals. Overthrown by the Rashtrakutas in the mid-8th century.",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chalukya_dynasty",
+      "note": "543 is the date of Pulakeshin I's Badami rock inscription. Vatapi was in Pallava hands for about 12 years after 642. Distinct from the later Western Chalukyas of Kalyani and the Eastern Chalukyas of Vengi.",
+      "significance": "The Chalukyas united much of the Deccan for the first time in centuries and checked Harsha's advance from the north. Their temples at Badami, Aihole and Pattadakal brought together northern and southern building styles, and a related branch ruled in Vengi for centuries.",
+      "date_display": "c. 543–753"
+    },
+    {
+      "id": "reign-of-mahendravarman-i",
+      "kind": "period",
+      "name": "Reign of Mahendravarman I",
+      "start_year": 600,
+      "end_year": 630,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Politics",
+        "Arts"
+      ],
+      "description": "A Pallava king known for rock-cut temples and as the author of the Sanskrit comedy Mattavilasa Prahasana. He lost northern territory to the Chalukyas under Pulakeshin II.",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mahendravarman_I",
+      "note": "Some lists start him c. 590. A later Tamil tradition says the poet-saint Appar won him from Jainism to Shaivism; that is hagiography, so it's left out of the text.",
+      "significance": "His patronage helped make stone temples a mark of royal power in the Tamil country. His satire is one of the oldest surviving Sanskrit farces, and it gives a rare comic glimpse of the religious groups living side by side in Kanchipuram.",
+      "date_display": "c. 600–630"
+    },
+    {
+      "id": "reign-of-narasimhavarman-i",
+      "kind": "period",
+      "name": "Reign of Narasimhavarman I",
+      "start_year": 630,
+      "end_year": 668,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Politics",
+        "War"
+      ],
+      "description": "The Pallava king called Mamalla, 'great wrestler', who captured the Chalukya capital Vatapi. The town of Mamallapuram takes its name from his title.",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Narasimhavarman_I",
+      "note": "Dates conventional. The Chinese pilgrim Xuanzang is thought to have visited Kanchipuram during this reign, c. 640.",
+      "significance": "His reign marked the height of Pallava military power. Many scholars credit him with much of the carving at Mamallapuram, though this is debated. He also backed the Sri Lankan prince Manavamma, tying Pallava politics to the island's.",
+      "date_display": "c. 630–668"
+    },
+    {
+      "id": "reign-of-narasimhavarman-ii",
+      "kind": "period",
+      "name": "Reign of Narasimhavarman II (Rajasimha)",
+      "start_year": 700,
+      "end_year": 728,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Politics",
+        "Arts"
+      ],
+      "description": "A Pallava king whose largely peaceful reign is known for structural stone temples, including the Kailasanathar at Kanchipuram and, most probably, the Shore Temple.",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Narasimhavarman_II",
+      "note": "Accession is given as c. 690-700.",
+      "significance": "Under him, the Pallavas moved from carving temples out of rock to building them in cut stone, on a scale later dynasties would enlarge. His temples at Kanchipuram and Mamallapuram remain among the best-preserved early structural temples in the Tamil country.",
+      "date_display": "c. 700–728 (some start it c. 690)"
+    },
+    {
+      "id": "carving-of-mamallapuram",
+      "kind": "period",
+      "name": "Carving of the Mamallapuram Monuments",
+      "start_year": 630,
+      "end_year": 728,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "description": "The caves, monolithic rathas, open-air reliefs and Shore Temple made under the Pallavas at Mamallapuram (Mahabalipuram). Scholars disagree about which kings were responsible.",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+      "note": "DISPUTED AUTHORSHIP. The usual view spreads the work over several kings, much of it under Narasimhavarman I. R. Nagaswamy argued for Narasimhavarman II alone, from royal titles in the inscriptions; Lockwood and Siromoney rejected that; others start with Mahendravarman I. So nothing here is linked to one reign except the Shore Temple.",
+      "significance": "Caves, monoliths and a built temple survive side by side here, so the site shows southern Indian architecture being worked out in stone. Its great relief, called both Arjuna's Penance and the Descent of the Ganges, is among India's most admired sculptures.",
+      "date_display": "7th to early 8th century",
+      "disputed": "Which kings made what is disputed. Many scholars spread the work over several reigns, much of it under Narasimhavarman I. R. Nagaswamy argued that Narasimhavarman II was behind all of it, because royal titles in the inscriptions were his. Others reject that, or start with Mahendravarman I."
+    }
+  ],
+  "links": [
+    {
+      "source": "harsha-reign-begins",
+      "type": "preceded",
+      "target": "pulakeshin-ii-halts-harsha",
+      "why": "Harsha built a northern empire after his accession, then met his limit against Pulakeshin II in the Deccan.",
+      "confidence": "high"
+    },
+    {
+      "source": "pulakeshin-ii-halts-harsha",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "The victory was the most celebrated success of the Chalukya king Pulakeshin II.",
+      "confidence": "high"
+    },
+    {
+      "source": "mandagapattu-cave-temple",
+      "type": "part_of",
+      "target": "reign-of-mahendravarman-i",
+      "why": "Mahendravarman I commissioned the shrine and named himself in its inscription.",
+      "confidence": "high"
+    },
+    {
+      "source": "reign-of-mahendravarman-i",
+      "type": "part_of",
+      "target": "pallava-dynasty",
+      "why": "Mahendravarman I was one of the dynasty's leading kings.",
+      "confidence": "high"
+    },
+    {
+      "source": "reign-of-mahendravarman-i",
+      "type": "preceded",
+      "target": "reign-of-narasimhavarman-i",
+      "why": "Narasimhavarman I succeeded his father Mahendravarman I.",
+      "confidence": "high"
+    },
+    {
+      "source": "reign-of-narasimhavarman-i",
+      "type": "part_of",
+      "target": "pallava-dynasty",
+      "why": "Pallava military power reached its height under Narasimhavarman I.",
+      "confidence": "high"
+    },
+    {
+      "source": "pallavas-capture-vatapi",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-i",
+      "why": "The capture of Vatapi was Narasimhavarman I's greatest victory.",
+      "confidence": "high"
+    },
+    {
+      "source": "reign-of-narasimhavarman-ii",
+      "type": "part_of",
+      "target": "pallava-dynasty",
+      "why": "Narasimhavarman II was the dynasty's great builder of structural temples.",
+      "confidence": "high"
+    },
+    {
+      "source": "carving-of-mamallapuram",
+      "type": "part_of",
+      "target": "pallava-dynasty",
+      "why": "The monuments were made under Pallava kings, though scholars dispute which ones.",
+      "confidence": "high"
+    },
+    {
+      "source": "shore-temple-built",
+      "type": "part_of",
+      "target": "carving-of-mamallapuram",
+      "why": "The Shore Temple is the best-known built temple among the site's mostly rock-cut monuments.",
+      "confidence": "high"
+    },
+    {
+      "source": "shore-temple-built",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-ii",
+      "why": "The temple is usually credited to Narasimhavarman II.",
+      "confidence": "medium"
+    },
+    {
+      "source": "kailasanathar-temple-built",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-ii",
+      "why": "Narasimhavarman II founded the temple in his capital and recorded his titles on it.",
+      "confidence": "high"
+    },
+    {
+      "source": "chalukyas-occupy-kanchi",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "Vikramaditya II's capture of Kanchi was a high point of the later Badami Chalukyas.",
+      "confidence": "high"
+    },
+    {
+      "source": "cholas-defeat-last-pallava",
+      "type": "ended",
+      "target": "pallava-dynasty",
+      "why": "Aparajita's defeat and death ended Pallava rule, and the Cholas absorbed the Kanchipuram region.",
+      "confidence": "high"
+    },
+    {
+      "source": "cholas-defeat-last-pallava",
+      "type": "part_of",
+      "target": "chola-empire",
+      "why": "Taking the Pallava heartland was a major step in the early Cholas' expansion.",
+      "confidence": "high"
+    },
+    {
+      "source": "pallava-embassy-to-tang-china",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-ii",
+      "why": "Narasimhavarman II sent the embassy to Emperor Xuanzong's court.",
+      "confidence": "high"
+    }
+  ]
+}

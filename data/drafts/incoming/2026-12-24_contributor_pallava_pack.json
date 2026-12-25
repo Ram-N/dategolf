@@ -1,0 +1,2423 @@
+{
+ "about": "Pallava pack for DateFlow. Field names follow the live app; certainty, dispute, source, group and yearTo are extra. approximate is true for every date that is not exact.",
+ "items": [
+  {
+   "id": "pallava-dynasty",
+   "type": "span",
+   "name": "Pallava Dynasty",
+   "startYear": 275,
+   "endYear": 897,
+   "dateDisplay": "c. 275–897 CE",
+   "certainty": "approximate",
+   "dispute": "The early kings are known only from a few copper-plate grants, so the start is an estimate. The dynasty became a major power only around 600.",
+   "source": "Wikipedia, 'Pallava dynasty' (https://en.wikipedia.org/wiki/Pallava_dynasty)",
+   "significance": "Their rock-cut and stone temples laid the foundations of temple building in the Tamil country, and their script is an ancestor of the Khmer, Thai and Javanese scripts.",
+   "description": "A dynasty ruling from Kanchipuram in the northern Tamil country. From about 600 it fought the Chalukyas of the Deccan for control of the south and carved the monuments of Mamallapuram.",
+   "categories": [
+    "Politics",
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 6,
+   "kind": "state",
+   "phases": [
+    {
+     "kind": "foundation",
+     "title": "Early Pallavas",
+     "start": 275,
+     "end": 575,
+     "description": "Kings known mostly from copper-plate land grants in Prakrit and Sanskrit, many found in what is now Andhra Pradesh.",
+     "approximate": true
+    },
+    {
+     "kind": "expansion",
+     "title": "Simhavishnu and Mahendra",
+     "start": 575,
+     "end": 630,
+     "description": "Simhavishnu extends Pallava power south to the Kaveri. His son Mahendravarman I cuts the first dated stone shrines in the Tamil country, and loses northern lands to the Chalukyas.",
+     "approximate": true
+    },
+    {
+     "kind": "height",
+     "title": "Mamalla to Rajasimha",
+     "start": 630,
+     "end": 728,
+     "description": "Narasimhavarman I captures the Chalukya capital, Vatapi. Under his successors, and above all Rajasimha, work at Mamallapuram and Kanchipuram reaches its height.",
+     "approximate": true
+    },
+    {
+     "kind": "contraction",
+     "title": "Nandivarman II and after",
+     "start": 728,
+     "end": 897,
+     "description": "A succession crisis brings a boy from a side branch to the throne, and Kanchi is taken by the Chalukyas. The last king, Aparajita, falls to the Chola Aditya I.",
+     "approximate": true
+    }
+   ],
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "simhavishnu-accession",
+   "type": "event",
+   "name": "Simhavishnu Revives Pallava Power",
+   "year": 575,
+   "dateDisplay": "c. 575 CE (proposals: 555, 575)",
+   "certainty": "disputed",
+   "dispute": "Nilakanta Sastri: reigned 555–590. S. N. Sen: 575–600. T. V. Mahalingam: 575–615.",
+   "source": "Wikipedia, 'Simhavishnu' (https://en.wikipedia.org/wiki/Simhavishnu)",
+   "significance": "His conquests ended Kalabhra power in the north of the Tamil country and began the two centuries in which the Pallavas mattered most.",
+   "description": "Simhavishnu defeats the Kalabhras and carries Pallava rule from Kanchipuram south to the Kaveri. He is praised as a great conqueror in his son Mahendra's play.",
+   "categories": [
+    "Politics",
+    "War"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "reign-of-mahendravarman-i",
+   "type": "span",
+   "name": "Reign of Mahendravarman I",
+   "startYear": 600,
+   "endYear": 630,
+   "dateDisplay": "c. 600–630 CE (some say from c. 590)",
+   "certainty": "disputed",
+   "dispute": "Start of reign: c. 590 (Nagaswamy; Wikipedia article on the king) or c. 600 (Wikipedia article on the dynasty).",
+   "source": "Wikipedia, 'Mahendravarman I' (https://en.wikipedia.org/wiki/Mahendravarman_I)",
+   "significance": "He was also a playwright and a patron of music and painting, and introduced rock-cut stone temples to the Tamil country.",
+   "description": "Mahendravarman I, son of Simhavishnu, carves cave temples across the north Tamil country and writes satirical Sanskrit plays, while losing his northern provinces to the Chalukya king Pulakeshin II.",
+   "categories": [
+    "Politics",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "kind": "period",
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "mandagapattu-cave-temple",
+   "type": "event",
+   "name": "Mandagapattu Cave Temple",
+   "year": 615,
+   "dateDisplay": "c. 600–630 CE",
+   "certainty": "approximate",
+   "dispute": "No year is given in the inscription; it is dated by the king's reign.",
+   "source": "Wikipedia, 'Mandagapattu Temple' (https://en.wikipedia.org/wiki/Mandagapattu_Temple)",
+   "significance": "The king's own inscription boasts of a temple made without brick, timber, metal or mortar: the oldest dated stone shrine in Tamil Nadu.",
+   "description": "Mahendravarman I has a shrine to Brahma, Shiva and Vishnu cut into a rock at Mandagapattu. Its Sanskrit inscription calls him Vichitrachitta, the man of curious mind.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "mattavilasa-prahasana",
+   "type": "event",
+   "name": "Mattavilasa Prahasana Written",
+   "year": 620,
+   "dateDisplay": "c. 600–630 CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Mattavilasa Prahasana' (https://en.wikipedia.org/wiki/Mattavilasa_Prahasana)",
+   "significance": "A rare comedy by a reigning king, and a picture of the rival religious groups living side by side in seventh-century Kanchipuram.",
+   "description": "In Mattavilasa Prahasana ('A Farce of Drunken Sport'), a tipsy Shaiva ascetic loses his skull-bowl in Kanchipuram and accuses a Buddhist monk of stealing it. Kapalikas, Pashupatas, Buddhists and Jains are all mocked.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "battle-of-pullalur",
+   "type": "event",
+   "name": "Battle of Pullalur",
+   "year": 618,
+   "dateDisplay": "c. 618–619 CE",
+   "certainty": "approximate",
+   "dispute": "Pallava grants claim a victory for Mahendra; he kept Kanchipuram but lost his northern provinces.",
+   "source": "Wikipedia, 'Battle of Pullalur' (https://en.wikipedia.org/wiki/Battle_of_Pullalur)",
+   "significance": "The opening of a Pallava–Chalukya rivalry that lasted more than a century.",
+   "description": "The Chalukya king Pulakeshin II, fresh from conquering Vengi, marches on Kanchipuram and fights Mahendravarman I at Pullalur, close to the Pallava capital.",
+   "categories": [
+    "War"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "reign-of-narasimhavarman-i",
+   "type": "span",
+   "name": "Reign of Narasimhavarman I (Mamalla)",
+   "startYear": 630,
+   "endYear": 668,
+   "dateDisplay": "c. 630–668 CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Narasimhavarman I' (https://en.wikipedia.org/wiki/Narasimhavarman_I)",
+   "significance": "He defeated the strongest king in the Deccan, and Mamallapuram is usually said to take its name from his title Mamalla, 'great wrestler'.",
+   "description": "Narasimhavarman I avenges his father by capturing the Chalukya capital, Vatapi. Many scholars credit him with the first great phase of carving at Mamallapuram; others disagree.",
+   "categories": [
+    "Politics",
+    "War"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "kind": "period",
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "xuanzang-visits-kanchipuram",
+   "type": "event",
+   "name": "Xuanzang Visits Kanchipuram",
+   "year": 640,
+   "dateDisplay": "c. 640 CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Pallava dynasty' (https://en.wikipedia.org/wiki/Pallava_dynasty)",
+   "significance": "His report is independent evidence that Buddhism and Hinduism were both well established in the Pallava capital.",
+   "description": "The Chinese pilgrim Xuanzang reaches the Pallava capital in the reign of Narasimhavarman I and reports about 100 Buddhist monasteries and 80 Hindu temples.",
+   "categories": [
+    "Religion",
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "pallavas-capture-vatapi",
+   "type": "event",
+   "name": "Pallavas Capture Vatapi",
+   "year": 642,
+   "dateDisplay": "c. 642 CE",
+   "certainty": "approximate",
+   "dispute": "Pulakeshin II was probably killed in the fighting, but this is not certain; the year is given as 642 or 643.",
+   "source": "Wikipedia, 'Battle of Vatapi' (https://en.wikipedia.org/wiki/Battle_of_Vatapi)",
+   "significance": "The Pallavas held the Chalukya capital for about thirteen years and became the leading power in the south.",
+   "description": "Narasimhavarman I and his general Paranjoti defeat Pulakeshin II and take Vatapi (modern Badami). The Pallava king adds 'conqueror of Vatapi' to his titles.",
+   "categories": [
+    "War",
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "battle-of-peruvalanallur",
+   "type": "event",
+   "name": "Paramesvaravarman I Defeats the Chalukyas",
+   "year": 674,
+   "dateDisplay": "c. 674 CE",
+   "certainty": "approximate",
+   "dispute": "Both sides claimed successes in this war: Chalukya plates record the defeat of the Pallavas and the taking of Kanchi shortly before.",
+   "source": "Wikipedia, 'Paramesvaravarman I' (https://en.wikipedia.org/wiki/Paramesvaravarman_I)",
+   "significance": "It restored Pallava strength and gave his son Rajasimha a largely peaceful reign for building.",
+   "description": "After losing Kanchipuram to Vikramaditya I, the Pallava king Paramesvaravarman I beats the Chalukyas and their allies at Peruvalanallur, near Tiruchirappalli.",
+   "categories": [
+    "War"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "reign-of-rajasimha",
+   "type": "span",
+   "name": "Reign of Narasimhavarman II (Rajasimha)",
+   "startYear": 695,
+   "endYear": 728,
+   "dateDisplay": "c. 695–728 CE (start also given as 690 or 700)",
+   "certainty": "disputed",
+   "dispute": "Start of reign: 690 (Nagaswamy), 695 (Wikipedia article on the king) or 700 (Wikipedia article on the Shore Temple).",
+   "source": "Wikipedia, 'Narasimhavarman II' (https://en.wikipedia.org/wiki/Narasimhavarman_II)",
+   "significance": "The great Pallava temple builder. He moved Tamil building from carving into rock to raising temples from cut stone.",
+   "description": "Rajasimha's long peace produces the Shore Temple at Mamallapuram and the Kailasanatha temple at Kanchipuram. He called himself 'ocean of the arts'. One school of scholars gives him all of Mamallapuram.",
+   "categories": [
+    "Politics",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "kind": "period",
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "kailasanatha-temple-kanchipuram",
+   "type": "event",
+   "name": "Kailasanatha Temple, Kanchipuram",
+   "year": 700,
+   "dateDisplay": "c. 700 CE",
+   "certainty": "approximate",
+   "dispute": "Additions were made by his son Mahendravarman III.",
+   "source": "Wikipedia, 'Kailasanathar Temple, Kanchipuram' (https://en.wikipedia.org/wiki/Kailasanathar_Temple%2C_Kanchipuram)",
+   "significance": "One of the first large temples in the Tamil country built of cut stone, and probably a model for later ones, including Virupaksha at Pattadakal.",
+   "description": "Rajasimha builds a sandstone temple to Shiva at Kanchipuram, on a granite base, ringed by small shrines. A Chalukya conqueror later left an inscription of respect on one of its pillars.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "pallava-embassy-to-tang",
+   "type": "event",
+   "name": "Pallava Embassy to Tang China",
+   "year": 720,
+   "dateDisplay": "c. 720 CE",
+   "certainty": "approximate",
+   "dispute": "Nilakanta Sastri held that the monk Vajrabodhi led it.",
+   "source": "Wikipedia, 'Narasimhavarman II' (https://en.wikipedia.org/wiki/Narasimhavarman_II)",
+   "significance": "It shows the Pallava kingdom as part of a Buddhist and trading world that ran from Kanchipuram to the Chinese capital.",
+   "description": "Rajasimha sends envoys to the Tang court. Emperor Xuanzong names his army 'the army which cherished virtue' and grants him the title General of South China.",
+   "categories": [
+    "Politics",
+    "Economy"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "nandivarman-ii-crowned",
+   "type": "event",
+   "name": "Accession of Nandivarman II",
+   "year": 731,
+   "dateDisplay": "c. 731 CE",
+   "certainty": "disputed",
+   "dispute": "The reign is usually given as 731–796; some date its start to 718. Where he came from is also disputed: his temple's inscriptions are read as naming Kambuja (Cambodia), while others suggest Champa (Vietnam). The accession date is supported by a gift at Mamallapuram dated to his 65th year, 795.",
+   "source": "Wikipedia, 'Nandivarman II' (https://en.wikipedia.org/wiki/Nandivarman_II)",
+   "significance": "The Pallava line continued through a boy from a distant branch, possibly brought from Southeast Asia.",
+   "description": "When Paramesvaravarman II dies without an heir, a twelve-year-old from a side branch of the family accepts the throne at Kanchipuram and goes on to rule for about 65 years.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "vaikuntha-perumal-temple",
+   "type": "event",
+   "name": "Vaikuntha Perumal Temple, Kanchipuram",
+   "year": 770,
+   "dateDisplay": "8th century CE",
+   "certainty": "approximate",
+   "dispute": "Placed in the reign of Nandivarman II (c. 731–796); the exact year is not known.",
+   "source": "Wikipedia, 'Nandivarman II' (https://en.wikipedia.org/wiki/Nandivarman_II)",
+   "significance": "Its carved panels tell the history of the Pallava dynasty in stone, a rare thing in India.",
+   "description": "Nandivarman II builds a temple to Vishnu at Kanchipuram. Its cloister carries inscribed relief panels, among them the story of how he came to be king.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "fall-of-the-pallavas",
+   "type": "event",
+   "name": "Aditya I Ends Pallava Rule",
+   "year": 897,
+   "dateDisplay": "c. 897 CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Aparajita Varman' (https://en.wikipedia.org/wiki/Aparajita_Varman)",
+   "significance": "It cleared the way for the Chola Empire, which inherited Pallava land, temple building and hymn singing.",
+   "description": "The Chola king Aditya I defeats and kills Aparajita, the last known Pallava king, and takes over the country around Kanchipuram.",
+   "categories": [
+    "War",
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Pallavas",
+   "approximate": true
+  },
+  {
+   "id": "carving-of-mamallapuram",
+   "type": "span",
+   "name": "Carving of Mamallapuram",
+   "startYear": 630,
+   "endYear": 728,
+   "dateDisplay": "c. 630–728 CE",
+   "certainty": "disputed",
+   "dispute": "Who made it? Majority view: several kings, from Narasimhavarman I (from 630) to Rajasimha (to 728). Marilyn Hirsh (1987): begun c. 600 under Mahendravarman I. R. Nagaswamy (1962): all of it by Rajasimha, c. 690–728, because his titles are in the inscriptions and no inscription there mentions the victory at Vatapi.",
+   "source": "Wikipedia, 'Group of Monuments at Mahabalipuram' (https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram)",
+   "significance": "One small port holds experiments in every kind of Indian stone temple: caves, temples carved from single boulders, open-air reliefs and built temples.",
+   "description": "Pallava craftsmen turn the granite outcrops of a busy port into cave temples, monolithic 'rathas', giant reliefs and, last, temples built of cut stone. Several were never finished.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 6,
+   "kind": "period",
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "pancha-rathas",
+   "type": "event",
+   "name": "The Five Rathas",
+   "year": 650,
+   "dateDisplay": "c. 630–668 CE, or c. 690–728 CE",
+   "certainty": "disputed",
+   "dispute": "Traditional view: Narasimhavarman I, with work stopping at his death in 668. Nagaswamy: Rajasimha, whose titles match those on the Dharmaraja Ratha.",
+   "source": "Wikipedia, 'Pancha Rathas' (https://en.wikipedia.org/wiki/Pancha_Rathas)",
+   "significance": "Each has a different plan and roof. Together they preserve building types whose wooden and brick originals are lost.",
+   "description": "Five free-standing temples are carved from the top down out of solid granite. They are named after the Pandava heroes and Draupadi, though they have no known link to the Mahabharata. None was completely finished.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "descent-of-the-ganges-relief",
+   "type": "event",
+   "name": "The Great Relief: Arjuna's Penance or Descent of the Ganges",
+   "year": 655,
+   "dateDisplay": "mid-7th century CE, or c. 690–728 CE",
+   "certainty": "disputed",
+   "dispute": "Two disputes. Date: mid-7th century (Michael Rabe, and those who credit Narasimhavarman I) or Rajasimha's reign (Nagaswamy). Subject: Arjuna's penance to win Shiva's weapon, or Bhagiratha's penance to bring down the Ganges.",
+   "source": "Wikipedia, 'Descent of the Ganges (Mahabalipuram)' (https://en.wikipedia.org/wiki/Descent_of_the_Ganges_%28Mahabalipuram%29); date per Rabe: review of his book The Great Penance at Mamallapuram (https://www.caareviews.org/reviews/465)",
+   "significance": "One of the largest open-air rock reliefs in the world, and still argued about after more than a century of study.",
+   "description": "The relief covers two boulders, about 29 by 13 metres, with figures of gods, sages and animals. A natural cleft between them is carved with nagas and represents a river.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "adivaraha-cave-royal-portraits",
+   "type": "event",
+   "name": "Royal Portraits in the Adivaraha Cave",
+   "year": 690,
+   "dateDisplay": "7th to early 8th century CE",
+   "certainty": "disputed",
+   "dispute": "The labels read Simhavishnu and Mahendra. Earlier scholars took the standing king to be Mahendravarman I. Nagaswamy says they are Rajasimha (one of whose titles was Narasimha-Vishnu) and his son Mahendra III, and that Rajasimha had the cave cut.",
+   "source": "R. Nagaswamy, Mamallapuram (Oxford University Press), ch. 'Cave Temples' (https://tamilartsacademy.com/books/Mahabalipuram/index.html)",
+   "significance": "Labelled portraits of early Indian kings are very rare, and these are at the centre of the argument about who built Mamallapuram.",
+   "description": "Two reliefs in a cave temple to Vishnu as the boar show Pallava kings with their queens, each with a name label above. The temple is still in worship.",
+   "categories": [
+    "Arts",
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "punjeri-sculptors-names",
+   "type": "event",
+   "name": "Punjeri Rock Inscriptions",
+   "year": 700,
+   "dateDisplay": "c. 700 CE",
+   "certainty": "approximate",
+   "dispute": "Dated by the style of the letters. That these are the sculptors of Mamallapuram is a strong inference; the labels give only names.",
+   "source": "R. Nagaswamy, Mamallapuram (Oxford University Press), ch. 'Artists and Their Materials' (https://tamilartsacademy.com/books/Mahabalipuram/index.html)",
+   "significance": "Evidence for individual craftsmen at Pallava sites is rare; most inscriptions name only the king.",
+   "description": "On a boulder at Punjeri, just west of Mamallapuram, seven names are cut in Tamil and Grantha letters. They include Kevada Perunthachan ('great master carver'), Kollan Seman (a smith) and Gunamallan.",
+   "categories": [
+    "Arts",
+    "Social"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "shore-temple",
+   "type": "event",
+   "name": "Shore Temple, Mamallapuram",
+   "year": 715,
+   "dateDisplay": "c. 700–728 CE",
+   "certainty": "approximate",
+   "dispute": "Built by Rajasimha: the one attribution at Mamallapuram that nearly everyone shares. Wikipedia gives c. 725; the inscriptions name the king and no year.",
+   "source": "Wikipedia, 'Shore Temple' (https://en.wikipedia.org/wiki/Shore_Temple)",
+   "significance": "Among the oldest temples in South India built of cut stone rather than carved from rock, and a landmark for sailors.",
+   "description": "Rajasimha builds shrines to Shiva at the edge of the sea, around an older carving of Vishnu lying in sleep.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "dandin-visits-mamallapuram",
+   "type": "event",
+   "name": "Dandin's Account of Mamallapuram",
+   "year": 710,
+   "dateDisplay": "c. 700 CE",
+   "certainty": "disputed",
+   "dispute": "Dandin is placed in the 7th–8th century. The king is not named in the story; Nagaswamy thinks he was Rajasimha. The scene opens a work of fiction, and using it for dating is contested.",
+   "source": "R. Nagaswamy, Mamallapuram (Oxford University Press), ch. 'Mamallapuram Through the Centuries' (https://tamilartsacademy.com/books/Mahabalipuram/index.html)",
+   "significance": "Perhaps the earliest record of restoring a work of art in India, with the artist named.",
+   "description": "In the opening of the Sanskrit romance Avantisundari Katha, the sculptor Lalitalaya invites Dandin to Mamallapuram to see the broken arm of the sleeping Vishnu, mended so well that no joint shows.",
+   "categories": [
+    "Arts",
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "kandan-gift-adivaraha",
+   "type": "event",
+   "name": "Kandan's Land Grant at Mamallapuram",
+   "year": 795,
+   "dateDisplay": "c. 795 CE (65th year of Nandivarman II)",
+   "certainty": "approximate",
+   "dispute": "The inscription gives the regnal year; 795 assumes the reign began c. 731.",
+   "source": "R. Nagaswamy, Mamallapuram (Oxford University Press), ch. 'Mamallapuram Through the Centuries' (https://tamilartsacademy.com/books/Mahabalipuram/index.html)",
+   "significance": "It shows an active port with rich merchants, and helps fix the dates of the reign.",
+   "description": "Kandan, a merchant of Mamallapuram, gives land to the Adivaraha temple. The inscription is dated in the king's 65th year.",
+   "categories": [
+    "Economy",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 2,
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "rajaraja-endows-shore-temple",
+   "type": "event",
+   "name": "Rajaraja Chola Endows the Shore Temple",
+   "year": 1000,
+   "dateDisplay": "c. 985–1014 CE",
+   "certainty": "approximate",
+   "dispute": "Dated by the reign.",
+   "source": "R. Nagaswamy, Mamallapuram (Oxford University Press), ch. 'Mamallapuram Through the Centuries' (https://tamilartsacademy.com/books/Mahabalipuram/index.html)",
+   "significance": "The Cholas honoured the monuments of the dynasty they replaced.",
+   "description": "Inscriptions of Rajaraja I at the Shore Temple name its towers after Rajasimha and provide two flower gardens for daily worship. The town is renamed Jananathapuram after one of his own titles.",
+   "categories": [
+    "Politics",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Mamallapuram",
+   "approximate": true
+  },
+  {
+   "id": "chambers-seven-pagodas",
+   "type": "event",
+   "name": "Chambers Publishes the 'Seven Pagodas'",
+   "year": 1788,
+   "dateDisplay": "1788 CE",
+   "certainty": "exact",
+   "dispute": "",
+   "source": "Wikipedia, 'Group of Monuments at Mahabalipuram' (https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram)",
+   "significance": "It brought Mamallapuram to European scholars and began two centuries of argument over who made it. Early visitors guessed Chinese, Siamese or Buddhist builders.",
+   "description": "William Chambers's account of the 'Seven Pagodas', the sailors' name for Mamallapuram, appears in the first volume of Asiatic Researches in Calcutta.",
+   "categories": [
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Mamallapuram",
+   "approximate": false
+  },
+  {
+   "id": "mamallapuram-sculpture-college",
+   "type": "event",
+   "name": "Sculpture College Opens at Mamallapuram",
+   "year": 1957,
+   "dateDisplay": "1957 CE",
+   "certainty": "exact",
+   "dispute": "",
+   "source": "Wikipedia, 'Mahabalipuram' (https://en.wikipedia.org/wiki/Mahabalipuram)",
+   "significance": "The town remains a centre of stone carving.",
+   "description": "A government college of architecture and sculpture is set up at Mamallapuram to train carvers. The sculptor and temple architect V. Ganapati Sthapati later headed it.",
+   "categories": [
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 2,
+   "group": "Mamallapuram",
+   "approximate": false
+  },
+  {
+   "id": "nagaswamy-new-light",
+   "type": "event",
+   "name": "Nagaswamy's 'New Light on Mamallapuram'",
+   "year": 1962,
+   "dateDisplay": "6 February 1962",
+   "certainty": "exact",
+   "dispute": "His view, that Rajasimha made everything there, remains a minority one.",
+   "source": "R. Nagaswamy, Mamallapuram (Oxford University Press), ch. 'New Light on Mamallapuram, the 1962 paper reprinted in the book' (https://tamilartsacademy.com/books/Mahabalipuram/index.html)",
+   "significance": "It reopened the question of authorship, which is still debated.",
+   "description": "R. Nagaswamy tells the Archaeological Society of South India that a single king, Rajasimha, made all the monuments. He argues from royal titles and from what the inscriptions leave out.",
+   "categories": [
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Mamallapuram",
+   "approximate": false
+  },
+  {
+   "id": "mamallapuram-unesco",
+   "type": "event",
+   "name": "Mamallapuram Becomes a World Heritage Site",
+   "year": 1984,
+   "dateDisplay": "1984 CE",
+   "certainty": "exact",
+   "dispute": "",
+   "source": "Wikipedia, 'Group of Monuments at Mahabalipuram' (https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram)",
+   "significance": "It gave the site international recognition and protection.",
+   "description": "UNESCO adds the Group of Monuments at Mahabalipuram to the World Heritage List.",
+   "categories": [
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Mamallapuram",
+   "approximate": false
+  },
+  {
+   "id": "tsunami-uncovers-mamallapuram",
+   "type": "event",
+   "name": "2004 Tsunami Exposes Remains at Mamallapuram",
+   "year": 2004,
+   "dateDisplay": "26 December 2004",
+   "certainty": "exact",
+   "dispute": "Whether structures seen on the seabed are the 'lost pagodas' of legend is not settled.",
+   "source": "Wikipedia, 'Group of Monuments at Mahabalipuram' (https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram)",
+   "significance": "The finds led to new excavation on the shore and underwater surveys offshore.",
+   "description": "The Indian Ocean tsunami shifts the sand along the shore, exposing a carved elephant head, a flying horse and a lion, and inscriptions and structures near Saluvankuppam.",
+   "categories": [
+    "Disasters",
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Mamallapuram",
+   "approximate": false
+  },
+  {
+   "id": "tamil-bhakti-movement",
+   "type": "span",
+   "name": "Tamil Bhakti Movement",
+   "startYear": 550,
+   "endYear": 900,
+   "dateDisplay": "c. 6th–9th centuries CE",
+   "certainty": "disputed",
+   "dispute": "Start is given as the 6th or 7th century. For the Shaiva trio alone, Peterson and Prentiss say 6th–8th century and Champakalakshmi 7th–9th.",
+   "source": "Wikipedia, 'Bhakti movement' (https://en.wikipedia.org/wiki/Bhakti_movement)",
+   "significance": "It made devotion in the regional language, open to many castes, a central form of Hinduism. Similar movements later spread across India.",
+   "description": "Poet-saints travel from temple to temple in the Tamil country singing to Shiva (the Nayanars) and Vishnu (the Alvars), in Tamil rather than Sanskrit. They compete with Jains and Buddhists for followers and for royal support.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 7,
+   "kind": "period",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "karaikkal-ammaiyar",
+   "type": "span",
+   "name": "Karaikkal Ammaiyar",
+   "startYear": 400,
+   "endYear": 600,
+   "dateDisplay": "probably 5th or 6th century CE",
+   "certainty": "disputed",
+   "dispute": "Wikipedia says probably 5th century; others prefer the 6th. Her life dates are unknown, so the bar covers both centuries.",
+   "source": "Wikipedia, 'Karaikkal Ammaiyar' (https://en.wikipedia.org/wiki/Karaikkal_Ammaiyar)",
+   "significance": "One of the earliest poets of Tamil bhakti, and one of three women among the 63 Nayanars.",
+   "description": "Punitavati, a merchant's wife from the port of Karaikkal, becomes a devotee of Shiva and asks to lose her beauty. She is shown as a gaunt figure keeping time as Shiva dances.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "kind": "period",
+   "person": true,
+   "role": "Shaiva poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "appar",
+   "type": "span",
+   "name": "Appar (Tirunavukkarasar)",
+   "startYear": 570,
+   "endYear": 650,
+   "dateDisplay": "c. 570–650 CE",
+   "certainty": "disputed",
+   "dispute": "Some scholars place his birth in the early 7th century. The story that he converted King Mahendravarman I from Jainism is told in full only in a 12th-century text.",
+   "source": "Wikipedia, 'Appar' (https://en.wikipedia.org/wiki/Appar)",
+   "significance": "More than 300 of his hymns survive and are still sung in Tamil temples.",
+   "description": "A poet-saint who, by his own tradition, headed a Jain monastery before returning to Shiva. He walks from temple to temple clearing weeds with a hoe, the tool he is always shown holding.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "kind": "period",
+   "person": true,
+   "role": "Shaiva poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "sambandar",
+   "type": "span",
+   "name": "Sambandar",
+   "startYear": 600,
+   "endYear": 700,
+   "dateDisplay": "7th century CE",
+   "certainty": "disputed",
+   "dispute": "Tradition says he died at sixteen, as a younger contemporary of Appar. No secure years are known, so the bar covers the whole century, not his life.",
+   "source": "Wikipedia, 'Sambandar' (https://en.wikipedia.org/wiki/Sambandar)",
+   "significance": "His hymns open the Tamil Shaiva canon, the Tirumurai.",
+   "description": "A child poet from Sirkazhi who, tradition says, began singing at three. 383 or 384 of his hymns survive. Legend also credits him with winning a Pandya king from Jainism.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "kind": "period",
+   "person": true,
+   "role": "Shaiva poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "sundarar",
+   "type": "span",
+   "name": "Sundarar",
+   "startYear": 690,
+   "endYear": 730,
+   "dateDisplay": "late 7th century to c. 730 CE",
+   "certainty": "disputed",
+   "dispute": "Zvelebil puts his death c. 730. Champakalakshmi's range for the three Tevaram poets runs into the 9th century.",
+   "source": "Wikipedia, 'Sundarar' (https://en.wikipedia.org/wiki/Sundarar)",
+   "significance": "His list of saints became the basis of the canon of 63 Nayanars.",
+   "description": "The third poet of the Tevaram, known for addressing Shiva as a friend. His song naming the saints is the earliest list of the Nayanars.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "kind": "period",
+   "person": true,
+   "role": "Shaiva poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "manikkavacakar",
+   "type": "span",
+   "name": "Manikkavacakar",
+   "startYear": 830,
+   "endYear": 880,
+   "dateDisplay": "usually 9th century CE",
+   "certainty": "disputed",
+   "dispute": "Often placed in the 9th century (Wikipedia, 'Nayanars'); others argue for the 3rd or the 6th century, depending on which Pandya king he served.",
+   "source": "Wikipedia, 'Manikkavacakar' (https://en.wikipedia.org/wiki/Manikkavacakar)",
+   "significance": "His Tiruvacakam is among the best-loved books of Tamil devotion.",
+   "description": "A minister of a Pandya king who left office for a religious life and composed the Tiruvacakam and Tirukkovaiyar.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "kind": "period",
+   "person": true,
+   "role": "Shaiva poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "first-three-alvars",
+   "type": "event",
+   "name": "The First Three Alvars",
+   "year": 650,
+   "dateDisplay": "7th century CE",
+   "certainty": "disputed",
+   "dispute": "Lochtefeld: 7th century. Tradition puts them thousands of years earlier.",
+   "source": "Wikipedia, 'Alvars' (https://en.wikipedia.org/wiki/Alvars)",
+   "significance": "The start of the Vaishnava side of Tamil bhakti. One of them, Bhutam, is linked by tradition to Mamallapuram.",
+   "description": "Poygai, Bhutam and Pey sing the first surviving Alvar hymns to Vishnu. Legend has them meeting in a dark, cramped porch during a storm and feeling a fourth, divine, presence.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "tirumangai-alvar",
+   "type": "span",
+   "name": "Tirumangai Alvar",
+   "startYear": 730,
+   "endYear": 800,
+   "dateDisplay": "8th century CE",
+   "certainty": "disputed",
+   "dispute": "Usually made a contemporary of Nandivarman II (c. 731–796); Lochtefeld says 9th century.",
+   "source": "Wikipedia, 'Thirumangai Alvar' (https://en.wikipedia.org/wiki/Thirumangai_Alvar)",
+   "significance": "His hymns are contemporary or near-contemporary evidence for Mamallapuram, which he calls Kadalmallai, as an active port.",
+   "description": "A chieftain said to have turned highway robber to pay for temple building. His hymns to Vishnu mention Pallava kings and the temple at Mamallapuram.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "kind": "period",
+   "person": true,
+   "role": "Vaishnava poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "andal",
+   "type": "span",
+   "name": "Andal",
+   "startYear": 750,
+   "endYear": 800,
+   "dateDisplay": "8th century CE (7th to 9th proposed)",
+   "certainty": "disputed",
+   "dispute": "Most often 8th century; the 7th and 9th are also proposed. Her foster-father Periyalvar is placed in the 9th by some, which would move her too. Tradition: 3005 BCE.",
+   "source": "Wikipedia, 'Andal' (https://en.wikipedia.org/wiki/Andal)",
+   "significance": "The only woman among the twelve Alvars. Her Tiruppavai is still sung each morning in the month of Margazhi.",
+   "description": "A poet of Srivilliputhur whose two works, the Tiruppavai and the Nachiyar Tirumoli, express devotion to Vishnu as the love of a bride.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "kind": "period",
+   "person": true,
+   "role": "Vaishnava poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "periyalvar",
+   "type": "span",
+   "name": "Periyalvar",
+   "startYear": 800,
+   "endYear": 850,
+   "dateDisplay": "8th or 9th century CE",
+   "certainty": "disputed",
+   "dispute": "First half of the 9th century if the Pandya king he mentions is the one some scholars identify. Many place him in the 8th.",
+   "source": "Wikipedia, 'Periyalvar' (https://en.wikipedia.org/wiki/Periyalvar)",
+   "significance": "His poems addressing Krishna as a child shaped a lasting form of Tamil devotional verse.",
+   "description": "A temple gardener at Srivilliputhur, and Andal's foster-father, who sings of the baby Krishna in a mother's voice.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 2,
+   "kind": "period",
+   "person": true,
+   "role": "Vaishnava poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "nammalvar",
+   "type": "span",
+   "name": "Nammalvar",
+   "startYear": 780,
+   "endYear": 830,
+   "dateDisplay": "8th to 10th century CE",
+   "certainty": "disputed",
+   "dispute": "Wikipedia: 8th century. Lochtefeld: 10th century.",
+   "source": "Wikipedia, 'Nammalvar' (https://en.wikipedia.org/wiki/Nammalvar)",
+   "significance": "Vaishnavas call his Tiruvaymoli the 'Tamil Veda', placing Tamil beside Sanskrit as a sacred language.",
+   "description": "Regarded as the greatest of the Alvars. Tradition says he sat silent under a tamarind tree until a question from Madhurakavi made him speak.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "kind": "period",
+   "person": true,
+   "role": "Vaishnava poet-saint",
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "nathamuni-collects-alvar-hymns",
+   "type": "event",
+   "name": "Nathamuni Collects the Alvars' Hymns",
+   "year": 930,
+   "dateDisplay": "10th century CE",
+   "certainty": "approximate",
+   "dispute": "Nathamuni's dates vary: 823–951 (his article) or 824–924 (the article on the Alvars).",
+   "source": "Wikipedia, 'Naalayira Divya Prabandham' (https://en.wikipedia.org/wiki/Naalayira_Divya_Prabandham)",
+   "significance": "Without this collection most of the Alvars' poetry would probably be lost.",
+   "description": "The theologian Nathamuni gathers about 4,000 verses by the twelve Alvars into the Naalayira Divya Prabandham and has them set to music for temple singing.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "tevaram-compiled",
+   "type": "event",
+   "name": "The Tevaram Is Compiled",
+   "year": 1010,
+   "dateDisplay": "c. 1000 CE (reign of Rajaraja I)",
+   "certainty": "approximate",
+   "dispute": "Nambi is placed in the 10th or 11th century.",
+   "source": "Wikipedia, 'Tevaram' (https://en.wikipedia.org/wiki/Tevaram)",
+   "significance": "It turned songs of wandering poets into the official scripture and music of the Chola temples.",
+   "description": "Nambiyandar Nambi arranges the hymns of Appar, Sambandar and Sundarar. The story says Rajaraja I had the forgotten palm leaves rescued from a room at Chidambaram.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "periya-puranam",
+   "type": "event",
+   "name": "Sekkizhar Writes the Periya Puranam",
+   "year": 1140,
+   "dateDisplay": "12th century CE",
+   "certainty": "approximate",
+   "dispute": "Wikipedia's article on Sambandar says 11th century; its article on Sekkizhar says 12th.",
+   "source": "Wikipedia, 'Sekkizhar' (https://en.wikipedia.org/wiki/Sekkizhar)",
+   "significance": "It is the main source for the lives of the Nayanars, but was written some 500 years after many of them, which is one reason their dates are uncertain.",
+   "description": "A Chola official tells the lives of the 63 Shaiva saints in Tamil verse.",
+   "categories": [
+    "Religion",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "adi-shankara",
+   "type": "event",
+   "name": "Adi Shankara Teaches Advaita",
+   "year": 750,
+   "dateDisplay": "8th century CE",
+   "certainty": "disputed",
+   "dispute": "Reliable facts about his life are scant. Scholars mostly say the 8th century; some traditions put him much earlier.",
+   "source": "Wikipedia, 'Adi Shankara' (https://en.wikipedia.org/wiki/Adi_Shankara)",
+   "significance": "His commentaries made Advaita, the teaching that the self and ultimate reality are one, a lasting school of Hindu thought.",
+   "description": "A philosopher from Kerala writes commentaries on the Brahma Sutras and Upanishads. His Sanskrit philosophy belongs to the same centuries as the Tamil saints' songs.",
+   "categories": [
+    "Philosophy",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Bhakti",
+   "approximate": true
+  },
+  {
+   "id": "sangam-age",
+   "type": "span",
+   "name": "Sangam Age",
+   "startYear": -300,
+   "endYear": 300,
+   "dateDisplay": "c. 300 BCE – 300 CE",
+   "certainty": "disputed",
+   "dispute": "Zvelebil prefers 100 BCE–250 CE for the poems. The tradition of three academies lasting thousands of years is legend.",
+   "source": "Wikipedia, 'Sangam literature' (https://en.wikipedia.org/wiki/Sangam_literature)",
+   "significance": "The earliest literature of South India: poems of love and war by hundreds of poets, some of them women.",
+   "description": "Tamil poets write about love, war, kings and landscape under the Chera, Chola and Pandya kings and many small chiefs, while ships from Rome call at Tamil ports.",
+   "categories": [
+    "Arts",
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 6,
+   "kind": "period",
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "tolkappiyam",
+   "type": "event",
+   "name": "Tolkappiyam, the First Tamil Grammar",
+   "year": -100,
+   "dateDisplay": "between the 2nd century BCE and the 5th century CE",
+   "certainty": "disputed",
+   "dispute": "Earliest layer 2nd–1st century BCE (Devapoopathy); not before the 2nd century CE (Iravatham Mahadevan); final form by the 5th century CE (Zvelebil).",
+   "source": "Wikipedia, 'Tolkāppiyam' (https://en.wikipedia.org/wiki/Tolk%C4%81ppiyam)",
+   "significance": "The oldest surviving Tamil grammar. It also sets out the rules of poetry about love and war.",
+   "description": "A work of about 1,600 verses describes the sounds, words and poetry of Tamil. It was probably built up in layers.",
+   "categories": [
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "perumpanatruppadai",
+   "type": "event",
+   "name": "Perumpanatruppadai",
+   "year": 195,
+   "dateDisplay": "c. 190–200 CE",
+   "certainty": "approximate",
+   "dispute": "Date from Zvelebil. Some scholars identify the port in the poem with Mamallapuram; this is a guess.",
+   "source": "Wikipedia, 'Perumpāṇāṟṟuppaṭai' (https://en.wikipedia.org/wiki/Perump%C4%81%E1%B9%87%C4%81%E1%B9%9F%E1%B9%9Fuppa%E1%B9%ADai)",
+   "significance": "A description of the Kanchi region some 400 years before the great Pallava kings.",
+   "description": "The Perumpanatruppadai sends a poor bard to Ilantiraiyan, chief of Kanchi, past farms, a lighthouse and a busy harbour.",
+   "categories": [
+    "Arts",
+    "Economy"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "periplus-tamil-ports",
+   "type": "event",
+   "name": "Periplus Describes the Tamil Ports",
+   "year": 50,
+   "dateDisplay": "1st century CE",
+   "certainty": "approximate",
+   "dispute": "Its anonymous author is not dated more closely here.",
+   "source": "Wikipedia, 'Periplus of the Erythraean Sea' (https://en.wikipedia.org/wiki/Periplus_of_the_Erythraean_Sea)",
+   "significance": "It shows that the Tamil coast was tied to the Roman world long before the Pallavas.",
+   "description": "The Periplus of the Erythraean Sea, a merchant's handbook in Greek, lists harbours from Egypt to India. One of them, Poduke, is probably Arikamedu near Puducherry.",
+   "categories": [
+    "Economy"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "tirukkural",
+   "type": "event",
+   "name": "The Tirukkural",
+   "year": 475,
+   "dateDisplay": "c. 450–500 CE (300 BCE to after 500 CE proposed)",
+   "certainty": "disputed",
+   "dispute": "Tradition: before the Common Era. Zvelebil: c. 450–500 CE. Vaiyapuri Pillai: 6th century or later.",
+   "source": "Wikipedia, 'Tirukkuṟaḷ' (https://en.wikipedia.org/wiki/Tirukku%E1%B9%9Fa%E1%B8%B7)",
+   "significance": "The most translated and quoted of Tamil books, with an ethics that belongs to no single religion.",
+   "description": "Tiruvalluvar's 1,330 couplets of seven words each give advice on virtue, wealth and love.",
+   "categories": [
+    "Culture",
+    "Philosophy"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "silappadikaram",
+   "type": "event",
+   "name": "Silappadikaram",
+   "year": 450,
+   "dateDisplay": "probably 5th century CE (2nd to 6th proposed)",
+   "certainty": "disputed",
+   "dispute": "Traditionalists: 2nd century, from a Chera king in the story. Ramachandra Dikshitar argued for about 171 CE. Many now say 5th century.",
+   "source": "Wikipedia, 'Cilappatikaram' (https://en.wikipedia.org/wiki/Cilappatikaram)",
+   "significance": "The earliest Tamil epic, and an important source for the society, music and dance of the period.",
+   "description": "Ilango Adigal tells of Kannagi, whose husband is wrongly executed for theft in Madurai. She proves his innocence with her anklet, and the city burns.",
+   "categories": [
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "manimekalai",
+   "type": "event",
+   "name": "Manimekalai, a Buddhist Tamil Epic",
+   "year": 550,
+   "dateDisplay": "c. 6th century CE (2nd to 9th proposed)",
+   "certainty": "disputed",
+   "dispute": "Zvelebil: mid-6th century. S. Krishnaswami Aiyangar: either well before 400 or no earlier than the 5th century. Others range from the 2nd to the 9th.",
+   "source": "Wikipedia, 'Manimekalai' (https://en.wikipedia.org/wiki/Manimekalai)",
+   "significance": "Evidence of a strong Buddhist culture in the Tamil country just before the bhakti poets.",
+   "description": "In a sequel to the Silappadikaram, a dancer's daughter gives up love and riches to become a Buddhist nun who feeds the poor from a bowl that never empties.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "bharavi-kiratarjuniya",
+   "type": "event",
+   "name": "Bharavi's Kiratarjuniya",
+   "year": 600,
+   "dateDisplay": "6th century CE, before 634",
+   "certainty": "approximate",
+   "dispute": "He must be earlier than the Aihole inscription of 634, which names him as famous.",
+   "source": "Wikipedia, 'Bharavi' (https://en.wikipedia.org/wiki/Bharavi)",
+   "significance": "The Sanskrit poem of Arjuna's penance: one reason many see that story in the great relief at Mamallapuram.",
+   "description": "Bharavi's Kiratarjuniya tells in eighteen cantos how Arjuna does penance, fights Shiva disguised as a hunter, and wins a divine weapon.",
+   "categories": [
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "bodhidharma-to-china",
+   "type": "event",
+   "name": "Bodhidharma Travels to China",
+   "year": 500,
+   "dateDisplay": "5th or 6th century CE",
+   "certainty": "disputed",
+   "dispute": "Semi-legendary. Chinese sources call him either a Central Asian or the third son of a South Indian king. The popular claim that he was a Pallava prince is late.",
+   "source": "Wikipedia, 'Bodhidharma' (https://en.wikipedia.org/wiki/Bodhidharma)",
+   "significance": "Tradition makes him the founder of Chan Buddhism in China, known in Japan as Zen.",
+   "description": "A wandering Buddhist monk arrives in China and teaches meditation. Later tradition makes him a prince of Kanchipuram.",
+   "categories": [
+    "Religion"
+   ],
+   "region": "East Asia",
+   "importance": 4,
+   "group": "Tamil and Sanskrit literature",
+   "approximate": true
+  },
+  {
+   "id": "kalabhra-period",
+   "type": "span",
+   "name": "Kalabhra Period",
+   "startYear": 250,
+   "endYear": 575,
+   "dateDisplay": "c. 3rd–6th centuries CE",
+   "certainty": "disputed",
+   "dispute": "Very little evidence survives. The idea of a 'dark age' comes from later hostile grants; others note the Buddhist, Jain and Tamil works written in these years.",
+   "source": "Wikipedia, 'Kalabhra dynasty' (https://en.wikipedia.org/wiki/Kalabhra_dynasty)",
+   "significance": "It separates the Sangam age from the Pallava and Pandya kingdoms. Most of what is known comes from the Kalabhras' opponents.",
+   "description": "Rulers called the Kalabhras control parts of the Tamil country after the old Chera, Chola and Pandya kingdoms fade, until the Pallavas and Pandyas push them out.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "kind": "state",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "mayurasharma-founds-kadambas",
+   "type": "event",
+   "name": "Mayurasharma Founds the Kadamba Kingdom",
+   "year": 345,
+   "dateDisplay": "c. 345 CE",
+   "certainty": "approximate",
+   "dispute": "Told in a later inscription of the dynasty.",
+   "source": "Wikipedia, 'Kadamba dynasty' (https://en.wikipedia.org/wiki/Kadamba_dynasty)",
+   "significance": "The Kadambas were the first native dynasty of Karnataka to use Kannada in administration. The founding story also shows that Kanchi was already a centre of learning.",
+   "description": "Mayurasharma, a Brahmin student humiliated by a Pallava guard at Kanchi, gives up his studies, takes up arms and founds the Kadamba kingdom at Banavasi in Karnataka.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "western-ganga-dynasty",
+   "type": "span",
+   "name": "Western Ganga Dynasty",
+   "startYear": 350,
+   "endYear": 1004,
+   "dateDisplay": "c. 350–1004 CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Western Ganga dynasty' (https://en.wikipedia.org/wiki/Western_Ganga_dynasty)",
+   "significance": "A buffer between larger powers, and important patrons of Jainism and early Kannada writing.",
+   "description": "Kings of southern Karnataka, ruling from Kolar and then Talakadu, who side with the Chalukyas against the Pallavas and later serve the Rashtrakutas.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "kind": "state",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "vishnukundina-dynasty",
+   "type": "span",
+   "name": "Vishnukundina Dynasty",
+   "startYear": 420,
+   "endYear": 624,
+   "dateDisplay": "c. 420–624 CE",
+   "certainty": "approximate",
+   "dispute": "The order and dates of the kings are debated.",
+   "source": "Wikipedia, 'Vishnukundina dynasty' (https://en.wikipedia.org/wiki/Vishnukundina_dynasty)",
+   "significance": "Their country, with its cave temples at Undavalli, may have inspired the first Pallava caves.",
+   "description": "Rulers of the eastern Deccan and allies of the Pallavas, conquered by the Chalukya king Pulakeshin II.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "kind": "state",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "undavalli-caves",
+   "type": "event",
+   "name": "Undavalli Caves",
+   "year": 450,
+   "dateDisplay": "4th–5th centuries CE",
+   "certainty": "approximate",
+   "dispute": "Dates for these caves vary; this is Wikipedia's.",
+   "source": "Wikipedia, 'Undavalli Caves' (https://en.wikipedia.org/wiki/Undavalli_Caves)",
+   "significance": "Coomaraswamy suggested that Mahendra took the idea of rock-cut temples from this region (reported by Nagaswamy).",
+   "description": "A multi-storey temple is cut into a sandstone hill near the Krishna river, with a huge reclining Vishnu inside.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "chalukyas-of-badami",
+   "type": "span",
+   "name": "Chalukyas of Badami",
+   "startYear": 543,
+   "endYear": 753,
+   "dateDisplay": "543–753 CE",
+   "certainty": "approximate",
+   "dispute": "The founding is tied to an inscription of 543.",
+   "source": "Wikipedia, 'Chalukya dynasty' (https://en.wikipedia.org/wiki/Chalukya_dynasty)",
+   "significance": "The Pallavas' great rivals. The two dynasties took each other's capitals and borrowed from each other's art.",
+   "description": "A Deccan dynasty ruling from Vatapi (Badami), from the Kaveri to the Narmada at its peak. Its builders tried out temple forms at Aihole, Badami and Pattadakal.",
+   "categories": [
+    "Politics",
+    "Arts"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "kind": "state",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "badami-cave-3",
+   "type": "event",
+   "name": "Badami Cave 3 Is Dedicated",
+   "year": 578,
+   "dateDisplay": "578/579 CE (Shaka 500)",
+   "certainty": "exact",
+   "dispute": "",
+   "source": "Wikipedia, 'Badami cave temples' (https://en.wikipedia.org/wiki/Badami_cave_temples)",
+   "significance": "The oldest firmly dated Hindu cave temple in India, a generation before Mahendra's caves.",
+   "description": "The Chalukya prince Mangalesha dedicates a cave temple to Vishnu at Badami, with large carved figures and a dated inscription.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Rivals and neighbours",
+   "approximate": false
+  },
+  {
+   "id": "reign-of-pulakeshin-ii",
+   "type": "span",
+   "name": "Reign of Pulakeshin II",
+   "startYear": 610,
+   "endYear": 642,
+   "dateDisplay": "c. 609/610–642 CE",
+   "certainty": "approximate",
+   "dispute": "Accession: 609, 610 or 611, depending on how the Shaka years in his inscriptions are counted.",
+   "source": "Wikipedia, 'Pulakeshin II' (https://en.wikipedia.org/wiki/Pulakeshin_II)",
+   "significance": "Under him the Chalukyas controlled most of the Deccan and checked Harsha's expansion southwards.",
+   "description": "The greatest Badami Chalukya king turns back the northern emperor Harsha, conquers the eastern Deccan and attacks the Pallavas. He probably dies when Vatapi falls.",
+   "categories": [
+    "Politics",
+    "War"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "kind": "period",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "aihole-inscription",
+   "type": "event",
+   "name": "Aihole Inscription",
+   "year": 634,
+   "dateDisplay": "634 CE",
+   "certainty": "exact",
+   "dispute": "",
+   "source": "Wikipedia, 'Pulakeshin II' (https://en.wikipedia.org/wiki/Pulakeshin_II)",
+   "significance": "A dated poem that fixes the timeline of the whole period, and names Kalidasa and Bharavi as famous poets.",
+   "description": "The Jain poet Ravikirti composes a Sanskrit eulogy of Pulakeshin II and has it cut into a temple wall at Aihole.",
+   "categories": [
+    "Culture",
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Rivals and neighbours",
+   "approximate": false
+  },
+  {
+   "id": "eastern-chalukyas",
+   "type": "span",
+   "name": "Eastern Chalukyas of Vengi",
+   "startYear": 624,
+   "endYear": 1001,
+   "dateDisplay": "624 – c. 1001 CE",
+   "certainty": "approximate",
+   "dispute": "The end is when they stopped being independent of the Cholas; the family went on.",
+   "source": "Wikipedia, 'Eastern Chalukyas' (https://en.wikipedia.org/wiki/Eastern_Chalukyas)",
+   "significance": "They linked Andhra to the Chola world and encouraged early Telugu literature.",
+   "description": "Pulakeshin II makes his brother governor of the coastal land taken in the Pallava wars. The governor's family becomes an independent dynasty.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "kind": "state",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "vikramaditya-ii-inscription-kanchi",
+   "type": "event",
+   "name": "Vikramaditya II's Inscription at Kanchipuram",
+   "year": 740,
+   "dateDisplay": "c. 733–744 CE",
+   "certainty": "approximate",
+   "dispute": "Vikramaditya II took Kanchi three times (as prince, as king, and through his son). The inscription is damaged, and one catalogue dates it only to 740–770.",
+   "source": "Wikipedia, 'Vikramaditya II' (https://en.wikipedia.org/wiki/Vikramaditya_II)",
+   "significance": "The Pallavas had captured the Chalukya capital a century earlier. The inscription is direct evidence that Vikramaditya II spared the city and made gifts to its temple.",
+   "description": "Vikramaditya II takes Kanchipuram but leaves it unharmed. A Kannada inscription on a pillar of the Kailasanatha temple records his gifts to it.",
+   "categories": [
+    "Politics",
+    "Arts",
+    "War"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "virupaksha-temple-pattadakal",
+   "type": "event",
+   "name": "Virupaksha Temple, Pattadakal",
+   "year": 742,
+   "dateDisplay": "c. 740–745 CE",
+   "certainty": "approximate",
+   "dispute": "Its plan resembles the Kailasanatha at Kanchi. Nagaswamy thinks Vikramaditya II probably took Pallava artists there; this is an inference.",
+   "source": "Wikipedia, 'Pattadakal' (https://en.wikipedia.org/wiki/Pattadakal)",
+   "significance": "It shows southern temple design in the Deccan. An inscription names its architect, Gunda.",
+   "description": "Queen Lokamahadevi builds a temple to celebrate her husband Vikramaditya II's victories over Kanchi.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "rashtrakuta-empire",
+   "type": "span",
+   "name": "Rashtrakuta Empire",
+   "startYear": 753,
+   "endYear": 982,
+   "dateDisplay": "753–982 CE",
+   "certainty": "approximate",
+   "dispute": "Smaller Rashtrakuta families are known from the 7th century.",
+   "source": "Wikipedia, 'Rashtrakuta Empire' (https://en.wikipedia.org/wiki/Rashtrakuta_Empire)",
+   "significance": "They made the Deccan a power across India and supported Kannada literature.",
+   "description": "Dantidurga overthrows the last Badami Chalukya and founds an empire that at times reaches from the Ganges plain to the far south.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "kind": "state",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "kailasa-temple-ellora",
+   "type": "event",
+   "name": "Kailasa Temple, Ellora",
+   "year": 765,
+   "dateDisplay": "c. 756–773 CE",
+   "certainty": "disputed",
+   "dispute": "Mostly credited to Krishna I. Hermann Goetz (1952) argued it began under Dantidurga with later additions; M. K. Dhavalikar (1982) that Krishna I finished the main part.",
+   "source": "Wikipedia, 'Kailasa Temple, Ellora' (https://en.wikipedia.org/wiki/Kailasa_Temple%2C_Ellora)",
+   "significance": "The largest rock-cut Hindu temple at Ellora, using the same top-down method as the Mamallapuram rathas.",
+   "description": "A whole temple more than 30 metres high is carved downwards from a cliff under the Rashtrakuta king Krishna I. It shows both Chalukya and Pallava features.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 6,
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "elephanta-caves",
+   "type": "event",
+   "name": "Elephanta Caves",
+   "year": 550,
+   "dateDisplay": "c. 550 CE",
+   "certainty": "disputed",
+   "dispute": "Many scholars say mid-6th century; dates from the 5th to the 9th, and several dynasties, have been proposed.",
+   "source": "Wikipedia, 'Elephanta Caves' (https://en.wikipedia.org/wiki/Elephanta_Caves)",
+   "significance": "One of the masterpieces of Indian sculpture, two generations before the first Pallava cave.",
+   "description": "On an island near Mumbai, a great cave temple to Shiva is cut, with a colossal three-faced image.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "ajanta-later-caves",
+   "type": "span",
+   "name": "Ajanta's Later Caves",
+   "startYear": 460,
+   "endYear": 480,
+   "dateDisplay": "c. 460–480 CE",
+   "certainty": "disputed",
+   "dispute": "Walter Spink: about 20 years, c. 460–480. Older accounts: spread over 400–650.",
+   "source": "Wikipedia, 'Ajanta Caves' (https://en.wikipedia.org/wiki/Ajanta_Caves)",
+   "significance": "The finest surviving paintings of ancient India. The dispute over their dates resembles the one at Mamallapuram.",
+   "description": "A second burst of work at Ajanta creates Buddhist cave halls filled with murals. The first caves there are some five centuries older.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 5,
+   "kind": "period",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "kadungon-revives-pandyas",
+   "type": "event",
+   "name": "Kadungon Revives the Pandyas",
+   "year": 590,
+   "dateDisplay": "c. 590 CE (560–620 proposed)",
+   "certainty": "disputed",
+   "dispute": "Noboru Karashima: 560–590 or 590–620. Nilakanta Sastri: 590–620 (revised from 600–620).",
+   "source": "Wikipedia, 'Kadungon' (https://en.wikipedia.org/wiki/Kadungon)",
+   "significance": "With Simhavishnu's conquests it ended the Kalabhra period and set up the Pallava–Pandya rivalry.",
+   "description": "Kadungon restores Pandya rule at Madurai at about the time the Pallavas expand from the north.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "velvikudi-grant",
+   "type": "event",
+   "name": "Velvikudi Copper Plates",
+   "year": 769,
+   "dateDisplay": "c. 769–770 CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Velvikudi inscription' (https://en.wikipedia.org/wiki/Velvikudi_inscription)",
+   "significance": "A main source for the Kalabhra period, though written about two centuries later for a Pandya king.",
+   "description": "A Pandya king renews an old land grant. The plates, in Sanskrit and Tamil, tell how the Kalabhras had taken the village and how Kadungon drove them out.",
+   "categories": [
+    "Politics",
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 2,
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "shashanka-of-gauda",
+   "type": "span",
+   "name": "Reign of Shashanka of Gauda",
+   "startYear": 600,
+   "endYear": 636,
+   "dateDisplay": "c. 600–636 CE",
+   "certainty": "disputed",
+   "dispute": "590–625 is also proposed.",
+   "source": "Wikipedia, 'Shashanka' (https://en.wikipedia.org/wiki/Shashanka)",
+   "significance": "Bengal's first great independent king, ruling at the same time as Harsha, Pulakeshin and Mahendra.",
+   "description": "Shashanka rules Gauda, in Bengal, from Karnasuvarna and fights Harsha for power in eastern India.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "kind": "period",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "bhauma-kara-dynasty",
+   "type": "span",
+   "name": "Bhauma-Kara Dynasty of Odisha",
+   "startYear": 736,
+   "endYear": 940,
+   "dateDisplay": "8th–10th centuries CE",
+   "certainty": "approximate",
+   "dispute": "Wikipedia gives only centuries; the end years of this span are my estimate.",
+   "source": "Wikipedia, 'Bhauma-Kara dynasty' (https://en.wikipedia.org/wiki/Bhauma-Kara_dynasty)",
+   "significance": "Seven of its rulers were women, which is very unusual for its time.",
+   "description": "A dynasty in coastal Odisha whose early kings are Buddhist and later ones Shaiva and Vaishnava.",
+   "categories": [
+    "Politics",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "kind": "state",
+   "group": "Rivals and neighbours",
+   "approximate": true
+  },
+  {
+   "id": "brihadisvara-temple",
+   "type": "event",
+   "name": "Brihadisvara Temple, Thanjavur",
+   "year": 1010,
+   "dateDisplay": "1003–1010 CE",
+   "certainty": "exact",
+   "dispute": "",
+   "source": "Wikipedia, 'Brihadisvara Temple' (https://en.wikipedia.org/wiki/Brihadisvara_Temple)",
+   "significance": "One of the largest Hindu temples in India and the leading example of Chola architecture.",
+   "description": "Rajaraja I completes a great Shiva temple at Thanjavur. He is believed to have been inspired by the Kailasanatha at Kanchipuram.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "South Asia",
+   "importance": 6,
+   "group": "Rivals and neighbours",
+   "approximate": false
+  },
+  {
+   "id": "pallava-script",
+   "type": "span",
+   "name": "Pallava Script",
+   "startYear": 350,
+   "endYear": 900,
+   "dateDisplay": "from the 4th century CE",
+   "certainty": "approximate",
+   "dispute": "The end is a rough marker: the script gradually turned into Grantha, Tamil and the Southeast Asian scripts. Epigraphist Arlo Griffiths argues that 'Pallava' is a misleading name for the script used across Southeast Asia.",
+   "source": "Wikipedia, 'Pallava script' (https://en.wikipedia.org/wiki/Pallava_script)",
+   "significance": "The writing of Cambodia, Thailand, Laos, Burma and Java grew out of this South Indian family of letters.",
+   "description": "A script used for Sanskrit and Tamil in the Pallava kingdom. Forms close to it appear in inscriptions around the Bay of Bengal.",
+   "categories": [
+    "Culture"
+   ],
+   "region": "South Asia",
+   "importance": 6,
+   "kind": "period",
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "funan",
+   "type": "span",
+   "name": "Funan",
+   "startYear": 100,
+   "endYear": 600,
+   "dateDisplay": "1st–6th/7th centuries CE",
+   "certainty": "approximate",
+   "dispute": "Known mainly from Chinese reports. Some historians see a group of trading cities rather than one kingdom.",
+   "source": "Wikipedia, 'Funan' (https://en.wikipedia.org/wiki/Funan)",
+   "significance": "The first known state in Southeast Asia, on the sea route between India and China.",
+   "description": "A trading realm in the Mekong Delta. Its founding story joins a local queen, Soma, with Kaundinya, a Brahmin from across the sea.",
+   "categories": [
+    "Politics",
+    "Economy"
+   ],
+   "region": "Southeast Asia",
+   "importance": 4,
+   "kind": "state",
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "champa",
+   "type": "span",
+   "name": "Champa",
+   "startYear": 192,
+   "endYear": 1832,
+   "dateDisplay": "2nd century CE – 1832",
+   "certainty": "approximate",
+   "dispute": "The link between early Linyi (from 192) and Champa is not clear.",
+   "source": "Wikipedia, 'Champa' (https://en.wikipedia.org/wiki/Champa)",
+   "significance": "A Hindu, and later partly Muslim, sea power that lasted over a thousand years.",
+   "description": "A group of Cham kingdoms on the coast of what is now central and southern Vietnam, with brick temples to Shiva and inscriptions in Sanskrit and Cham.",
+   "categories": [
+    "Politics",
+    "Religion"
+   ],
+   "region": "Southeast Asia",
+   "importance": 4,
+   "kind": "state",
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "vo-canh-inscription",
+   "type": "event",
+   "name": "Vo Canh Inscription",
+   "year": 300,
+   "dateDisplay": "2nd–4th century CE",
+   "certainty": "disputed",
+   "dispute": "Dated to the 2nd or 3rd century by its letters; newer work says no earlier than the 4th. Funan, Champa and Linyi all have supporters.",
+   "source": "Wikipedia, 'Võ Cạnh inscription' (https://en.wikipedia.org/wiki/V%C3%B5_C%E1%BA%A1nh_inscription)",
+   "significance": "The oldest Sanskrit inscription found in Southeast Asia.",
+   "description": "A stone stele near Nha Trang, in Vietnam, names a king called Sri Mara. Who he was is still debated.",
+   "categories": [
+    "Culture"
+   ],
+   "region": "Southeast Asia",
+   "importance": 2,
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "bhadravarman-my-son",
+   "type": "event",
+   "name": "Bhadravarman Founds My Son",
+   "year": 400,
+   "dateDisplay": "c. 380–413 CE",
+   "certainty": "approximate",
+   "dispute": "Dated by his reign.",
+   "source": "Wikipedia, 'Champa' (https://en.wikipedia.org/wiki/Champa)",
+   "significance": "The start of a sacred valley that Cham kings kept building in for some 900 years.",
+   "description": "King Bhadravarman of Champa sets up a Shiva linga at My Son and names it Bhadresvara, joining his own name to the god's.",
+   "categories": [
+    "Religion"
+   ],
+   "region": "Southeast Asia",
+   "importance": 3,
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "kutai-yupa-inscriptions",
+   "type": "event",
+   "name": "Yupa Inscriptions of Kutai",
+   "year": 400,
+   "dateDisplay": "c. 400 CE",
+   "certainty": "approximate",
+   "dispute": "Dated only by the style of the letters.",
+   "source": "Wikipedia, 'Kutai' (https://en.wikipedia.org/wiki/Kutai)",
+   "significance": "Among the earliest writing in Indonesia, in Sanskrit and in letters of South Indian type.",
+   "description": "King Mulavarman of Kutai, in eastern Borneo, has stone sacrificial posts carved with records of his gifts to Brahmins. His grandfather's name is local, not Sanskrit.",
+   "categories": [
+    "Religion",
+    "Culture"
+   ],
+   "region": "Southeast Asia",
+   "importance": 3,
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "tarumanagara",
+   "type": "span",
+   "name": "Tarumanagara",
+   "startYear": 358,
+   "endYear": 669,
+   "dateDisplay": "c. 358–669 CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Tarumanagara' (https://en.wikipedia.org/wiki/Tarumanagara)",
+   "significance": "It left the oldest inscriptions in Java.",
+   "description": "A kingdom in western Java. Its king Purnawarman had his footprints carved in stone, with Sanskrit verses comparing them to Vishnu's.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "Southeast Asia",
+   "importance": 3,
+   "kind": "state",
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "sigiriya",
+   "type": "span",
+   "name": "Kashyapa's Palace at Sigiriya",
+   "startYear": 477,
+   "endYear": 495,
+   "dateDisplay": "477–495 CE",
+   "certainty": "approximate",
+   "dispute": "Wikipedia's article on the king starts his reign in 473.",
+   "source": "Wikipedia, 'Sigiriya' (https://en.wikipedia.org/wiki/Sigiriya)",
+   "significance": "A royal city planned around a single rock, with paintings close in time to Ajanta's.",
+   "description": "Kashyapa, who had overthrown his father, builds a palace on a sheer rock in Sri Lanka, with frescoes and a gateway shaped like a lion.",
+   "categories": [
+    "Arts",
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "kind": "period",
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "manavamma-takes-lanka",
+   "type": "event",
+   "name": "Manavamma Takes the Throne of Anuradhapura",
+   "year": 684,
+   "dateDisplay": "c. 684–691 CE",
+   "certainty": "disputed",
+   "dispute": "Reign: 684–718 (Wikipedia, 'Anuradhapura Kingdom') or 691–726 (Wikipedia, 'Narasimhavarman I'). The later the date, the harder it is to credit Narasimhavarman I, who died c. 668.",
+   "source": "Wikipedia, 'Anuradhapura Kingdom' (https://en.wikipedia.org/wiki/Anuradhapura_Kingdom)",
+   "significance": "It began a dynasty that ruled for about three centuries, and a long period of Pallava influence in Sri Lanka.",
+   "description": "Manavamma, a Sinhalese prince who had lived at the Pallava court and fought against Pulakeshin II, wins the throne of Anuradhapura with Pallava troops.",
+   "categories": [
+    "War",
+    "Politics"
+   ],
+   "region": "South Asia",
+   "importance": 4,
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "chenla",
+   "type": "span",
+   "name": "Chenla",
+   "startYear": 550,
+   "endYear": 802,
+   "dateDisplay": "late 6th century – 802 CE",
+   "certainty": "disputed",
+   "dispute": "The name comes from Chinese records. Recent scholars doubt that it was ever one kingdom.",
+   "source": "Wikipedia, 'Chenla' (https://en.wikipedia.org/wiki/Chenla)",
+   "significance": "The bridge between Funan and the Khmer Empire of Angkor.",
+   "description": "Khmer kings with names like Bhavavarman and Mahendravarman replace Funan as the main power on the Mekong. A Mahendravarman ruled here at about the same time as his Pallava namesake.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "Southeast Asia",
+   "importance": 4,
+   "kind": "state",
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "isanapura-sambor-prei-kuk",
+   "type": "event",
+   "name": "Isanapura (Sambor Prei Kuk) Built",
+   "year": 620,
+   "dateDisplay": "c. 600–635 CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Sambor Prei Kuk' (https://en.wikipedia.org/wiki/Sambor_Prei_Kuk)",
+   "significance": "A major early group of Hindu temples in Southeast Asia, contemporary with Mahendravarman I.",
+   "description": "King Isanavarman I builds his capital at Sambor Prei Kuk, with brick towers dedicated to Shiva.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "Southeast Asia",
+   "importance": 3,
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "dvaravati",
+   "type": "span",
+   "name": "Dvaravati",
+   "startYear": 600,
+   "endYear": 1000,
+   "dateDisplay": "7th–11th centuries CE",
+   "certainty": "approximate",
+   "dispute": "Possibly a culture shared by several small states rather than one kingdom.",
+   "source": "Wikipedia, 'Dvaravati' (https://en.wikipedia.org/wiki/Dvaravati)",
+   "significance": "It helped establish Buddhism in what is now Thailand.",
+   "description": "A Mon culture in central Thailand, described by Chinese pilgrims as a Buddhist kingdom.",
+   "categories": [
+    "Religion",
+    "Culture"
+   ],
+   "region": "Southeast Asia",
+   "importance": 3,
+   "kind": "state",
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "shailendra-dynasty",
+   "type": "span",
+   "name": "Shailendra Dynasty",
+   "startYear": 750,
+   "endYear": 850,
+   "dateDisplay": "8th–9th centuries CE",
+   "certainty": "approximate",
+   "dispute": "Where the family came from is much debated. The years shown are rounded.",
+   "source": "Wikipedia, 'Shailendra dynasty' (https://en.wikipedia.org/wiki/Shailendra_dynasty)",
+   "significance": "The builders of Borobudur.",
+   "description": "A Buddhist dynasty, 'Lords of the Mountain', fills the Kedu Plain of central Java with stone monuments.",
+   "categories": [
+    "Politics",
+    "Religion"
+   ],
+   "region": "Southeast Asia",
+   "importance": 4,
+   "kind": "state",
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "jayavarman-ii-founds-khmer-empire",
+   "type": "event",
+   "name": "Jayavarman II Founds the Khmer Empire",
+   "year": 802,
+   "dateDisplay": "802 CE",
+   "certainty": "disputed",
+   "dispute": "802 is the traditional year. The 'Java' from which he declared independence may or may not be the island.",
+   "source": "Wikipedia, 'Jayavarman II' (https://en.wikipedia.org/wiki/Jayavarman_II)",
+   "significance": "The beginning of the Angkor kings.",
+   "description": "A Khmer prince declares himself independent of 'Java' and rules as the first king of what becomes the Khmer Empire.",
+   "categories": [
+    "Politics"
+   ],
+   "region": "Southeast Asia",
+   "importance": 5,
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "prambanan",
+   "type": "event",
+   "name": "Prambanan Temples",
+   "year": 850,
+   "dateDisplay": "9th century CE",
+   "certainty": "approximate",
+   "dispute": "",
+   "source": "Wikipedia, 'Prambanan' (https://en.wikipedia.org/wiki/Prambanan)",
+   "significance": "The largest Hindu temple site in Indonesia, built within decades of Buddhist Borobudur, not far away.",
+   "description": "A compound of 240 temples rises in central Java, with towers for Brahma, Vishnu and Shiva.",
+   "categories": [
+    "Arts",
+    "Religion"
+   ],
+   "region": "Southeast Asia",
+   "importance": 4,
+   "group": "Across the sea",
+   "approximate": true
+  },
+  {
+   "id": "chudamani-vihara",
+   "type": "event",
+   "name": "Chudamani Vihara Built at Nagapattinam",
+   "year": 1006,
+   "dateDisplay": "1006 CE",
+   "certainty": "exact",
+   "dispute": "",
+   "source": "Wikipedia, 'Chudamani Vihara' (https://en.wikipedia.org/wiki/Chudamani_Vihara)",
+   "significance": "It records good relations between the Cholas and Srivijaya, nineteen years before Rajendra I raided Srivijaya.",
+   "description": "The king of Srivijaya builds a Buddhist monastery at the Tamil port of Nagapattinam with the support of Rajaraja Chola I.",
+   "categories": [
+    "Religion",
+    "Economy"
+   ],
+   "region": "South Asia",
+   "importance": 3,
+   "group": "Across the sea",
+   "approximate": false
+  }
+ ],
+ "links": [
+  {
+   "source": "simhavishnu-accession",
+   "type": "ended",
+   "target": "kalabhra-period",
+   "why": "Simhavishnu's conquests, with Kadungon's in the south, ended Kalabhra rule.",
+   "confidence": "high"
+  },
+  {
+   "source": "kadungon-revives-pandyas",
+   "type": "ended",
+   "target": "kalabhra-period",
+   "why": "Kadungon drove the Kalabhras from the Pandya country.",
+   "confidence": "high"
+  },
+  {
+   "source": "simhavishnu-accession",
+   "type": "part_of",
+   "target": "pallava-dynasty",
+   "why": "It belongs to the history of the Pallava kingdom.",
+   "confidence": "high"
+  },
+  {
+   "source": "reign-of-mahendravarman-i",
+   "type": "part_of",
+   "target": "pallava-dynasty",
+   "why": "It belongs to the history of the Pallava kingdom.",
+   "confidence": "high"
+  },
+  {
+   "source": "reign-of-narasimhavarman-i",
+   "type": "part_of",
+   "target": "pallava-dynasty",
+   "why": "It belongs to the history of the Pallava kingdom.",
+   "confidence": "high"
+  },
+  {
+   "source": "reign-of-rajasimha",
+   "type": "part_of",
+   "target": "pallava-dynasty",
+   "why": "It belongs to the history of the Pallava kingdom.",
+   "confidence": "high"
+  },
+  {
+   "source": "nandivarman-ii-crowned",
+   "type": "part_of",
+   "target": "pallava-dynasty",
+   "why": "It belongs to the history of the Pallava kingdom.",
+   "confidence": "high"
+  },
+  {
+   "source": "carving-of-mamallapuram",
+   "type": "part_of",
+   "target": "pallava-dynasty",
+   "why": "It belongs to the history of the Pallava kingdom.",
+   "confidence": "high"
+  },
+  {
+   "source": "xuanzang-visits-kanchipuram",
+   "type": "part_of",
+   "target": "pallava-dynasty",
+   "why": "It belongs to the history of the Pallava kingdom.",
+   "confidence": "high"
+  },
+  {
+   "source": "fall-of-the-pallavas",
+   "type": "ended",
+   "target": "pallava-dynasty",
+   "why": "The death of Aparajita ended the dynasty.",
+   "confidence": "high"
+  },
+  {
+   "source": "fall-of-the-pallavas",
+   "type": "contributed_to",
+   "target": "chola-empire",
+   "why": "The Cholas took over Pallava territory.",
+   "confidence": "high"
+  },
+  {
+   "source": "mandagapattu-cave-temple",
+   "type": "part_of",
+   "target": "reign-of-mahendravarman-i",
+   "why": "It happened in his reign.",
+   "confidence": "high"
+  },
+  {
+   "source": "mattavilasa-prahasana",
+   "type": "part_of",
+   "target": "reign-of-mahendravarman-i",
+   "why": "It happened in his reign.",
+   "confidence": "high"
+  },
+  {
+   "source": "battle-of-pullalur",
+   "type": "part_of",
+   "target": "reign-of-mahendravarman-i",
+   "why": "It happened in his reign.",
+   "confidence": "high"
+  },
+  {
+   "source": "pallavas-capture-vatapi",
+   "type": "part_of",
+   "target": "reign-of-narasimhavarman-i",
+   "why": "His most famous victory.",
+   "confidence": "high"
+  },
+  {
+   "source": "pallavas-capture-vatapi",
+   "type": "ended",
+   "target": "reign-of-pulakeshin-ii",
+   "why": "Pulakeshin II was defeated and probably killed.",
+   "confidence": "medium"
+  },
+  {
+   "source": "battle-of-pullalur",
+   "type": "preceded",
+   "target": "pallavas-capture-vatapi",
+   "why": "Father and son fought the same enemy, a generation apart.",
+   "confidence": "high"
+  },
+  {
+   "source": "undavalli-caves",
+   "type": "influenced",
+   "target": "mandagapattu-cave-temple",
+   "why": "Mahendra may have learned of rock-cut temples from the Krishna valley.",
+   "confidence": "medium"
+  },
+  {
+   "source": "pancha-rathas",
+   "type": "part_of",
+   "target": "carving-of-mamallapuram",
+   "why": "One of the works at the site.",
+   "confidence": "high"
+  },
+  {
+   "source": "descent-of-the-ganges-relief",
+   "type": "part_of",
+   "target": "carving-of-mamallapuram",
+   "why": "One of the works at the site.",
+   "confidence": "high"
+  },
+  {
+   "source": "adivaraha-cave-royal-portraits",
+   "type": "part_of",
+   "target": "carving-of-mamallapuram",
+   "why": "One of the works at the site.",
+   "confidence": "high"
+  },
+  {
+   "source": "shore-temple",
+   "type": "part_of",
+   "target": "carving-of-mamallapuram",
+   "why": "One of the works at the site.",
+   "confidence": "high"
+  },
+  {
+   "source": "punjeri-sculptors-names",
+   "type": "part_of",
+   "target": "carving-of-mamallapuram",
+   "why": "Probably names of carvers who worked there.",
+   "confidence": "medium"
+  },
+  {
+   "source": "bharavi-kiratarjuniya",
+   "type": "influenced",
+   "target": "descent-of-the-ganges-relief",
+   "why": "If the relief shows Arjuna's penance, Bharavi's poem is a likely inspiration.",
+   "confidence": "medium"
+  },
+  {
+   "source": "kailasanatha-temple-kanchipuram",
+   "type": "part_of",
+   "target": "reign-of-rajasimha",
+   "why": "A work or act of his reign.",
+   "confidence": "high"
+  },
+  {
+   "source": "shore-temple",
+   "type": "part_of",
+   "target": "reign-of-rajasimha",
+   "why": "A work or act of his reign.",
+   "confidence": "high"
+  },
+  {
+   "source": "pallava-embassy-to-tang",
+   "type": "part_of",
+   "target": "reign-of-rajasimha",
+   "why": "A work or act of his reign.",
+   "confidence": "high"
+  },
+  {
+   "source": "kailasanatha-temple-kanchipuram",
+   "type": "influenced",
+   "target": "virupaksha-temple-pattadakal",
+   "why": "The plan at Pattadakal resembles the temple at Kanchi.",
+   "confidence": "high"
+  },
+  {
+   "source": "virupaksha-temple-pattadakal",
+   "type": "influenced",
+   "target": "kailasa-temple-ellora",
+   "why": "Ellora's temple shows Chalukya and Pallava features.",
+   "confidence": "medium"
+  },
+  {
+   "source": "kailasanatha-temple-kanchipuram",
+   "type": "influenced",
+   "target": "brihadisvara-temple",
+   "why": "Rajaraja is believed to have drawn on it.",
+   "confidence": "medium"
+  },
+  {
+   "source": "vikramaditya-ii-inscription-kanchi",
+   "type": "enabled",
+   "target": "virupaksha-temple-pattadakal",
+   "why": "The temple celebrates his victories over Kanchi.",
+   "confidence": "high"
+  },
+  {
+   "source": "chalukyas-of-badami",
+   "type": "opposed",
+   "target": "pallava-dynasty",
+   "why": "Rivals for more than a century.",
+   "confidence": "high"
+  },
+  {
+   "source": "rashtrakuta-empire",
+   "type": "ended",
+   "target": "chalukyas-of-badami",
+   "why": "Dantidurga overthrew the last Badami king in 753.",
+   "confidence": "high"
+  },
+  {
+   "source": "reign-of-pulakeshin-ii",
+   "type": "ended",
+   "target": "vishnukundina-dynasty",
+   "why": "He conquered their country.",
+   "confidence": "high"
+  },
+  {
+   "source": "reign-of-pulakeshin-ii",
+   "type": "enabled",
+   "target": "eastern-chalukyas",
+   "why": "He made his brother governor of Vengi.",
+   "confidence": "high"
+  },
+  {
+   "source": "badami-cave-3",
+   "type": "part_of",
+   "target": "chalukyas-of-badami",
+   "why": "A royal Chalukya dedication.",
+   "confidence": "high"
+  },
+  {
+   "source": "aihole-inscription",
+   "type": "part_of",
+   "target": "reign-of-pulakeshin-ii",
+   "why": "A eulogy of the king.",
+   "confidence": "high"
+  },
+  {
+   "source": "karaikkal-ammaiyar",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "appar",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "sambandar",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "sundarar",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "manikkavacakar",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "first-three-alvars",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "tirumangai-alvar",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "andal",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "periyalvar",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "nammalvar",
+   "type": "part_of",
+   "target": "tamil-bhakti-movement",
+   "why": "One of the poet-saints of the movement.",
+   "confidence": "high"
+  },
+  {
+   "source": "sangam-age",
+   "type": "influenced",
+   "target": "tamil-bhakti-movement",
+   "why": "Bhakti poets reused the forms of Sangam love and praise poetry.",
+   "confidence": "medium"
+  },
+  {
+   "source": "silappadikaram",
+   "type": "preceded",
+   "target": "manimekalai",
+   "why": "The second epic continues the story of the first.",
+   "confidence": "high"
+  },
+  {
+   "source": "sundarar",
+   "type": "influenced",
+   "target": "periya-puranam",
+   "why": "His list of saints became the basis of the book.",
+   "confidence": "high"
+  },
+  {
+   "source": "tevaram-compiled",
+   "type": "preceded",
+   "target": "periya-puranam",
+   "why": "The hymns were collected first, the lives written later.",
+   "confidence": "high"
+  },
+  {
+   "source": "nathamuni-collects-alvar-hymns",
+   "type": "preceded",
+   "target": "tevaram-compiled",
+   "why": "Vaishnava and Shaiva hymns were gathered within about a century.",
+   "confidence": "high"
+  },
+  {
+   "source": "manavamma-takes-lanka",
+   "type": "interacted_with",
+   "target": "pallava-dynasty",
+   "why": "A Pallava army won him the throne.",
+   "confidence": "high"
+  },
+  {
+   "source": "pallava-script",
+   "type": "influenced",
+   "target": "kutai-yupa-inscriptions",
+   "why": "The pillars use letters of South Indian type.",
+   "confidence": "medium"
+  },
+  {
+   "source": "funan",
+   "type": "preceded",
+   "target": "chenla",
+   "why": "Chenla replaced Funan as the main power on the Mekong.",
+   "confidence": "high"
+  },
+  {
+   "source": "isanapura-sambor-prei-kuk",
+   "type": "part_of",
+   "target": "chenla",
+   "why": "Its capital under Isanavarman I.",
+   "confidence": "high"
+  },
+  {
+   "source": "chenla",
+   "type": "preceded",
+   "target": "khmer-empire",
+   "why": "Angkor grew out of the Chenla states.",
+   "confidence": "high"
+  },
+  {
+   "source": "jayavarman-ii-founds-khmer-empire",
+   "type": "began",
+   "target": "khmer-empire",
+   "why": "The traditional founding.",
+   "confidence": "high"
+  },
+  {
+   "source": "bhadravarman-my-son",
+   "type": "part_of",
+   "target": "champa",
+   "why": "A foundation of an early Cham king.",
+   "confidence": "high"
+  },
+  {
+   "source": "borobudur-completed",
+   "type": "part_of",
+   "target": "shailendra-dynasty",
+   "why": "The dynasty's greatest monument.",
+   "confidence": "high"
+  },
+  {
+   "source": "chudamani-vihara",
+   "type": "preceded",
+   "target": "chola-raids-on-srivijaya",
+   "why": "Good relations came first; the raid followed in 1025.",
+   "confidence": "high"
+  },
+  {
+   "source": "brihadisvara-temple",
+   "type": "part_of",
+   "target": "chola-empire",
+   "why": "Built by Rajaraja I.",
+   "confidence": "high"
+  }
+ ],
+ "journey": {
+  "id": "authorship-of-mamallapuram",
+  "title": "The Pallavas and the Dating of Mamallapuram",
+  "intro": "The monuments at Mamallapuram were carved in the 7th and early 8th centuries under the Pallava kings of Kanchipuram. Most scholars divide them among several kings. R. Nagaswamy attributed all of them to one, Rajasimha. This journey covers the main monuments, the inscriptions used to date them, and the Chalukya kingdom with which the Pallavas were at war.",
+  "closing": "The Shore Temple is securely attributed to Rajasimha. The rathas, the caves and the great relief are still debated, because their inscriptions give royal titles that more than one king may have used, and no dates.",
+  "question": "Which of these monuments can be dated from an inscription, and which only from style or royal titles?",
+  "stops": [
+   {
+    "items": [
+     "badami-cave-3"
+    ],
+    "narration": "Cave 3 at Badami, the Chalukya capital, has an inscription dated Shaka 500 (578/579 CE). It is the oldest firmly dated Hindu cave temple in India. No monument at Mamallapuram has a dated foundation inscription of this kind."
+   },
+   {
+    "items": [
+     "mandagapattu-cave-temple"
+    ],
+    "narration": "Mahendravarman I introduced rock-cut temples to the northern Tamil country. His inscription at Mandagapattu says the shrine was made without brick, timber, metal or mortar. It gives no year, so the temple is dated by his reign."
+   },
+   {
+    "items": [
+     "pallavas-capture-vatapi"
+    ],
+    "narration": "Narasimhavarman I, also called Mamalla, captured Vatapi (Badami) in about 642. Later Pallava grants regularly mention this victory. The inscriptions at Mamallapuram do not, and Nagaswamy uses this as evidence that Narasimhavarman did not build there."
+   },
+   {
+    "items": [
+     "carving-of-mamallapuram",
+     "descent-of-the-ganges-relief"
+    ],
+    "title": "The great relief",
+    "narration": "Two things about the relief are disputed. The subject is either Arjuna's penance or the descent of the Ganges. The date is either the mid-7th century, under Narasimhavarman I, or the reign of Rajasimha, about 690 to 728."
+   },
+   {
+    "items": [
+     "pancha-rathas"
+    ],
+    "narration": "The five rathas are usually credited to Narasimhavarman I, with work ending at his death in 668. The Dharmaraja Ratha, however, carries royal titles that also appear in Rajasimha's inscriptions at Kanchipuram. This is Nagaswamy's main evidence for the later date."
+   },
+   {
+    "items": [
+     "punjeri-sculptors-names"
+    ],
+    "narration": "Seven names are cut on a boulder at Punjeri, west of the town, in letters of about 700. One includes the title perunthachan, or master carver. They are probably the names of craftsmen who worked at the site."
+   },
+   {
+    "items": [
+     "shore-temple"
+    ],
+    "narration": "The Shore Temple is built of cut stone and is generally accepted as Rajasimha's work. An inscription of the Chola king Rajaraja I, about 300 years later, still calls one of its shrines Rajasimha Pallaveshvara."
+   },
+   {
+    "items": [
+     "vikramaditya-ii-inscription-kanchi",
+     "virupaksha-temple-pattadakal"
+    ],
+    "title": "Kanchipuram and Pattadakal",
+    "narration": "The Chalukya king Vikramaditya II captured Kanchipuram and recorded gifts to Rajasimha's Kailasanatha temple in a Kannada inscription there. His queen's Virupaksha temple at Pattadakal has a similar plan. Nagaswamy suggests that Pallava artists were taken there to build it."
+   },
+   {
+    "items": [
+     "nagaswamy-new-light"
+    ],
+    "narration": "Nagaswamy presented his argument for Rajasimha in a paper read on 6 February 1962. Most scholars still divide the monuments among several kings, but his reading of the inscriptions remains part of the debate."
+   }
+  ]
+ }
+}

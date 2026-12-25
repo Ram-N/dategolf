@@ -94,6 +94,9 @@
   "babylonian-conquest-jerusalem": [
     "neo-babylonian-empire"
   ],
+  "badami-cave-3-dedicated": [
+    "chalukyas-of-badami"
+  ],
   "battle-of-bannockburn": [
     "kingdom-of-england"
   ],
@@ -193,6 +196,9 @@
   "ceylon-independence": [
     "british-empire"
   ],
+  "chalukyas-occupy-kanchi": [
+    "chalukyas-of-badami"
+  ],
   "chandragupta-ii-vikramaditya": [
     "gupta-empire"
   ],
@@ -210,6 +216,10 @@
   ],
   "chola-rajaraja-peak": [
     "chola-empire"
+  ],
+  "cholas-defeat-last-pallava": [
+    "chola-empire",
+    "pallava-dynasty"
   ],
   "christianity-roman-empire": [
     "roman-empire"
@@ -366,6 +376,9 @@
     "delhi-sultanate",
     "tughlaq-dynasty"
   ],
+  "five-rathas-carved": [
+    "pallava-dynasty"
+  ],
   "french-revolution": [
     "kingdom-of-france"
   ],
@@ -414,6 +427,9 @@
   ],
   "great-plague-london": [
     "kingdom-of-england"
+  ],
+  "great-relief-carved": [
+    "pallava-dynasty"
   ],
   "great-schism": [
     "byzantine-empire"
@@ -524,6 +540,9 @@
   "julius-caesar-assassination": [
     "roman-republic"
   ],
+  "kailasanathar-temple-built": [
+    "pallava-dynasty"
+  ],
   "kalinga-war": [
     "maurya-empire"
   ],
@@ -556,6 +575,9 @@
   ],
   "mahmud-of-ghazni-accession": [
     "ghaznavid-empire"
+  ],
+  "mandagapattu-cave-temple": [
+    "pallava-dynasty"
   ],
   "mansa-musas-pilgrimage-to-mecca": [
     "mali-empire"
@@ -655,6 +677,12 @@
   "pachacuti-begins-inca-expansion": [
     "inca-empire"
   ],
+  "pallava-embassy-to-tang-china": [
+    "pallava-dynasty"
+  ],
+  "pallavas-capture-vatapi": [
+    "pallava-dynasty"
+  ],
   "paper-invented-china": [
     "han-dynasty"
   ],
@@ -688,9 +716,15 @@
   "ptolemaic-dynasty-founded": [
     "ptolemaic-kingdom"
   ],
+  "pulakeshin-ii-halts-harsha": [
+    "chalukyas-of-badami"
+  ],
   "punic-wars": [
     "carthage",
     "roman-republic"
+  ],
+  "punjeri-names-carved": [
+    "pallava-dynasty"
   ],
   "qin-unification-china": [
     "qin-dynasty"
@@ -755,6 +789,9 @@
   ],
   "shivaji-crowned-chhatrapati": [
     "maratha-empire"
+  ],
+  "shore-temple-built": [
+    "pallava-dynasty"
   ],
   "signing-of-treaty-westphalia": [
     "holy-roman-empire"
@@ -851,6 +888,9 @@
   ],
   "vijayanagara-empire-founded": [
     "vijayanagara-empire"
+  ],
+  "virupaksha-temple-pattadakal": [
+    "chalukyas-of-badami"
   ],
   "visigoths-sack-rome": [
     "roman-empire"

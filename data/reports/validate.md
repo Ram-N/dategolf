@@ -35,7 +35,7 @@
 | review | Legacy CSV rows with no accepted match and no triage outcome | pass |
 | review | Proposed events awaiting approval (not exported; manage.py approve <id>) | pass |
 | review | CSV rows triaged as duplicate / not recommended (incl. date conflicts) | 39 |
-| info | DateFlow-only events (excluded from DatePick and DateGolf) | 7 |
+| info | DateFlow-only events (excluded from DatePick and DateGolf) | 10 |
 | warning | Approximate event with no range (set-event-date --display): students see "c." with nothing to explain it | pass |
 | warning | Event with a range but not marked approximate (the range is then not exported) | pass |
 | warning | Span with a date note but not marked approximate (the note is then not exported) | pass |
@@ -67,8 +67,8 @@
 
 ## Counts
 
-- events: 525
-- time_spans: 206
+- events: 541
+- time_spans: 222
 - eras: 5
 - datelinks_keys: 28
 - datelinks_groups: 91
@@ -76,7 +76,7 @@
 - milestones: 16
 - daily_challenge_dates: 366
 - csv_rows: 310
-- significance_reviewed: 315
+- significance_reviewed: 347
 - significance_proposed: 0
 
 ## [review] CSV rows triaged as duplicate / not recommended (incl. date conflicts)
@@ -130,6 +130,9 @@
 - `lapita-voyagers-settle-remote-oceania` — -1000 · Lapita Voyagers Settle Remote Oceania — A process over two or three centuries (c. 1100–800 BCE)
 - `stonehenge-sarsen-circle-raised` — -2500 · Stonehenge's Sarsen Circle Raised — Sarsen phase c. 2600–2400 BCE; no single year
 - `polynesians-reach-rapa-nui` — 1200 · Polynesians Reach Rapa Nui — Radiocarbon range c. 1150–1250; no single year
+- `divya-prabandham-compiled` — 950 · Alvars' Hymns Gathered into the Divya Prabandham — Known only to the century (10th); 950 is its midpoint.
+- `five-rathas-carved` — 650 · Five Rathas Carved at Mamallapuram — Disputed between two reigns about a century apart.
+- `great-relief-carved` — 650 · Great Relief Carved at Mamallapuram — Disputed between two reigns about a century apart.
 
 ## [info] Entities with an actor but no location (e.g. events on the Moon or Mars)
 
@@ -167,12 +170,12 @@
 ## [info] Region labels in use, with their DateFlow lane
 
 - `Europe` — europe · 209 records
-- `South Asia` — south-asia · 156 records
+- `South Asia` — south-asia · 187 records
 - `East Asia` — east-asia · 76 records
 - `North America` — americas · 74 records
 - `Middle East` — middle-east · 67 records
 - `Africa` — africa · 61 records
-- `Global` — global · 42 records
+- `Global` — global · 43 records
 - `Southeast Asia` — east-asia · 21 records
 - `Oceania` — global · 10 records
 - `South America` — americas · 8 records
@@ -188,8 +191,8 @@
 
 ## [info] Counts changed since the legacy import
 
-- `events` — 343 at import -> 525 now
-- `time_spans` — 98 at import -> 206 now
+- `events` — 343 at import -> 541 now
+- `time_spans` — 98 at import -> 222 now
 - `datelinks_keys` — 26 at import -> 28 now
 - `datelinks_groups` — 83 at import -> 91 now
 - `datelinks_items` — 198 at import -> 218 now

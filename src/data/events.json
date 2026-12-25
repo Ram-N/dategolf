@@ -1846,6 +1846,25 @@
     "significance": "Began the life of the religious and political leader whose teachings unified the tribes of the Arabian Peninsula and gave rise to Islam, reshaping the spiritual and political map of the Middle East and beyond."
   },
   {
+    "id": "badami-cave-3-dedicated",
+    "name": "Badami Cave 3 Is Dedicated",
+    "year": 578,
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Badami cave temples",
+      "Mangalesha's Vishnu cave",
+      "Vatapi cave temple"
+    ],
+    "description": "At Badami, the Chalukya capital in the Deccan, Prince Mangalesha dedicates a cave temple to Vishnu, cut into a sandstone cliff and filled with large carved figures. An inscription records the dedication and its date, a rare certainty for buildings of this age.",
+    "difficulty": "hard",
+    "importance": 3,
+    "significance": "Because its date is certain, scholars use it as a fixed point for judging the age of other cave temples in the Deccan. It also shows the Chalukyas cutting large temples from rock a generation before the Pallava king Mahendravarman I did so."
+  },
+  {
     "id": "harsha-reign-begins",
     "name": "Harsha's Reign Begins",
     "year": 606,
@@ -1883,6 +1902,28 @@
     "importance": 5
   },
   {
+    "id": "mandagapattu-cave-temple",
+    "name": "Mahendravarman I Has the Mandagapattu Temple Cut from Rock",
+    "year": 615,
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Mandagapattu Tirumurti Temple",
+      "Mandagapattu inscription",
+      "Vichitrachitta's cave temple",
+      "Pallava rock-cut cave"
+    ],
+    "description": "The Pallava king Mahendravarman I has a shrine to Brahma, Shiva and Vishnu cut into a rocky hillside in the Tamil country. His Sanskrit inscription boasts that it was made without brick, timber, metal or mortar, the usual materials of temples that have since mostly perished.",
+    "difficulty": "hard",
+    "importance": 4,
+    "significance": "It is among the earliest dated stone temples in the Tamil country, and its inscription is valuable evidence that perishable temples came before it. Under later Pallava kings, stone building grew from simple caves to carved monoliths and full structural temples.",
+    "approximate": true,
+    "dateDisplay": "c. 600–630"
+  },
+  {
     "id": "pakal-becomes-ruler-of-palenque",
     "name": "Pakal the Great Becomes Ruler of Palenque",
     "year": 615,
@@ -1901,6 +1942,28 @@
     "difficulty": "hard",
     "importance": 4,
     "significance": "Pakal's long reign made Palenque one of the leading Classic Maya cities, and his inscriptions are among the longest Maya texts. The discovery of his tomb in 1952, with its jade mask and carved sarcophagus lid, transformed what was known about Maya kingship."
+  },
+  {
+    "id": "pulakeshin-ii-halts-harsha",
+    "name": "Pulakeshin II Halts Harsha at the Narmada",
+    "year": 618,
+    "categories": [
+      "War",
+      "Politics"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Battle of Narmada",
+      "Battle of the Narmada",
+      "Harsha defeated by Pulakeshin",
+      "Chalukya victory over Harsha"
+    ],
+    "description": "Harsha, the most powerful king in northern India, pushes south towards the Deccan and is beaten back by the Chalukya king Pulakeshin II. The Narmada River becomes the rough boundary between the two powers, leaving Pulakeshin free to turn against his southern neighbours, the Pallavas.",
+    "difficulty": "hard",
+    "importance": 4,
+    "significance": "The defeat checked Harsha's southward expansion and confirmed the Chalukyas as the leading power of the Deccan. For the rest of his reign the subcontinent had several strong rival kingdoms, with the Chalukyas and Pallavas competing for the south.",
+    "approximate": true,
+    "dateDisplay": "c. 618–619"
   },
   {
     "id": "hijra",
@@ -2026,6 +2089,120 @@
     "dateDisplay": "639–642 (invasion 639; Alexandria surrendered in 641 and was handed over in 642)"
   },
   {
+    "id": "pallavas-capture-vatapi",
+    "name": "Pallavas Capture the Chalukya Capital Vatapi",
+    "year": 642,
+    "categories": [
+      "War",
+      "Politics"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Battle of Vatapi",
+      "Sack of Badami",
+      "Narasimhavarman defeats Pulakeshin II",
+      "Vatapikonda"
+    ],
+    "description": "Avenging earlier Chalukya attacks on his father's kingdom, the Pallava king Narasimhavarman I sends an army deep into the Deccan and takes Vatapi, today's Badami. The Chalukya king Pulakeshin II, who once turned back Harsha, is thought to have died in the fighting.",
+    "difficulty": "hard",
+    "importance": 5,
+    "significance": "The victory made the Pallavas the leading power of the south for a time and threw the Chalukya kingdom into years of disorder. Narasimhavarman took the title 'Conqueror of Vatapi', and the feud between the two dynasties continued for another century.",
+    "approximate": true,
+    "dateDisplay": "c. 642"
+  },
+  {
+    "id": "five-rathas-carved",
+    "name": "Five Rathas Carved at Mamallapuram",
+    "year": 650,
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Pancha Rathas",
+      "Five Rathas",
+      "Pandava Rathas",
+      "Dharmaraja Ratha"
+    ],
+    "description": "At Mamallapuram, carvers shape five free-standing monuments from solid granite, each in the form of a different building. They are named after the Pandava brothers and Draupadi, though they have no known link with the Mahabharata. All were left unfinished, and they were never consecrated for worship.",
+    "difficulty": "hard",
+    "importance": 5,
+    "significance": "Each has a different plan and roof, copying buildings of wood and brick that have since vanished, so together they preserve a record of lost architecture. Their inscriptions are also central to the argument over which king made Mamallapuram.",
+    "dateflowOnly": true,
+    "approximate": true,
+    "dateDisplay": "c. 630–668, or c. 690–728",
+    "disputed": "Who made them is disputed. The usual view is Narasimhavarman I, with work stopping when he died in 668. R. Nagaswamy credits Narasimhavarman II (Rajasimha), because many royal titles on the Dharmaraja Ratha also appear in his inscriptions at Kanchipuram."
+  },
+  {
+    "id": "great-relief-carved",
+    "name": "Great Relief Carved at Mamallapuram",
+    "year": 650,
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Arjuna's Penance",
+      "Descent of the Ganges",
+      "Great Penance relief",
+      "Bhagiratha's Penance"
+    ],
+    "description": "Across two huge boulders at Mamallapuram, carvers create a crowd of gods, sages, animals and serpent spirits. A natural cleft between the rocks stands for a river, and water may once have run down it. Beside it, a thin man stands on one leg in prayer.",
+    "difficulty": "medium",
+    "importance": 5,
+    "significance": "It is among the most admired works of Indian sculpture, and a reminder that a masterpiece can keep its secrets. After more than a century of study, scholars still disagree about which story it tells and which king ordered it.",
+    "dateflowOnly": true,
+    "approximate": true,
+    "dateDisplay": "mid-7th century, or c. 690–728",
+    "disputed": "Two things are disputed. The story: Arjuna praying for Shiva's weapon, or Bhagiratha bringing the river Ganges down from heaven. The king: usually Narasimhavarman I, but R. Nagaswamy says Narasimhavarman II (Rajasimha)."
+  },
+  {
+    "id": "punjeri-names-carved",
+    "name": "Names Carved on the Rock at Punjeri",
+    "year": 700,
+    "categories": [
+      "Arts",
+      "Social"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Punjeri inscriptions",
+      "Punceri sculptors",
+      "Kevada Perunthachan",
+      "Sculptors of Mamallapuram"
+    ],
+    "description": "On a low rock at Punjeri, just west of Mamallapuram, seven names are cut in Tamil and Grantha letters. One man is called Perunthachan, or master carver, and another is a metalworker. They may well be some of the people who made the monuments nearby.",
+    "difficulty": "hard",
+    "importance": 3,
+    "significance": "Inscriptions of this age usually name kings, not workers. These few words are a rare trace of the craftspeople behind famous monuments, and a reminder that kings ordered such works but skilled men and women, mostly forgotten, made them.",
+    "approximate": true,
+    "dateDisplay": "c. 700"
+  },
+  {
+    "id": "kailasanathar-temple-built",
+    "name": "Kailasanathar Temple Built at Kanchipuram",
+    "year": 710,
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Kanchi Kailasanathar",
+      "Rajasimheshvara",
+      "Rajasimha's temple at Kanchi",
+      "Kailasanatha Temple Kanchipuram"
+    ],
+    "description": "In his capital, Kanchipuram, the Pallava king Narasimhavarman II, known as Rajasimha, builds a large sandstone temple to Shiva. A tall pyramid-shaped tower rises over the shrine, and dozens of small shrines line the courtyard wall, covered with sculpture and traces of painting.",
+    "difficulty": "hard",
+    "importance": 4,
+    "significance": "It showed how far southern temple building had moved from rock-cut caves to large structures of cut stone. Many art historians see its influence in the Virupaksha temple that the rival Chalukyas later built at Pattadakal, and in later Tamil temples.",
+    "approximate": true,
+    "dateDisplay": "c. 700–728"
+  },
+  {
     "id": "moors-invade-spain",
     "name": "Umayyad Conquest of Hispania Begins",
     "year": 711,
@@ -2069,6 +2246,47 @@
     "importance": 4
   },
   {
+    "id": "pallava-embassy-to-tang-china",
+    "name": "Pallava Embassy Reaches Tang China",
+    "year": 720,
+    "categories": [
+      "Politics",
+      "Exploration"
+    ],
+    "region": "Global",
+    "aliases": [
+      "Rajasimha's embassy to China",
+      "Narasimhavarman II and Emperor Xuanzong",
+      "Pallava envoys at the Tang court"
+    ],
+    "description": "Envoys from the Pallava king Narasimhavarman II reach the court of the Tang emperor Xuanzong. According to Chinese records, he offers to use his war elephants and cavalry against the Arabs and Tibetans, and the emperor grants him an honorary title. The two realms lie thousands of kilometres apart.",
+    "difficulty": "hard",
+    "importance": 3,
+    "significance": "It shows that southern India belonged to a wide diplomatic world stretching to China, not only to the rivalries of the peninsula. Sea routes across the Bay of Bengal carried monks, goods and ideas as well as envoys between Indian, Southeast Asian and Chinese ports."
+  },
+  {
+    "id": "shore-temple-built",
+    "name": "Shore Temple Built at Mamallapuram",
+    "year": 725,
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Shore Temple Mahabalipuram",
+      "Mamallapuram sea temple",
+      "Seven Pagodas",
+      "Pallava temple by the sea"
+    ],
+    "description": "At the port of Mamallapuram, on the Bay of Bengal, the Pallavas raise a temple from blocks of granite at the edge of the sea. Unlike the site's caves and monoliths, it is built rather than carved, with shrines to Shiva on either side of a reclining Vishnu.",
+    "difficulty": "medium",
+    "importance": 5,
+    "significance": "One of the oldest surviving structural stone temples in southern India, it points towards the great temple towers of the Cholas. With the site's caves, rathas and reliefs, it became part of a UNESCO World Heritage Site in 1984.",
+    "approximate": true,
+    "dateDisplay": "c. 700–728"
+  },
+  {
     "id": "woodblock-printing-china",
     "name": "Woodblock Printing Invented in China",
     "year": 730,
@@ -2109,6 +2327,49 @@
     "description": "Frankish leader Charles Martel defeats an advancing Muslim army at Tours in central France, halting the northward expansion of the Umayyad Caliphate into Western Europe. Many historians regard this battle as decisive in preserving Christianity as the dominant religion of Europe.",
     "difficulty": "medium",
     "importance": 4
+  },
+  {
+    "id": "chalukyas-occupy-kanchi",
+    "name": "Vikramaditya II Occupies the Pallava Capital Kanchi",
+    "year": 740,
+    "categories": [
+      "War",
+      "Politics"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Chalukya capture of Kanchipuram",
+      "Vikramaditya II takes Kanchi",
+      "Chalukya revenge for Vatapi"
+    ],
+    "description": "The Chalukya prince and later king Vikramaditya II defeats the young Pallava ruler Nandivarman II and enters Kanchipuram, a century after the Pallavas had taken his own dynasty's capital. An inscription he left in the Kailasanathar temple says he returned its treasures instead of looting it.",
+    "difficulty": "hard",
+    "importance": 3,
+    "significance": "It avenged the loss of Vatapi, but neither dynasty won lasting control of the other. The long rivalry strained both, and within about twenty years the Rashtrakutas had overthrown the Chalukyas. It also brought Chalukya rulers into close contact with Pallava architecture.",
+    "approximate": true,
+    "dateDisplay": "c. 730–742"
+  },
+  {
+    "id": "virupaksha-temple-pattadakal",
+    "name": "Virupaksha Temple Built at Pattadakal",
+    "year": 742,
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Lokeshvara temple",
+      "Lokamahadevi's temple",
+      "Pattadakal temple",
+      "Queen Lokamahadevi"
+    ],
+    "description": "At Pattadakal in the Deccan, the Chalukya queen Lokamahadevi builds a great temple to Shiva to celebrate her husband Vikramaditya II's victories over the Pallavas. Its plan resembles the temple of their rivals at Kanchipuram, and an inscription honours its architect, Gunda.",
+    "difficulty": "hard",
+    "importance": 4,
+    "significance": "It shows ideas travelling between enemies: the Chalukyas defeated the Pallavas and then adopted their style of building. The temple is still in use, and it is the largest of the Pattadakal monuments, now a UNESCO World Heritage Site.",
+    "approximate": true,
+    "dateDisplay": "c. 740–745"
   },
   {
     "id": "islamic-golden-age",
@@ -2258,6 +2519,28 @@
     "dateDisplay": "c. 882 (the date in the Primary Chronicle, compiled over two centuries later)"
   },
   {
+    "id": "cholas-defeat-last-pallava",
+    "name": "Aditya I Defeats the Last Major Pallava King",
+    "year": 897,
+    "categories": [
+      "War",
+      "Politics"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Death of Aparajita",
+      "Aparajitavarman defeated",
+      "Fall of the Pallavas",
+      "Chola conquest of Tondaimandalam"
+    ],
+    "description": "The Chola king Aditya I, whose family had served as lesser allies of the Pallavas, turns on his overlord Aparajita and kills him in battle. The Pallava heartland around Kanchipuram passes to the Cholas, ending a dynasty that had shaped the Tamil country for centuries.",
+    "difficulty": "hard",
+    "importance": 4,
+    "significance": "Control of the rich country around Kanchipuram helped turn the Cholas from a local power on the Kaveri into the leading kingdom of the Tamil region. Chola kings went on to develop the stone temple tradition the Pallavas had fostered.",
+    "approximate": true,
+    "dateDisplay": "c. 897"
+  },
+  {
     "id": "battle-of-bach-dang-938",
     "name": "Battle of Bạch Đằng Ends Chinese Rule in Vietnam",
     "year": 938,
@@ -2276,6 +2559,29 @@
     "difficulty": "hard",
     "importance": 5,
     "significance": "The victory ended about a thousand years of rule by Chinese dynasties over northern Vietnam, and Ngô Quyền founded an independent kingdom the next year. The same river saw later victories over Song and Mongol fleets, the last won with the same stake tactic."
+  },
+  {
+    "id": "divya-prabandham-compiled",
+    "name": "Alvars' Hymns Gathered into the Divya Prabandham",
+    "year": 950,
+    "categories": [
+      "Religion",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Nalayira Divya Prabandham",
+      "Four Thousand Sacred Hymns",
+      "Nathamuni collects the hymns",
+      "Tamil Vaishnava canon"
+    ],
+    "description": "According to Sri Vaishnava tradition, the teacher Nathamuni gathers the Tamil hymns of the Alvars, poet-saints devoted to Vishnu, into a collection of about four thousand verses and has them set to music. The songs of wandering poets become scripture to be sung in temples.",
+    "difficulty": "hard",
+    "importance": 4,
+    "significance": "The collection gave Tamil hymns a sacred standing beside Sanskrit scripture among Sri Vaishnavas, who still recite them in worship. Among its poets is Andal, the only woman counted among the twelve Alvars, whose verses are sung every winter.",
+    "dateflowOnly": true,
+    "approximate": true,
+    "dateDisplay": "10th century CE"
   },
   {
     "id": "chola-rajaraja-peak",
@@ -3899,6 +4205,26 @@
     "description": "Emperor Akbar introduces the Mansabdari system, a unified administrative and military ranking structure that integrates Mughal and Rajput nobles into a single imperial hierarchy. This administrative innovation provides the organizational backbone of the Mughal Empire at its height.",
     "difficulty": "hard",
     "importance": 5
+  },
+  {
+    "id": "tulsidas-begins-ramcharitmanas",
+    "name": "Tulsidas Begins the Ramcharitmanas",
+    "year": 1574,
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "Ramcharitmanas",
+      "Tulsi Ramayan",
+      "Hindi Ramayana",
+      "Awadhi retelling of the Ramayana"
+    ],
+    "description": "In Ayodhya, on the festival of Rama's birth, the poet Tulsidas begins retelling the story of Rama in Awadhi, a language of ordinary people in northern India, instead of Sanskrit. He names the day in the poem itself, a rare certainty among the devotional poets.",
+    "difficulty": "medium",
+    "importance": 5,
+    "significance": "It became one of the most widely known religious works in northern India, recited in homes and temples. Its verses also shaped the Ramlila, the yearly performances of Rama's story, and it remains a landmark of early Hindi literature."
   },
   {
     "id": "battle-of-haldighati",
@@ -8310,6 +8636,25 @@
     "description": "South Korea launches its first Five-Year Economic Development Plan under President Park Chung-hee, beginning a remarkable transformation from one of the world's poorest countries into a major industrial power within a generation. The 'Miracle on the Han River' becomes a model for rapid export-led development.",
     "difficulty": "hard",
     "importance": 5
+  },
+  {
+    "id": "nagaswamy-new-light",
+    "name": "Nagaswamy Credits One King with All of Mamallapuram",
+    "year": 1962,
+    "categories": [
+      "Culture"
+    ],
+    "region": "South Asia",
+    "aliases": [
+      "New Light on Mamallapuram",
+      "R. Nagaswamy's paper",
+      "Rajasimha theory"
+    ],
+    "description": "The archaeologist R. Nagaswamy reads a paper to the Archaeological Society of South India. Most scholars divide the monuments of Mamallapuram among several Pallava kings, but he argues from their inscriptions that a single king, Rajasimha, was responsible for them all.",
+    "difficulty": "hard",
+    "importance": 2,
+    "significance": "His argument reopened a question many thought settled, and scholars still have to answer it. It is also a good example of how history changes: the stones stayed the same, but someone read the words on them in a new way.",
+    "disputed": "His view remains a minority one. Critics answer that a king could add his titles to older monuments, or share a title with an earlier king."
   },
   {
     "id": "martin-luther-king-speech",

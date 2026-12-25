@@ -1,7 +1,7 @@
 {
   "counts": {
-    "events": 525,
-    "time_spans": 206,
+    "events": 541,
+    "time_spans": 222,
     "eras": 5,
     "datelinks_keys": 28,
     "datelinks_groups": 91,
@@ -9,7 +9,7 @@
     "milestones": 16,
     "daily_challenge_dates": 366,
     "csv_rows": 310,
-    "significance_reviewed": 315,
+    "significance_reviewed": 347,
     "significance_proposed": 0
   },
   "checks": [
@@ -371,7 +371,7 @@
     {
       "severity": "info",
       "check": "DateFlow-only events (excluded from DatePick and DateGolf)",
-      "count": 7,
+      "count": 10,
       "rows": [
         [
           "birth-of-buddha",
@@ -400,6 +400,18 @@
         [
           "polynesians-reach-rapa-nui",
           "1200 · Polynesians Reach Rapa Nui — Radiocarbon range c. 1150–1250; no single year"
+        ],
+        [
+          "divya-prabandham-compiled",
+          "950 · Alvars' Hymns Gathered into the Divya Prabandham — Known only to the century (10th); 950 is its midpoint."
+        ],
+        [
+          "five-rathas-carved",
+          "650 · Five Rathas Carved at Mamallapuram — Disputed between two reigns about a century apart."
+        ],
+        [
+          "great-relief-carved",
+          "650 · Great Relief Carved at Mamallapuram — Disputed between two reigns about a century apart."
         ]
       ]
     },
@@ -626,7 +638,7 @@
         ],
         [
           "South Asia",
-          "south-asia · 156 records"
+          "south-asia · 187 records"
         ],
         [
           "East Asia",
@@ -646,7 +658,7 @@
         ],
         [
           "Global",
-          "global · 42 records"
+          "global · 43 records"
         ],
         [
           "Southeast Asia",
@@ -748,11 +760,11 @@
       "rows": [
         [
           "events",
-          "343 at import -> 525 now"
+          "343 at import -> 541 now"
         ],
         [
           "time_spans",
-          "98 at import -> 206 now"
+          "98 at import -> 222 now"
         ],
         [
           "datelinks_keys",

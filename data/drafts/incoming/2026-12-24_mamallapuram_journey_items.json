@@ -1,0 +1,240 @@
+{
+  "origin": "ai_drafted:claude-opus-5-6 from a contributor's pack",
+  "about": "The six new items the contributor's Mamallapuram journey needs, checked against Wikipedia and Nagaswamy's book.",
+  "events": [
+    {
+      "id": "badami-cave-3-dedicated",
+      "name": "Badami Cave 3 Is Dedicated",
+      "year": 578,
+      "approximate": false,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Badami cave temples",
+        "Mangalesha's Vishnu cave",
+        "Vatapi cave temple"
+      ],
+      "description": "At Badami, the Chalukya capital in the Deccan, Prince Mangalesha dedicates a cave temple to Vishnu, cut into a sandstone cliff and filled with large carved figures. An inscription records the dedication and its date, a rare certainty for buildings of this age.",
+      "difficulty": "hard",
+      "importance": 3,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Badami_cave_temples",
+      "note": "From the contributor's pack. Shaka 500 = 578/579 CE; one reading gives 1 November 578. CLAIM CHANGED: the pack (and Wikipedia) call it India's oldest firmly dated Hindu cave temple, but Udayagiri Cave 6 has an inscription of c. 401.",
+      "significance": "Because its date is certain, scholars use it as a fixed point for judging the age of other cave temples in the Deccan. It also shows the Chalukyas cutting large temples from rock a generation before the Pallava king Mahendravarman I did so."
+    },
+    {
+      "id": "five-rathas-carved",
+      "name": "Five Rathas Carved at Mamallapuram",
+      "year": 650,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Pancha Rathas",
+        "Five Rathas",
+        "Pandava Rathas",
+        "Dharmaraja Ratha"
+      ],
+      "description": "At Mamallapuram, carvers shape five free-standing monuments from solid granite, each in the form of a different building. They are named after the Pandava brothers and Draupadi, though they have no known link with the Mahabharata. All were left unfinished, and they were never consecrated for worship.",
+      "difficulty": "hard",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": [
+        "https://en.wikipedia.org/wiki/Pancha_Rathas",
+        {
+          "kind": "book",
+          "title": "R. Nagaswamy, Mamallapuram (Oxford University Press), 'The Rathas'",
+          "url": "https://tamilartsacademy.com/books/Mahabalipuram/chapter08.html"
+        }
+      ],
+      "note": "From the contributor's pack. DateFlow-only: the views are a century apart; 650 follows the usual one. 'Temples' changed to 'monuments' (never consecrated); 'from the top down' dropped (not in the source).",
+      "significance": "Each has a different plan and roof, copying buildings of wood and brick that have since vanished, so together they preserve a record of lost architecture. Their inscriptions are also central to the argument over which king made Mamallapuram.",
+      "date_display": "c. 630–668, or c. 690–728",
+      "disputed": "Who made them is disputed. The usual view is Narasimhavarman I, with work stopping when he died in 668. R. Nagaswamy credits Narasimhavarman II (Rajasimha), because many royal titles on the Dharmaraja Ratha also appear in his inscriptions at Kanchipuram."
+    },
+    {
+      "id": "great-relief-carved",
+      "name": "Great Relief Carved at Mamallapuram",
+      "year": 650,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Arjuna's Penance",
+        "Descent of the Ganges",
+        "Great Penance relief",
+        "Bhagiratha's Penance"
+      ],
+      "description": "Across two huge boulders at Mamallapuram, carvers create a crowd of gods, sages, animals and serpent spirits. A natural cleft between the rocks stands for a river, and water may once have run down it. Beside it, a thin man stands on one leg in prayer.",
+      "difficulty": "medium",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": [
+        "https://en.wikipedia.org/wiki/Descent_of_the_Ganges_(Mahabalipuram)",
+        {
+          "kind": "book",
+          "title": "R. Nagaswamy, Mamallapuram (Oxford University Press), 'New Light on Mamallapuram'",
+          "url": "https://tamilartsacademy.com/books/Mahabalipuram/chapter01.html"
+        }
+      ],
+      "note": "From the contributor's pack. DateFlow-only, like the rathas. The pack cites Michael Rabe for the mid-7th century; that review couldn't be opened, so he isn't named. 'One of the largest in the world' dropped (not in the source).",
+      "significance": "It is among the most admired works of Indian sculpture, and a reminder that a masterpiece can keep its secrets. After more than a century of study, scholars still disagree about which story it tells and which king ordered it.",
+      "date_display": "mid-7th century, or c. 690–728",
+      "disputed": "Two things are disputed. The story: Arjuna praying for Shiva's weapon, or Bhagiratha bringing the river Ganges down from heaven. The king: usually Narasimhavarman I, but R. Nagaswamy says Narasimhavarman II (Rajasimha)."
+    },
+    {
+      "id": "punjeri-names-carved",
+      "name": "Names Carved on the Rock at Punjeri",
+      "year": 700,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Social"
+      ],
+      "aliases": [
+        "Punjeri inscriptions",
+        "Punceri sculptors",
+        "Kevada Perunthachan",
+        "Sculptors of Mamallapuram"
+      ],
+      "description": "On a low rock at Punjeri, just west of Mamallapuram, seven names are cut in Tamil and Grantha letters. One man is called Perunthachan, or master carver, and another is a metalworker. They may well be some of the people who made the monuments nearby.",
+      "difficulty": "hard",
+      "importance": 3,
+      "countries": [
+        "IN"
+      ],
+      "source": {
+        "kind": "book",
+        "title": "R. Nagaswamy, Mamallapuram (Oxford University Press), 'Artists and Their Materials'",
+        "url": "https://tamilartsacademy.com/books/Mahabalipuram/chapter03.html"
+      },
+      "note": "From the contributor's pack. One source only. Nagaswamy says it is 'certain' that these are the Mamallapuram artists; the labels give only names, so the text says 'may well be'. 'Dated by letter style' dropped: he gives c. 700 without saying why.",
+      "significance": "Inscriptions of this age usually name kings, not workers. These few words are a rare trace of the craftspeople behind famous monuments, and a reminder that kings ordered such works but skilled men and women, mostly forgotten, made them.",
+      "date_display": "c. 700"
+    },
+    {
+      "id": "virupaksha-temple-pattadakal",
+      "name": "Virupaksha Temple Built at Pattadakal",
+      "year": 742,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Lokeshvara temple",
+        "Lokamahadevi's temple",
+        "Pattadakal temple",
+        "Queen Lokamahadevi"
+      ],
+      "description": "At Pattadakal in the Deccan, the Chalukya queen Lokamahadevi builds a great temple to Shiva to celebrate her husband Vikramaditya II's victories over the Pallavas. Its plan resembles the temple of their rivals at Kanchipuram, and an inscription honours its architect, Gunda.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pattadakal",
+      "note": "From the contributor's pack. Also spelled Lokmahadevi or Lokadevi. The resemblance to the Kailasanathar is widely noted; that Pallava artists were taken there is Nagaswamy's suggestion, so it's only in the journey, labelled as his.",
+      "significance": "It shows ideas travelling between enemies: the Chalukyas defeated the Pallavas and then adopted their style of building. The temple is still in use, and it is the largest of the Pattadakal monuments, now a UNESCO World Heritage Site.",
+      "date_display": "c. 740–745"
+    },
+    {
+      "id": "nagaswamy-new-light",
+      "name": "Nagaswamy Credits One King with All of Mamallapuram",
+      "year": 1962,
+      "approximate": false,
+      "region": "South Asia",
+      "categories": [
+        "Culture"
+      ],
+      "aliases": [
+        "New Light on Mamallapuram",
+        "R. Nagaswamy's paper",
+        "Rajasimha theory"
+      ],
+      "description": "The archaeologist R. Nagaswamy reads a paper to the Archaeological Society of South India. Most scholars divide the monuments of Mamallapuram among several Pallava kings, but he argues from their inscriptions that a single king, Rajasimha, was responsible for them all.",
+      "difficulty": "hard",
+      "importance": 2,
+      "countries": [
+        "IN"
+      ],
+      "source": {
+        "kind": "book",
+        "title": "R. Nagaswamy, Mamallapuram (Oxford University Press), 'New Light on Mamallapuram'",
+        "url": "https://tamilartsacademy.com/books/Mahabalipuram/chapter01.html"
+      },
+      "note": "From the contributor's pack. Read on 6 February 1962, confirmed in the book. No links: nothing on the timeline is close to it in time.",
+      "significance": "His argument reopened a question many thought settled, and scholars still have to answer it. It is also a good example of how history changes: the stones stayed the same, but someone read the words on them in a new way.",
+      "disputed": "His view remains a minority one. Critics answer that a king could add his titles to older monuments, or share a title with an earlier king."
+    }
+  ],
+  "spans": [],
+  "links": [
+    {
+      "source": "badami-cave-3-dedicated",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "A Chalukya prince dedicated the cave in the dynasty's capital.",
+      "confidence": "high"
+    },
+    {
+      "source": "five-rathas-carved",
+      "type": "part_of",
+      "target": "carving-of-mamallapuram",
+      "why": "The rathas are among the site's best-known monuments.",
+      "confidence": "high"
+    },
+    {
+      "source": "great-relief-carved",
+      "type": "part_of",
+      "target": "carving-of-mamallapuram",
+      "why": "The relief is the largest carved scene at the site.",
+      "confidence": "high"
+    },
+    {
+      "source": "punjeri-names-carved",
+      "type": "part_of",
+      "target": "carving-of-mamallapuram",
+      "why": "The names are probably those of craftsmen who worked at the site.",
+      "confidence": "medium"
+    },
+    {
+      "source": "virupaksha-temple-pattadakal",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "A Chalukya queen built the temple.",
+      "confidence": "high"
+    },
+    {
+      "source": "chalukyas-occupy-kanchi",
+      "type": "contributed_to",
+      "target": "virupaksha-temple-pattadakal",
+      "why": "The temple was built to celebrate Vikramaditya II's victories over the Pallavas.",
+      "confidence": "high"
+    },
+    {
+      "source": "kailasanathar-temple-built",
+      "type": "influenced",
+      "target": "virupaksha-temple-pattadakal",
+      "why": "The Pattadakal temple's plan follows that of the Kailasanathar at Kanchipuram.",
+      "confidence": "high"
+    }
+  ]
+}

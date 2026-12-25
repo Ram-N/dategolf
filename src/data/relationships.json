@@ -3658,6 +3658,251 @@
       "target": "slavery-convention",
       "why": "The League's Temporary Slavery Commission prepared the treaty its members signed.",
       "confidence": "high"
+    },
+    {
+      "source": "harsha-reign-begins",
+      "type": "preceded",
+      "target": "pulakeshin-ii-halts-harsha",
+      "why": "Harsha built a northern empire after his accession, then met his limit against Pulakeshin II in the Deccan.",
+      "confidence": "high"
+    },
+    {
+      "source": "pulakeshin-ii-halts-harsha",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "The victory was the most celebrated success of the Chalukya king Pulakeshin II.",
+      "confidence": "high"
+    },
+    {
+      "source": "mandagapattu-cave-temple",
+      "type": "part_of",
+      "target": "reign-of-mahendravarman-i",
+      "why": "Mahendravarman I commissioned the shrine and named himself in its inscription.",
+      "confidence": "high"
+    },
+    {
+      "source": "reign-of-mahendravarman-i",
+      "type": "part_of",
+      "target": "pallava-dynasty",
+      "why": "Mahendravarman I was one of the dynasty's leading kings.",
+      "confidence": "high"
+    },
+    {
+      "source": "reign-of-mahendravarman-i",
+      "type": "preceded",
+      "target": "reign-of-narasimhavarman-i",
+      "why": "Narasimhavarman I succeeded his father Mahendravarman I.",
+      "confidence": "high"
+    },
+    {
+      "source": "reign-of-narasimhavarman-i",
+      "type": "part_of",
+      "target": "pallava-dynasty",
+      "why": "Pallava military power reached its height under Narasimhavarman I.",
+      "confidence": "high"
+    },
+    {
+      "source": "pallavas-capture-vatapi",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-i",
+      "why": "The capture of Vatapi was Narasimhavarman I's greatest victory.",
+      "confidence": "high"
+    },
+    {
+      "source": "reign-of-narasimhavarman-ii",
+      "type": "part_of",
+      "target": "pallava-dynasty",
+      "why": "Narasimhavarman II was the dynasty's great builder of structural temples.",
+      "confidence": "high"
+    },
+    {
+      "source": "carving-of-mamallapuram",
+      "type": "part_of",
+      "target": "pallava-dynasty",
+      "why": "The monuments were made under Pallava kings, though scholars dispute which ones.",
+      "confidence": "high"
+    },
+    {
+      "source": "shore-temple-built",
+      "type": "part_of",
+      "target": "carving-of-mamallapuram",
+      "why": "The Shore Temple is the best-known built temple among the site's mostly rock-cut monuments.",
+      "confidence": "high"
+    },
+    {
+      "source": "shore-temple-built",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-ii",
+      "why": "The temple is usually credited to Narasimhavarman II.",
+      "confidence": "medium"
+    },
+    {
+      "source": "kailasanathar-temple-built",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-ii",
+      "why": "Narasimhavarman II founded the temple in his capital and recorded his titles on it.",
+      "confidence": "high"
+    },
+    {
+      "source": "chalukyas-occupy-kanchi",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "Vikramaditya II's capture of Kanchi was a high point of the later Badami Chalukyas.",
+      "confidence": "high"
+    },
+    {
+      "source": "tamil-bhakti-movement",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "The Tamil poet-saints were the earliest major wave of devotional poetry.",
+      "confidence": "high"
+    },
+    {
+      "source": "tamil-bhakti-movement",
+      "type": "contributed_to",
+      "target": "divya-prabandham-compiled",
+      "why": "The Alvars composed the hymns that Nathamuni is said to have collected.",
+      "confidence": "high"
+    },
+    {
+      "source": "divya-prabandham-compiled",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "The collection turned the Alvars' devotional songs into a sacred Tamil canon.",
+      "confidence": "high"
+    },
+    {
+      "source": "ramanuja",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Ramanuja gave devotion to a personal God a philosophical foundation.",
+      "confidence": "high"
+    },
+    {
+      "source": "basava",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Basava's Kannada poems carried Shiva devotion to ordinary people in the Deccan.",
+      "confidence": "high"
+    },
+    {
+      "source": "kabir",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Kabir sang of a God without form, beyond both Hindu and Muslim ritual.",
+      "confidence": "high"
+    },
+    {
+      "source": "chaitanya",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Chaitanya spread communal singing to Krishna through Bengal and Odisha.",
+      "confidence": "high"
+    },
+    {
+      "source": "mirabai",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Mirabai's songs to Krishna are among the best loved of northern devotional poetry.",
+      "confidence": "high"
+    },
+    {
+      "source": "tulsidas-begins-ramcharitmanas",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Tulsidas brought devotion to Rama to a wide audience in everyday Awadhi.",
+      "confidence": "high"
+    },
+    {
+      "source": "appar-active",
+      "type": "part_of",
+      "target": "tamil-bhakti-movement",
+      "why": "Appar was one of the leading Shaiva poets of the Tamil movement.",
+      "confidence": "high"
+    },
+    {
+      "source": "sambandar-active",
+      "type": "part_of",
+      "target": "tamil-bhakti-movement",
+      "why": "Sambandar was one of the leading Shaiva poets of the Tamil movement.",
+      "confidence": "high"
+    },
+    {
+      "source": "andal-periyalvar-tirumangai",
+      "type": "part_of",
+      "target": "tamil-bhakti-movement",
+      "why": "All three belong to the Alvars, the movement's Vaishnava poets.",
+      "confidence": "high"
+    },
+    {
+      "source": "badami-cave-3-dedicated",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "A Chalukya prince dedicated the cave in the dynasty's capital.",
+      "confidence": "high"
+    },
+    {
+      "source": "five-rathas-carved",
+      "type": "part_of",
+      "target": "carving-of-mamallapuram",
+      "why": "The rathas are among the site's best-known monuments.",
+      "confidence": "high"
+    },
+    {
+      "source": "great-relief-carved",
+      "type": "part_of",
+      "target": "carving-of-mamallapuram",
+      "why": "The relief is the largest carved scene at the site.",
+      "confidence": "high"
+    },
+    {
+      "source": "punjeri-names-carved",
+      "type": "part_of",
+      "target": "carving-of-mamallapuram",
+      "why": "The names are probably those of craftsmen who worked at the site.",
+      "confidence": "medium"
+    },
+    {
+      "source": "cholas-defeat-last-pallava",
+      "type": "ended",
+      "target": "pallava-dynasty",
+      "why": "Aparajita's defeat and death ended Pallava rule, and the Cholas absorbed the Kanchipuram region.",
+      "confidence": "high"
+    },
+    {
+      "source": "cholas-defeat-last-pallava",
+      "type": "part_of",
+      "target": "chola-empire",
+      "why": "Taking the Pallava heartland was a major step in the early Cholas' expansion.",
+      "confidence": "high"
+    },
+    {
+      "source": "pallava-embassy-to-tang-china",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-ii",
+      "why": "Narasimhavarman II sent the embassy to Emperor Xuanzong's court.",
+      "confidence": "high"
+    },
+    {
+      "source": "virupaksha-temple-pattadakal",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "A Chalukya queen built the temple.",
+      "confidence": "high"
+    },
+    {
+      "source": "chalukyas-occupy-kanchi",
+      "type": "contributed_to",
+      "target": "virupaksha-temple-pattadakal",
+      "why": "The temple was built to celebrate Vikramaditya II's victories over the Pallavas.",
+      "confidence": "high"
+    },
+    {
+      "source": "kailasanathar-temple-built",
+      "type": "influenced",
+      "target": "virupaksha-temple-pattadakal",
+      "why": "The Pattadakal temple's plan follows that of the Kailasanathar at Kanchipuram.",
+      "confidence": "high"
     }
   ]
 }

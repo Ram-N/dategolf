@@ -1,0 +1,383 @@
+{
+  "origin": "ai_drafted:claude-opus-5-6",
+  "about": "The Bhakti movement, from the Tamil poet-saints to Tulsidas. Merged with the contributor's list.",
+  "events": [
+    {
+      "id": "divya-prabandham-compiled",
+      "name": "Alvars' Hymns Gathered into the Divya Prabandham",
+      "year": 950,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Arts"
+      ],
+      "aliases": [
+        "Nalayira Divya Prabandham",
+        "Four Thousand Sacred Hymns",
+        "Nathamuni collects the hymns",
+        "Tamil Vaishnava canon"
+      ],
+      "description": "According to Sri Vaishnava tradition, the teacher Nathamuni gathers the Tamil hymns of the Alvars, poet-saints devoted to Vishnu, into a collection of about four thousand verses and has them set to music. The songs of wandering poets become scripture to be sung in temples.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Naalayira_Divya_Prabandham",
+      "note": "RECOMMEND dateflow-only: known only to the century (Nathamuni's dates vary from 824-924 to the later 10th century); 950 is just its midpoint. The story of the lost hymns' recovery is tradition.",
+      "significance": "The collection gave Tamil hymns a sacred standing beside Sanskrit scripture among Sri Vaishnavas, who still recite them in worship. Among its poets is Andal, the only woman counted among the twelve Alvars, whose verses are sung every winter.",
+      "date_display": "10th century CE"
+    },
+    {
+      "id": "tulsidas-begins-ramcharitmanas",
+      "name": "Tulsidas Begins the Ramcharitmanas",
+      "year": 1574,
+      "approximate": false,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Ramcharitmanas",
+        "Tulsi Ramayan",
+        "Hindi Ramayana",
+        "Awadhi retelling of the Ramayana"
+      ],
+      "description": "In Ayodhya, on the festival of Rama's birth, the poet Tulsidas begins retelling the story of Rama in Awadhi, a language of ordinary people in northern India, instead of Sanskrit. He names the day in the poem itself, a rare certainty among the devotional poets.",
+      "difficulty": "medium",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ramcharitmanas",
+      "note": "The poem gives Vikram Samvat 1631 = 1574 CE. This is when he BEGAN; completion is traditionally put a couple of years later, partly at Varanasi.",
+      "significance": "It became one of the most widely known religious works in northern India, recited in homes and temples. Its verses also shaped the Ramlila, the yearly performances of Rama's story, and it remains a landmark of early Hindi literature."
+    }
+  ],
+  "spans": [
+    {
+      "id": "bhakti-movement",
+      "kind": "period",
+      "name": "Bhakti Movement",
+      "start_year": 500,
+      "end_year": 1700,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Culture",
+        "Arts"
+      ],
+      "description": "Many waves of devotional religion across India, in which poet-saints sang of personal love for God in everyday languages. It began in the Tamil country and later flourished in the Deccan and the north. It was never one organised movement.",
+      "importance": 7,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bhakti_movement",
+      "note": "Both ends are conventional. Historians debate whether it is one movement spreading from south to north or several separate ones, and whether 'movement' is the right word. The word bhakti is far older.",
+      "significance": "Its poets gave many Indian languages some of their best-loved literature, and their songs are still sung. Many taught that devotion mattered more than birth or ritual, and some openly criticised caste, though how far this changed society is debated.",
+      "date_display": "c. 500–1700 (no agreed limits)",
+      "disputed": "Historians disagree about whether this was one movement that spread from the Tamil south to the north, or several that arose separately in different regions."
+    },
+    {
+      "id": "tamil-bhakti-movement",
+      "kind": "period",
+      "name": "Tamil Bhakti Movement",
+      "start_year": 500,
+      "end_year": 900,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Arts"
+      ],
+      "description": "The Tamil poet-saints who sang to Vishnu (the Alvars) and Shiva (the Nayanars), travelling between temples in the lands of the Pallavas and Pandyas.",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alvars",
+      "note": "Merged: the contributor's name and dates replace our 'Age of the Alvars and Nayanars' (550-900). Individual saints' dates are contested by centuries (Lochtefeld puts Nammalvar in the 10th). The source covers only the Alvars; add the Nayanars article as a second source.",
+      "significance": "Their hymns helped make temples centres of shared worship in the Tamil country, and strengthened Hindu devotion at a time when Buddhism and Jainism were also strong there. Later Vaishnava and Shaiva teachers treated the poems as sacred texts.",
+      "date_display": "c. 500–900",
+      "disputed": "The poets' dates are disputed, in some cases by a century or more. Few can be tied to a dated king or inscription, so scholars rely on clues in the hymns and on life stories written much later."
+    },
+    {
+      "id": "ramanuja",
+      "kind": "period",
+      "name": "Ramanuja",
+      "start_year": 1077,
+      "end_year": 1157,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Philosophy"
+      ],
+      "description": "The Tamil philosopher and Sri Vaishnava teacher who argued that the soul and the world are real and depend on a personal God, and that devotion leads to liberation.",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ramanuja",
+      "note": "DECIDE which dates to draw. Tradition gives a 120-year life; 1077-1157 is Carman's estimate, itself called unverifiable.",
+      "significance": "Ramanuja gave devotion a philosophical foundation, answering the view that ultimate reality has no qualities. His school, Vishishtadvaita, became central to Sri Vaishnavism and an important influence on later Vaishnava thinkers in other parts of India.",
+      "date_display": "1017–1137 by tradition; c. 1077–1157 in some modern studies",
+      "person": true,
+      "role": "Philosopher and Sri Vaishnava teacher",
+      "disputed": "His dates are disputed. Tradition gives 1017 to 1137, a life of 120 years. Some modern scholars suggest about 1077 to 1157, which is what the bar shows, but that can't be proved either."
+    },
+    {
+      "id": "basava",
+      "kind": "period",
+      "name": "Basava",
+      "start_year": 1131,
+      "end_year": 1167,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Social"
+      ],
+      "description": "A Kannada poet and minister at the court of King Bijjala II at Kalyana, and a leading figure of the Lingayat (Virashaiva) community. His short poems are called vachanas.",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Basava",
+      "note": "CHECK: Wikipedia now gives 1131-1196; 1167 is the older usual death date. Most stories of him come from later religious texts. Whether Lingayats are a separate religion is a live political question, so the text says 'community'.",
+      "significance": "Basava and his fellow poets rejected caste distinctions and temple ritual, and wrote in plain Kannada that anyone could follow. The Lingayat community, which honours him as its great teacher, remains one of the largest in Karnataka.",
+      "date_display": "c. 1131–1167 (some say 1196)",
+      "person": true,
+      "role": "Kannada poet and reformer",
+      "disputed": "The year of his death is disputed: some accounts give 1167, others 1196."
+    },
+    {
+      "id": "kabir",
+      "kind": "period",
+      "name": "Kabir",
+      "start_year": 1440,
+      "end_year": 1518,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Arts"
+      ],
+      "description": "A poet from a family of Muslim weavers in Varanasi, whose blunt verses mocked empty ritual among Hindus and Muslims alike.",
+      "importance": 5,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kabir",
+      "note": "GENUINELY DISPUTED: scholars split between the two ranges, so the bar shows only one of them. A good first test for a 'disputed' marker.",
+      "significance": "His verses passed from singer to singer in many versions, and hundreds were included in the Sikh scripture, the Guru Granth Sahib. Hindus, Muslims and Sikhs have all honoured him, and a religious community, the Kabir Panth, follows his teaching.",
+      "date_display": "c. 1398–1448 or c. 1440–1518",
+      "person": true,
+      "role": "Poet-saint",
+      "disputed": "Scholars disagree about when he lived. Some favour about 1398 to 1448, others about 1440 to 1518, which is what the bar shows."
+    },
+    {
+      "id": "chaitanya",
+      "kind": "period",
+      "name": "Chaitanya",
+      "start_year": 1486,
+      "end_year": 1534,
+      "approximate": false,
+      "region": "South Asia",
+      "categories": [
+        "Religion"
+      ],
+      "description": "The Bengali saint who spread the ecstatic public singing of Krishna's names, and whose followers founded Gaudiya Vaishnavism.",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chaitanya_Mahaprabhu",
+      "note": "Birth 18 February 1486, from the Chaitanya Charitamrita. Death usually June 1534; a few sources say 1533 or earlier.",
+      "significance": "Chaitanya's followers made devotion to Krishna a major force in Bengal and Odisha and helped develop Vrindavan as a place of pilgrimage. The tradition reached a worldwide audience in the twentieth century through the Hare Krishna movement.",
+      "person": true,
+      "role": "Bengali Krishna saint"
+    },
+    {
+      "id": "mirabai",
+      "kind": "period",
+      "name": "Mirabai",
+      "start_year": 1498,
+      "end_year": 1546,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Arts"
+      ],
+      "description": "A Rajput princess of Rajasthan remembered for songs of love for Krishna, and for defying her royal in-laws to live as a devotee.",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mirabai",
+      "note": "Evidence is scanty: death dates run from 1546 to 1573, and much of her life is legend. Few songs can be securely attributed to her.",
+      "significance": "Songs in Mirabai's name are still sung across northern India, though many were composed by others. Her story of choosing devotion over royal duty has made her one of the best-known women of the devotional tradition.",
+      "date_display": "c. 1498–1546",
+      "person": true,
+      "role": "Devotional poet"
+    },
+    {
+      "id": "appar-active",
+      "kind": "period",
+      "name": "Appar Sings to Shiva",
+      "start_year": 600,
+      "end_year": 650,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Arts"
+      ],
+      "description": "The years when the Tamil poet-saint Appar is thought to have been active. Tradition says he left Jainism for the worship of Shiva and then converted the Pallava king Mahendravarman I. The full story is told in a 12th-century text, some five centuries later.",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Appar",
+      "note": "From the contributor's list. The conversion is hagiography (Periya Puranam); identifying its king with Mahendravarman I is an inference. These are ACTIVE years, not a lifespan, so not marked as a person: the People row would work out a false age.",
+      "significance": "Appar's hymns became part of the Tevaram, the core of Tamil Shaiva scripture, and are still sung in temples. The story of his conversion shows how later generations remembered the rivalry between Shaivism and Jainism in the Tamil country.",
+      "date_display": "active c. 600–650; some scholars say from the late 6th century"
+    },
+    {
+      "id": "sambandar-active",
+      "kind": "period",
+      "name": "Sambandar Sings to Shiva",
+      "start_year": 600,
+      "end_year": 700,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Arts"
+      ],
+      "description": "The years when the Tamil poet-saint Sambandar, a younger contemporary of Appar, is thought to have been active. Tradition remembers him as a child prodigy who died young.",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sambandar",
+      "note": "The contributor withdrew c. 640-655 (no source) on 2026-12-24; '7th century' is as close as the sources get. Not a lifespan, so not marked as a person.",
+      "significance": "Sambandar's hymns open the collected Tamil Shaiva scriptures, and an inscription of the Chola king Rajaraja I names him alongside Appar. By then the poets had become honoured figures of temple worship, centuries after they sang.",
+      "date_display": "7th century",
+      "disputed": "No secure years are known, so the bar covers the whole 7th century, not his life. Tradition says he died at sixteen, a younger contemporary of Appar."
+    },
+    {
+      "id": "andal-periyalvar-tirumangai",
+      "kind": "period",
+      "name": "Andal, Periyalvar and Tirumangai Alvar",
+      "start_year": 700,
+      "end_year": 800,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Religion",
+        "Arts"
+      ],
+      "description": "Three of the twelve Alvars, Tamil poet-saints devoted to Vishnu. Andal is the only woman among them; tradition makes Periyalvar her adoptive father. Tirumangai's hymns praise temples of the Pallava country.",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alvars",
+      "note": "From the contributor's list. Known only to about a century. Lochtefeld puts Tirumangai in the 9th; one estimate gives 776. Grouped so that no saint gets a falsely precise bar.",
+      "significance": "Andal's Tiruppavai is still sung each winter in the month of Margazhi, and she is worshipped as a goddess in many Vishnu temples. Tirumangai's many hymns link the poets' devotion to particular temples, some of them in Pallava towns.",
+      "date_display": "8th century by many estimates; some scholars say 9th",
+      "disputed": "Their dates are disputed. Many estimates place all three in the 8th century, but some scholars put Tirumangai and others in the 9th. Traditional accounts place the Alvars thousands of years earlier."
+    }
+  ],
+  "links": [
+    {
+      "source": "tamil-bhakti-movement",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "The Tamil poet-saints were the earliest major wave of devotional poetry.",
+      "confidence": "high"
+    },
+    {
+      "source": "tamil-bhakti-movement",
+      "type": "contributed_to",
+      "target": "divya-prabandham-compiled",
+      "why": "The Alvars composed the hymns that Nathamuni is said to have collected.",
+      "confidence": "high"
+    },
+    {
+      "source": "divya-prabandham-compiled",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "The collection turned the Alvars' devotional songs into a sacred Tamil canon.",
+      "confidence": "high"
+    },
+    {
+      "source": "ramanuja",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Ramanuja gave devotion to a personal God a philosophical foundation.",
+      "confidence": "high"
+    },
+    {
+      "source": "basava",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Basava's Kannada poems carried Shiva devotion to ordinary people in the Deccan.",
+      "confidence": "high"
+    },
+    {
+      "source": "kabir",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Kabir sang of a God without form, beyond both Hindu and Muslim ritual.",
+      "confidence": "high"
+    },
+    {
+      "source": "chaitanya",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Chaitanya spread communal singing to Krishna through Bengal and Odisha.",
+      "confidence": "high"
+    },
+    {
+      "source": "mirabai",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Mirabai's songs to Krishna are among the best loved of northern devotional poetry.",
+      "confidence": "high"
+    },
+    {
+      "source": "tulsidas-begins-ramcharitmanas",
+      "type": "part_of",
+      "target": "bhakti-movement",
+      "why": "Tulsidas brought devotion to Rama to a wide audience in everyday Awadhi.",
+      "confidence": "high"
+    },
+    {
+      "source": "appar-active",
+      "type": "part_of",
+      "target": "tamil-bhakti-movement",
+      "why": "Appar was one of the leading Shaiva poets of the Tamil movement.",
+      "confidence": "high"
+    },
+    {
+      "source": "sambandar-active",
+      "type": "part_of",
+      "target": "tamil-bhakti-movement",
+      "why": "Sambandar was one of the leading Shaiva poets of the Tamil movement.",
+      "confidence": "high"
+    },
+    {
+      "source": "andal-periyalvar-tirumangai",
+      "type": "part_of",
+      "target": "tamil-bhakti-movement",
+      "why": "All three belong to the Alvars, the movement's Vaishnava poets.",
+      "confidence": "high"
+    }
+  ]
+}

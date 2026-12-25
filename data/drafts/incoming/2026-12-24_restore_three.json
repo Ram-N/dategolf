@@ -1,0 +1,131 @@
+{
+  "origin": "ai_drafted:claude-opus-5-6",
+  "about": "Three rejected events restored with the source sections Ram gave.",
+  "events": [
+    {
+      "id": "pallava-embassy-to-tang-china",
+      "name": "Pallava Embassy Reaches Tang China",
+      "year": 720,
+      "approximate": false,
+      "region": "Global",
+      "categories": [
+        "Politics",
+        "Exploration"
+      ],
+      "aliases": [
+        "Rajasimha's embassy to China",
+        "Narasimhavarman II and Emperor Xuanzong",
+        "Pallava envoys at the Tang court"
+      ],
+      "description": "Envoys from the Pallava king Narasimhavarman II reach the court of the Tang emperor Xuanzong. According to Chinese records, he offers to use his war elephants and cavalry against the Arabs and Tibetans, and the emperor grants him an honorary title. The two realms lie thousands of kilometres apart.",
+      "difficulty": "hard",
+      "importance": 3,
+      "countries": [
+        "CN",
+        "IN/actor"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Narasimhavarman_II#Relations_with_Tang_China",
+      "note": "720 comes from Tang records (Cefu Yuangui, Old Book of Tang), seen through secondary summaries only. Region set to Global because it joins South and East Asia; change to East Asia if preferred. Source section chosen by Ram.",
+      "significance": "It shows that southern India belonged to a wide diplomatic world stretching to China, not only to the rivalries of the peninsula. Sea routes across the Bay of Bengal carried monks, goods and ideas as well as envoys between Indian, Southeast Asian and Chinese ports."
+    },
+    {
+      "id": "cholas-defeat-last-pallava",
+      "name": "Aditya I Defeats the Last Major Pallava King",
+      "year": 897,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "War",
+        "Politics"
+      ],
+      "aliases": [
+        "Death of Aparajita",
+        "Aparajitavarman defeated",
+        "Fall of the Pallavas",
+        "Chola conquest of Tondaimandalam"
+      ],
+      "description": "The Chola king Aditya I, whose family had served as lesser allies of the Pallavas, turns on his overlord Aparajita and kills him in battle. The Pallava heartland around Kanchipuram passes to the Cholas, ending a dynasty that had shaped the Tamil country for centuries.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aditya_I#Conquest_of_Tondaimandalam_and_Kongu_Nadu",
+      "note": "897 is the usual date; some king lists give c. 891. Minor chiefs claimed Pallava descent later, hence 'last major'. Source section chosen by Ram.",
+      "significance": "Control of the rich country around Kanchipuram helped turn the Cholas from a local power on the Kaveri into the leading kingdom of the Tamil region. Chola kings went on to develop the stone temple tradition the Pallavas had fostered.",
+      "date_display": "c. 897"
+    },
+    {
+      "id": "virupaksha-temple-pattadakal",
+      "name": "Virupaksha Temple Built at Pattadakal",
+      "year": 742,
+      "approximate": true,
+      "region": "South Asia",
+      "categories": [
+        "Arts",
+        "Religion"
+      ],
+      "aliases": [
+        "Lokeshvara temple",
+        "Lokamahadevi's temple",
+        "Pattadakal temple",
+        "Queen Lokamahadevi"
+      ],
+      "description": "At Pattadakal in the Deccan, the Chalukya queen Lokamahadevi builds a great temple to Shiva to celebrate her husband Vikramaditya II's victories over the Pallavas. Its plan resembles the temple of their rivals at Kanchipuram, and an inscription honours its architect, Gunda.",
+      "difficulty": "hard",
+      "importance": 4,
+      "countries": [
+        "IN"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pattadakal#Virupaksha_Temple",
+      "note": "From the contributor's pack. Also spelled Lokmahadevi or Lokadevi. The resemblance to the Kailasanathar is widely noted; that Pallava artists were taken there is Nagaswamy's suggestion, so it's only in the journey, labelled as his. Source section chosen by Ram.",
+      "significance": "It shows ideas travelling between enemies: the Chalukyas defeated the Pallavas and then adopted their style of building. The temple is still in use, and it is the largest of the Pattadakal monuments, now a UNESCO World Heritage Site.",
+      "date_display": "c. 740–745"
+    }
+  ],
+  "spans": [],
+  "links": [
+    {
+      "source": "cholas-defeat-last-pallava",
+      "type": "ended",
+      "target": "pallava-dynasty",
+      "why": "Aparajita's defeat and death ended Pallava rule, and the Cholas absorbed the Kanchipuram region.",
+      "confidence": "high"
+    },
+    {
+      "source": "cholas-defeat-last-pallava",
+      "type": "part_of",
+      "target": "chola-empire",
+      "why": "Taking the Pallava heartland was a major step in the early Cholas' expansion.",
+      "confidence": "high"
+    },
+    {
+      "source": "pallava-embassy-to-tang-china",
+      "type": "part_of",
+      "target": "reign-of-narasimhavarman-ii",
+      "why": "Narasimhavarman II sent the embassy to Emperor Xuanzong's court.",
+      "confidence": "high"
+    },
+    {
+      "source": "virupaksha-temple-pattadakal",
+      "type": "part_of",
+      "target": "chalukyas-of-badami",
+      "why": "A Chalukya queen built the temple.",
+      "confidence": "high"
+    },
+    {
+      "source": "chalukyas-occupy-kanchi",
+      "type": "contributed_to",
+      "target": "virupaksha-temple-pattadakal",
+      "why": "The temple was built to celebrate Vikramaditya II's victories over the Pallavas.",
+      "confidence": "high"
+    },
+    {
+      "source": "kailasanathar-temple-built",
+      "type": "influenced",
+      "target": "virupaksha-temple-pattadakal",
+      "why": "The Pattadakal temple's plan follows that of the Kailasanathar at Kanchipuram.",
+      "confidence": "high"
+    }
+  ]
+}

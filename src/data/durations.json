@@ -918,6 +918,23 @@
     "dateDisplay": "c. 250–538 (conventional; 538 is the traditional arrival of Buddhism)"
   },
   {
+    "id": "pallava-dynasty",
+    "name": "Pallava Dynasty",
+    "startYear": 275,
+    "endYear": 897,
+    "description": "A dynasty that ruled much of the northern Tamil country and southern Andhra from Kanchipuram. Its early history is known only from scattered records; it was at its strongest from the late 6th to the 8th century.",
+    "categories": [
+      "Politics",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "state",
+    "significance": "The Pallavas made Kanchipuram a major centre of learning and religion, and their caves, monoliths and temples shaped later South Indian architecture. Writing styles related to those of their inscriptions also spread to Southeast Asia, where several scripts developed from them.",
+    "approximate": true,
+    "dateDisplay": "c. 275–897"
+  },
+  {
     "id": "ghana-empire",
     "name": "Ghana Empire",
     "startYear": 300,
@@ -977,6 +994,60 @@
     "significance": "Replaced centralized imperial authority across Western Europe with competing Germanic kingdoms, fragmenting long-distance trade and urban administration while leaving the Catholic Church as the region's main unifying institution."
   },
   {
+    "id": "bhakti-movement",
+    "name": "Bhakti Movement",
+    "startYear": 500,
+    "endYear": 1700,
+    "description": "Many waves of devotional religion across India, in which poet-saints sang of personal love for God in everyday languages. It began in the Tamil country and later flourished in the Deccan and the north. It was never one organised movement.",
+    "categories": [
+      "Religion",
+      "Culture",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 7,
+    "kind": "period",
+    "significance": "Its poets gave many Indian languages some of their best-loved literature, and their songs are still sung. Many taught that devotion mattered more than birth or ritual, and some openly criticised caste, though how far this changed society is debated.",
+    "approximate": true,
+    "dateDisplay": "c. 500–1700 (no agreed limits)",
+    "disputed": "Historians disagree about whether this was one movement that spread from the Tamil south to the north, or several that arose separately in different regions."
+  },
+  {
+    "id": "tamil-bhakti-movement",
+    "name": "Tamil Bhakti Movement",
+    "startYear": 500,
+    "endYear": 900,
+    "description": "The Tamil poet-saints who sang to Vishnu (the Alvars) and Shiva (the Nayanars), travelling between temples in the lands of the Pallavas and Pandyas.",
+    "categories": [
+      "Religion",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "period",
+    "significance": "Their hymns helped make temples centres of shared worship in the Tamil country, and strengthened Hindu devotion at a time when Buddhism and Jainism were also strong there. Later Vaishnava and Shaiva teachers treated the poems as sacred texts.",
+    "approximate": true,
+    "dateDisplay": "c. 500–900",
+    "disputed": "The poets' dates are disputed, in some cases by a century or more. Few can be tied to a dated king or inscription, so scholars rely on clues in the hymns and on life stories written much later."
+  },
+  {
+    "id": "chalukyas-of-badami",
+    "name": "Chalukyas of Badami",
+    "startYear": 543,
+    "endYear": 753,
+    "description": "A dynasty that ruled much of the Deccan from Vatapi (modern Badami), and the Pallavas' great rivals. Overthrown by the Rashtrakutas in the mid-8th century.",
+    "categories": [
+      "Politics",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "state",
+    "significance": "The Chalukyas united much of the Deccan for the first time in centuries and checked Harsha's advance from the north. Their temples at Badami, Aihole and Pattadakal brought together northern and southern building styles, and a related branch ruled in Vengi for centuries.",
+    "approximate": true,
+    "dateDisplay": "c. 543–753"
+  },
+  {
     "id": "muhammad",
     "name": "Muhammad",
     "startYear": 570,
@@ -996,6 +1067,58 @@
     "role": "Prophet of Islam"
   },
   {
+    "id": "appar-active",
+    "name": "Appar Sings to Shiva",
+    "startYear": 600,
+    "endYear": 650,
+    "description": "The years when the Tamil poet-saint Appar is thought to have been active. Tradition says he left Jainism for the worship of Shiva and then converted the Pallava king Mahendravarman I. The full story is told in a 12th-century text, some five centuries later.",
+    "categories": [
+      "Religion",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 4,
+    "kind": "period",
+    "significance": "Appar's hymns became part of the Tevaram, the core of Tamil Shaiva scripture, and are still sung in temples. The story of his conversion shows how later generations remembered the rivalry between Shaivism and Jainism in the Tamil country.",
+    "approximate": true,
+    "dateDisplay": "active c. 600–650; some scholars say from the late 6th century"
+  },
+  {
+    "id": "reign-of-mahendravarman-i",
+    "name": "Reign of Mahendravarman I",
+    "startYear": 600,
+    "endYear": 630,
+    "description": "A Pallava king known for rock-cut temples and as the author of the Sanskrit comedy Mattavilasa Prahasana. He lost northern territory to the Chalukyas under Pulakeshin II.",
+    "categories": [
+      "Politics",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 4,
+    "kind": "period",
+    "significance": "His patronage helped make stone temples a mark of royal power in the Tamil country. His satire is one of the oldest surviving Sanskrit farces, and it gives a rare comic glimpse of the religious groups living side by side in Kanchipuram.",
+    "approximate": true,
+    "dateDisplay": "c. 600–630"
+  },
+  {
+    "id": "sambandar-active",
+    "name": "Sambandar Sings to Shiva",
+    "startYear": 600,
+    "endYear": 700,
+    "description": "The years when the Tamil poet-saint Sambandar, a younger contemporary of Appar, is thought to have been active. Tradition remembers him as a child prodigy who died young.",
+    "categories": [
+      "Religion",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 4,
+    "kind": "period",
+    "significance": "Sambandar's hymns open the collected Tamil Shaiva scriptures, and an inscription of the Chola king Rajaraja I names him alongside Appar. By then the poets had become honoured figures of temple worship, centuries after they sang.",
+    "approximate": true,
+    "dateDisplay": "7th century",
+    "disputed": "No secure years are known, so the bar covers the whole 7th century, not his life. Tradition says he died at sixteen, a younger contemporary of Appar."
+  },
+  {
     "id": "tang-dynasty",
     "name": "Tang Dynasty",
     "startYear": 618,
@@ -1008,6 +1131,41 @@
     "importance": 7,
     "kind": "state",
     "significance": "Expanded Chinese influence deep into Central Asia, widened the civil service examinations, and fostered cosmopolitan trade and poetry that deeply shaped neighboring Korea, Japan, and Vietnam."
+  },
+  {
+    "id": "carving-of-mamallapuram",
+    "name": "Carving of the Mamallapuram Monuments",
+    "startYear": 630,
+    "endYear": 728,
+    "description": "The caves, monolithic rathas, open-air reliefs and Shore Temple made under the Pallavas at Mamallapuram (Mahabalipuram). Scholars disagree about which kings were responsible.",
+    "categories": [
+      "Arts",
+      "Religion"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "period",
+    "significance": "Caves, monoliths and a built temple survive side by side here, so the site shows southern Indian architecture being worked out in stone. Its great relief, called both Arjuna's Penance and the Descent of the Ganges, is among India's most admired sculptures.",
+    "approximate": true,
+    "dateDisplay": "7th to early 8th century",
+    "disputed": "Which kings made what is disputed. Many scholars spread the work over several reigns, much of it under Narasimhavarman I. R. Nagaswamy argued that Narasimhavarman II was behind all of it, because royal titles in the inscriptions were his. Others reject that, or start with Mahendravarman I."
+  },
+  {
+    "id": "reign-of-narasimhavarman-i",
+    "name": "Reign of Narasimhavarman I",
+    "startYear": 630,
+    "endYear": 668,
+    "description": "The Pallava king called Mamalla, 'great wrestler', who captured the Chalukya capital Vatapi. The town of Mamallapuram takes its name from his title.",
+    "categories": [
+      "Politics",
+      "War"
+    ],
+    "region": "South Asia",
+    "importance": 4,
+    "kind": "period",
+    "significance": "His reign marked the height of Pallava military power. Many scholars credit him with much of the carving at Mamallapuram, though this is debated. He also backed the Sri Lankan prince Manavamma, tying Pallava politics to the island's.",
+    "approximate": true,
+    "dateDisplay": "c. 630–668"
   },
   {
     "id": "rashidun-caliphate",
@@ -1087,6 +1245,41 @@
     "region": "Middle East",
     "importance": 6,
     "kind": "state"
+  },
+  {
+    "id": "andal-periyalvar-tirumangai",
+    "name": "Andal, Periyalvar and Tirumangai Alvar",
+    "startYear": 700,
+    "endYear": 800,
+    "description": "Three of the twelve Alvars, Tamil poet-saints devoted to Vishnu. Andal is the only woman among them; tradition makes Periyalvar her adoptive father. Tirumangai's hymns praise temples of the Pallava country.",
+    "categories": [
+      "Religion",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 4,
+    "kind": "period",
+    "significance": "Andal's Tiruppavai is still sung each winter in the month of Margazhi, and she is worshipped as a goddess in many Vishnu temples. Tirumangai's many hymns link the poets' devotion to particular temples, some of them in Pallava towns.",
+    "approximate": true,
+    "dateDisplay": "8th century by many estimates; some scholars say 9th",
+    "disputed": "Their dates are disputed. Many estimates place all three in the 8th century, but some scholars put Tirumangai and others in the 9th. Traditional accounts place the Alvars thousands of years earlier."
+  },
+  {
+    "id": "reign-of-narasimhavarman-ii",
+    "name": "Reign of Narasimhavarman II (Rajasimha)",
+    "startYear": 700,
+    "endYear": 728,
+    "description": "A Pallava king whose largely peaceful reign is known for structural stone temples, including the Kailasanathar at Kanchipuram and, most probably, the Shore Temple.",
+    "categories": [
+      "Politics",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 4,
+    "kind": "period",
+    "significance": "Under him, the Pallavas moved from carving temples out of rock to building them in cut stone, on a scale later dynasties would enlarge. His temples at Kanchipuram and Mamallapuram remain among the best-preserved early structural temples in the Tamil country.",
+    "approximate": true,
+    "dateDisplay": "c. 700–728 (some start it c. 690)"
   },
   {
     "id": "islamic-golden-age-period",
@@ -1362,6 +1555,26 @@
     "dateDisplay": "c. 1050–1350 as a city (a village before c. 1050; peak c. 1100–1200; largely abandoned by c. 1350)"
   },
   {
+    "id": "ramanuja",
+    "name": "Ramanuja",
+    "startYear": 1077,
+    "endYear": 1157,
+    "description": "The Tamil philosopher and Sri Vaishnava teacher who argued that the soul and the world are real and depend on a personal God, and that devotion leads to liberation.",
+    "categories": [
+      "Religion",
+      "Philosophy"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "period",
+    "significance": "Ramanuja gave devotion a philosophical foundation, answering the view that ultimate reality has no qualities. His school, Vishishtadvaita, became central to Sri Vaishnavism and an important influence on later Vaishnava thinkers in other parts of India.",
+    "approximate": true,
+    "dateDisplay": "1017–1137 by tradition; c. 1077–1157 in some modern studies",
+    "disputed": "His dates are disputed. Tradition gives 1017 to 1137, a life of 120 years. Some modern scholars suggest about 1077 to 1157, which is what the bar shows, but that can't be proved either.",
+    "person": true,
+    "role": "Philosopher and Sri Vaishnava teacher"
+  },
+  {
     "id": "crusades",
     "name": "The Crusades",
     "startYear": 1096,
@@ -1390,6 +1603,26 @@
     "kind": "state",
     "significance": "Constructed without mortar from granite blocks, Great Zimbabwe's Hill Complex and Great Enclosure stand as the largest pre-colonial stone structures in sub-Saharan Africa. Its trade links connected southern African goldfields to Indian Ocean merchants as far away as Persia and China.",
     "approximate": true
+  },
+  {
+    "id": "basava",
+    "name": "Basava",
+    "startYear": 1131,
+    "endYear": 1167,
+    "description": "A Kannada poet and minister at the court of King Bijjala II at Kalyana, and a leading figure of the Lingayat (Virashaiva) community. His short poems are called vachanas.",
+    "categories": [
+      "Religion",
+      "Social"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "period",
+    "significance": "Basava and his fellow poets rejected caste distinctions and temple ritual, and wrote in plain Kannada that anyone could follow. The Lingayat community, which honours him as its great teacher, remains one of the largest in Karnataka.",
+    "approximate": true,
+    "dateDisplay": "c. 1131–1167 (some say 1196)",
+    "disputed": "The year of his death is disputed: some accounts give 1167, others 1196.",
+    "person": true,
+    "role": "Kannada poet and reformer"
   },
   {
     "id": "genghis-khan",
@@ -1845,6 +2078,26 @@
     "kind": "state"
   },
   {
+    "id": "kabir",
+    "name": "Kabir",
+    "startYear": 1440,
+    "endYear": 1518,
+    "description": "A poet from a family of Muslim weavers in Varanasi, whose blunt verses mocked empty ritual among Hindus and Muslims alike.",
+    "categories": [
+      "Religion",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 5,
+    "kind": "period",
+    "significance": "His verses passed from singer to singer in many versions, and hundreds were included in the Sikh scripture, the Guru Granth Sahib. Hindus, Muslims and Sikhs have all honoured him, and a religious community, the Kabir Panth, follows his teaching.",
+    "approximate": true,
+    "dateDisplay": "c. 1398–1448 or c. 1440–1518",
+    "disputed": "Scholars disagree about when he lived. Some favour about 1398 to 1448, others about 1440 to 1518, which is what the bar shows.",
+    "person": true,
+    "role": "Poet-saint"
+  },
+  {
     "id": "lodi-dynasty",
     "name": "Lodi Dynasty",
     "startYear": 1451,
@@ -1889,6 +2142,22 @@
     "significance": "The faith he founded, carried on by nine later Gurus and the Guru Granth Sahib, became a major community of the Punjab and today has about 25 to 30 million followers worldwide. His teaching of equality is honoured in the langar, a free kitchen open to all.",
     "person": true,
     "role": "Founder of Sikhism"
+  },
+  {
+    "id": "chaitanya",
+    "name": "Chaitanya",
+    "startYear": 1486,
+    "endYear": 1534,
+    "description": "The Bengali saint who spread the ecstatic public singing of Krishna's names, and whose followers founded Gaudiya Vaishnavism.",
+    "categories": [
+      "Religion"
+    ],
+    "region": "South Asia",
+    "importance": 4,
+    "kind": "period",
+    "significance": "Chaitanya's followers made devotion to Krishna a major force in Bengal and Odisha and helped develop Vrindavan as a place of pilgrimage. The tradition reached a worldwide audience in the twentieth century through the Hare Krishna movement.",
+    "person": true,
+    "role": "Bengali Krishna saint"
   },
   {
     "id": "age-of-exploration",
@@ -1939,6 +2208,25 @@
     "significance": "It spread the Spanish language and Catholicism across the Americas, and its conquests and the diseases they carried devastated Indigenous peoples. Its silver helped create the first truly global trade.",
     "approximate": true,
     "dateDisplay": "1492 to 1976 (Western Sahara); most of its American empire was lost by the 1820s and its last major colonies in 1898"
+  },
+  {
+    "id": "mirabai",
+    "name": "Mirabai",
+    "startYear": 1498,
+    "endYear": 1546,
+    "description": "A Rajput princess of Rajasthan remembered for songs of love for Krishna, and for defying her royal in-laws to live as a devotee.",
+    "categories": [
+      "Religion",
+      "Arts"
+    ],
+    "region": "South Asia",
+    "importance": 4,
+    "kind": "period",
+    "significance": "Songs in Mirabai's name are still sung across northern India, though many were composed by others. Her story of choosing devotion over royal duty has made her one of the best-known women of the devotional tradition.",
+    "approximate": true,
+    "dateDisplay": "c. 1498–1546",
+    "person": true,
+    "role": "Devotional poet"
   },
   {
     "id": "safavid-empire",

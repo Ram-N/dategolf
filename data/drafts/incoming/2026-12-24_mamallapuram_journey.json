@@ -1,0 +1,74 @@
+{
+  "origin": "ai_drafted:claude-opus-5-6 from a contributor's pack",
+  "journeys": [
+    {
+      "id": "authorship-of-mamallapuram",
+      "title": "The Pallavas and the Dating of Mamallapuram",
+      "intro": "The monuments at Mamallapuram were carved in the 7th and early 8th centuries under the Pallava kings of Kanchipuram. Most scholars divide them among several kings. R. Nagaswamy attributed all of them to one, Rajasimha. This journey covers the main monuments, the inscriptions used to date them, and the Chalukya kingdom with which the Pallavas were at war.",
+      "closing": "The Shore Temple is securely attributed to Rajasimha. The rathas, the caves and the great relief are still debated, because their inscriptions give royal titles that more than one king may have used, and no dates.",
+      "question": "Which of these monuments can be dated from an inscription, and which only from style or royal titles?",
+      "note": "The contributor's journey, lightly edited. Changed: the 'oldest dated cave temple' claim (Udayagiri is earlier); 'main evidence' to 'one of his main arguments'; the critics' reply added at the last stop, since the evidence quoted is mostly Nagaswamy's; years that aren't an item's own.",
+      "stops": [
+        {
+          "items": [
+            "badami-cave-3-dedicated"
+          ],
+          "narration": "Cave 3 at Badami, the Chalukya capital, has an inscription that gives its exact date. That makes it a fixed point for judging the age of other caves. No monument at Mamallapuram has a dated foundation inscription of this kind."
+        },
+        {
+          "items": [
+            "mandagapattu-cave-temple"
+          ],
+          "narration": "Mahendravarman I had rock-cut temples made in the northern Tamil country. His inscription at Mandagapattu says the shrine was made without brick, timber, metal or mortar. It gives no year, so the temple is dated by his reign."
+        },
+        {
+          "items": [
+            "pallavas-capture-vatapi"
+          ],
+          "narration": "Narasimhavarman I, also called Mamalla, captured Vatapi (Badami) in about 642. Later Pallava grants regularly mention this victory. The inscriptions at Mamallapuram do not, and Nagaswamy uses this as evidence that Narasimhavarman did not build there."
+        },
+        {
+          "items": [
+            "great-relief-carved",
+            "carving-of-mamallapuram"
+          ],
+          "title": "The great relief",
+          "narration": "Two things about the relief are disputed. The subject is either Arjuna's penance or the descent of the Ganges. The date is either the middle of the seventh century, under Narasimhavarman I, or the reign of Rajasimha, about two generations later.",
+          "question": "Look at the figures beside the cleft. What would help you decide which story is being told?"
+        },
+        {
+          "items": [
+            "five-rathas-carved"
+          ],
+          "narration": "The five rathas are usually credited to Narasimhavarman I, with work ending when he died. The Dharmaraja Ratha, however, carries many royal titles that also appear in Rajasimha's inscriptions at Kanchipuram. This is one of Nagaswamy's main arguments for the later date."
+        },
+        {
+          "items": [
+            "punjeri-names-carved"
+          ],
+          "narration": "Seven names are cut on a rock at Punjeri, west of the town, in letters of about 700. One includes the title perunthachan, or master carver. They are probably the names of craftsmen who worked at the site."
+        },
+        {
+          "items": [
+            "shore-temple-built"
+          ],
+          "narration": "The Shore Temple is built of cut stone and is generally accepted as Rajasimha's work. An inscription of the Chola king Rajaraja I, about 300 years later, still calls one of its shrines Rajasimha Pallaveshvara, after him."
+        },
+        {
+          "items": [
+            "chalukyas-occupy-kanchi",
+            "virupaksha-temple-pattadakal"
+          ],
+          "title": "Kanchipuram and Pattadakal",
+          "narration": "The Chalukya king Vikramaditya II captured Kanchipuram and recorded his gifts to Rajasimha's Kailasanathar temple in a Kannada inscription there. His queen's Virupaksha temple at Pattadakal has a similar plan. Nagaswamy suggests that Pallava artists were probably taken there to build it."
+        },
+        {
+          "items": [
+            "nagaswamy-new-light"
+          ],
+          "narration": "Nagaswamy presented his argument for Rajasimha in a paper read on 6 February 1962. Critics reply that a king could add his titles to older monuments, or share a title with an earlier king. Most scholars still divide the monuments among several kings, but his reading of the inscriptions remains part of the debate."
+        }
+      ]
+    }
+  ]
+}

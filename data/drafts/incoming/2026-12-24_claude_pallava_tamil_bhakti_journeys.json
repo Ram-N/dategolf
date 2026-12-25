@@ -1,0 +1,138 @@
+{
+  "origin": "ai_drafted:claude-opus-5-6",
+  "journeys": [
+    {
+      "id": "the-pallavas",
+      "title": "The Pallavas: Kings, Rivals and Temples in Stone",
+      "intro": "From their capital at Kanchipuram, the Pallava kings ruled much of the northern Tamil country for centuries. They fought a long feud with the Chalukyas of the Deccan, and under them temple builders went from cutting caves into hillsides to raising towers of stone. This journey follows both stories, and ends up at a puzzle scholars still argue about: who made the monuments of Mamallapuram?",
+      "note": "For a guided visit to Mahabalipuram, but written for any student. The stop on the wider world answers the contributor's first question: what else was happening? Not mentioned: Mahendravarman's conversion, which is told in the Tamil Bhakti journey.",
+      "stops": [
+        {
+          "items": [
+            "pallava-dynasty"
+          ],
+          "narration": "The early Pallavas are known only from scattered records, and historians are unsure where they came from. By the late sixth century they were a major power, ruling from Kanchipuram. The bar shows the whole dynasty, but its great age, the part this journey explores, is the seventh and eighth centuries."
+        },
+        {
+          "items": [
+            "reign-of-mahendravarman-i",
+            "mandagapattu-cave-temple"
+          ],
+          "title": "Mahendravarman I and a temple without bricks",
+          "narration": "Mahendravarman I was a king with many interests: he wrote a comic play that makes fun of the religious groups of his own capital. At Mandagapattu he had a shrine cut straight into the rock, and boasted in its inscription that it used no brick, timber, metal or mortar. That boast is a clue: temples made of those materials must already have been common, though almost none survive."
+        },
+        {
+          "items": [
+            "pulakeshin-ii-halts-harsha",
+            "hijra",
+            "invention-of-zero"
+          ],
+          "title": "Meanwhile, beyond the Tamil country",
+          "narration": "Around the time Mahendravarman was having caves cut, the Chalukya king Pulakeshin II stopped Harsha, the most powerful ruler of northern India, at the Narmada River. In Arabia, Muhammad and his followers moved from Mecca to Medina, the event from which the Islamic calendar is counted. In western India, Brahmagupta set out rules for calculating with zero. These events didn't cause one another; they simply shared a world."
+        },
+        {
+          "items": [
+            "reign-of-narasimhavarman-i",
+            "pallavas-capture-vatapi"
+          ],
+          "title": "Mamalla takes Vatapi",
+          "narration": "Pulakeshin had also attacked the Pallavas. Mahendravarman's son, Narasimhavarman I, struck back and captured Vatapi, the Chalukya capital. He took the title 'Conqueror of Vatapi'. Another of his titles, Mamalla or 'great wrestler', gave its name to the port of Mamallapuram."
+        },
+        {
+          "items": [
+            "carving-of-mamallapuram"
+          ],
+          "narration": "At Mamallapuram the rock itself became art: caves, a giant open-air relief, and the rathas, temples carved whole from single outcrops. But who ordered them? The town bears Mamalla's name, and many scholars credit him with much of the work. Others point to royal titles in the inscriptions that fit a later king, Rajasimha. The styles differ, some work was left unfinished, and the evidence can be read in more than one way.",
+          "question": "A king's title is carved on a monument. Does that prove he built it? What else could explain it?"
+        },
+        {
+          "items": [
+            "pallava-embassy-to-tang-china"
+          ],
+          "narration": "The Pallavas also looked out to sea. Chinese records tell of envoys from Narasimhavarman II, known as Rajasimha, arriving at the Tang court and offering help against the emperor's enemies. The emperor replied with an honorary title."
+        },
+        {
+          "items": [
+            "kailasanathar-temple-built",
+            "shore-temple-built"
+          ],
+          "title": "From carved rock to built stone",
+          "narration": "Under Rajasimha, builders no longer only carved temples out of rock: they put them up, block by block. The Kailasanathar temple rose in the capital, and the Shore Temple at the edge of the sea. The years shown are estimates, because only the king's reign is known. Compare them with the cave at Mandagapattu, about a century older."
+        },
+        {
+          "items": [
+            "chalukyas-occupy-kanchi"
+          ],
+          "narration": "A century after losing Vatapi, the Chalukyas had their revenge: Vikramaditya II entered Kanchipuram. In an inscription he left in the Kailasanathar temple, he says he gave its treasures back instead of taking them. It is his own account, but the words are still there to be read."
+        },
+        {
+          "items": [
+            "cholas-defeat-last-pallava"
+          ],
+          "narration": "The end came from a family that had once served the Pallavas. Aditya I, a Chola, defeated and killed his overlord Aparajita and took the Kanchipuram region. The Cholas went on to build far larger temples, in a tradition the Pallavas had helped to shape."
+        }
+      ],
+      "closing": "The Pallavas are remembered less for their wars than for their stone. In about a century, their builders went from a plain cave to towering temples, and the results still stand. Some of the most basic questions about them, including who ordered what, are still open.",
+      "question": "Which tells you more about the Pallavas: what they wrote about themselves, or what they built?"
+    },
+    {
+      "id": "tamil-bhakti",
+      "title": "Singing to God: The Tamil Bhakti Poets",
+      "intro": "Bhakti means loving devotion to God. In the Tamil country, poets went from temple to temple singing to Shiva and Vishnu, in Tamil rather than Sanskrit. They came from many walks of life, and their songs are still sung today. Much of what is told about them was written down centuries later, so this journey tries to keep apart what we know and what tradition says.",
+      "note": "Tamil Bhakti only, as Ram asked (2026-12-24); Kabir, Mirabai and others are left for a wider journey. Traditions are labelled as such. The bars for poets show active years, not lifetimes.",
+      "stops": [
+        {
+          "items": [
+            "tamil-bhakti-movement"
+          ],
+          "narration": "There were two groups of poet-saints. The Nayanars sang to Shiva, and the Alvars to Vishnu. They lived in the lands of the Pallavas and their southern neighbours the Pandyas, where Buddhism and Jainism were also strong. Their dates are uncertain, so treat this bar as a rough frame."
+        },
+        {
+          "items": [
+            "appar-active"
+          ],
+          "narration": "Appar is remembered as a Jain who returned to the worship of Shiva. Tradition says he then won over a Pallava king, often thought to be Mahendravarman I. It's a famous story, but its full version comes from a text written about five centuries later, so historians can't be sure it happened.",
+          "question": "Why might people have told this story five centuries later, whether or not it was true?"
+        },
+        {
+          "items": [
+            "sambandar-active"
+          ],
+          "narration": "Sambandar was younger than Appar, and in the traditional stories the two are friends. He is said to have begun singing as a small child and to have died young. No secure dates are known, so the bar covers the whole seventh century, not his life."
+        },
+        {
+          "items": [
+            "kailasanathar-temple-built"
+          ],
+          "narration": "The poets sang about particular places, and many of those places were temples. As devotion grew, kings were building shrines in stone, like this one to Shiva in the Pallava capital. Songs and buildings together helped make the temple a centre of Tamil religious life."
+        },
+        {
+          "items": [
+            "andal-periyalvar-tirumangai"
+          ],
+          "narration": "Three of the twelve Alvars. Andal, the only woman among them, wrote as a young woman in love with Vishnu himself. Tradition says Periyalvar found her as a baby and raised her. Tirumangai praised temple after temple, many in Pallava country. Scholars disagree about their dates, so they share one bar here."
+        },
+        {
+          "items": [
+            "divya-prabandham-compiled"
+          ],
+          "narration": "Songs can be lost. Tradition says the teacher Nathamuni heard a few of the Alvars' verses, searched for the rest, and gathered about four thousand of them. The collection came to be honoured alongside Sanskrit scripture."
+        },
+        {
+          "items": [
+            "chola-rajaraja-peak"
+          ],
+          "narration": "The Shaiva hymns found powerful friends in the Chola kings. Tradition links the recovery of the hymns of Appar, Sambandar and others to a Chola king often identified as Rajaraja I. Inscriptions from his great temple at Thanjavur record singers appointed to perform sacred hymns there."
+        },
+        {
+          "items": [
+            "ramanuja"
+          ],
+          "narration": "Ramanuja, a teacher in the tradition of the Alvars, gave devotion a philosophy. He argued that the world and each soul are real, and depend on a loving, personal God. Through teachers like him, ideas the poets had sung became part of formal Hindu thought."
+        }
+      ],
+      "closing": "The Tamil poets were the earliest great wave of Bhakti. In later centuries, devotional poets sang in Kannada, Marathi, Hindi, Bengali and other languages. Historians still debate how far those later movements grew from the Tamil one, and how far they arose on their own.",
+      "question": "The poets chose Tamil, the language people spoke, over Sanskrit. What difference might that have made?"
+    }
+  ]
+}
