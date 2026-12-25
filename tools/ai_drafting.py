@@ -17,6 +17,7 @@ import tempfile
 from datetime import date
 from pathlib import Path
 
+import sources
 from common import DATA, DB_PATH, ROOT, connect
 from reconcile import tokens
 from links import overlapping_sequences, skip_links
@@ -205,9 +206,16 @@ def check(path, trial=True):
             errs, warns = text_problems(x["significance"], desc)
             errors.extend(f"{where}: {m}" for m in errs)
             warnings.extend(f"{where}: {m}" for m in warns)
-        src = x.get("source") or ""
-        if not src.startswith(WIKI):
-            errors.append(f"{where}: source must be one English Wikipedia article URL ({WIKI}...)")
+        if x.get("disputed") is not None:
+            text = x["disputed"].strip() if isinstance(x["disputed"], str) else ""
+            if not text:
+                errors.append(f"{where}: disputed must say what historians disagree about (or leave it out)")
+            elif len(text.split()) > 60 or re.search(r"<[a-z]|\*\*|\[.+\]\(", text):
+                errors.append(f"{where}: disputed must be plain text of at most 60 words")
+        try:
+            sources.parse(x.get("source") or "")
+        except ValueError as exc:
+            errors.append(f"{where}: {exc}")
         if x.get("fills_missing") is not None:
             gap = gaps.get(x["fills_missing"])
             if gap is None:

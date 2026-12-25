@@ -798,7 +798,7 @@ function layoutMarkers(t: Track, sectionIds: Set<string>) {
       shape: shapeOf(c.family),
       radius: 5 + Math.max(0, c.event.importance - 4) * 0.6, // 5px floor: smaller, the family shapes blur together
       // Year first: the event is what students are learning to place.
-      tooltip: `${formatEventYear(c.event.year, c.event.approximate)} — ${c.event.name}`,
+      tooltip: `${formatEventYear(c.event.year, c.event.approximate)} — ${c.event.name}${disputedTag(c.event)}`,
     }
   })
 }
@@ -867,7 +867,7 @@ function layoutBars(t: Track) {
       label,
       labelX,
       family: familyFor(d.categories),
-      tooltip: `${formatSpan(d, formatYear)} (${spanLength(d)}) — ${d.name}`,
+      tooltip: `${formatSpan(d, formatYear)} (${spanLength(d)}) — ${d.name}${disputedTag(d)}`,
       phases: phaseSegments(d.phases ?? [], (y) => yearToX(y, props.view, width.value), x, x + w).map((s) => ({
         ...s,
         tooltip: `${d.name} · ${PHASE_KIND_LABEL[s.phase.kind]}, ${formatPhase(s.phase, formatYear)}: ${s.phase.title}`,
@@ -933,7 +933,7 @@ const layouts = computed(() => {
         const family = familyFor(e.categories)
         return {
           event: e, family, shape: shapeOf(family), x: yearToX(e.year, props.view, width.value),
-          tooltip: `${formatEventYear(e.year, e.approximate)} — ${e.name}`,
+          tooltip: `${formatEventYear(e.year, e.approximate)} — ${e.name}${disputedTag(e)}`,
         }
       })
     const hiddenDots = unshown
@@ -1047,10 +1047,15 @@ function constellationBars(tracks: { id: string; top: number; h: number; on: boo
         family: familyFor(d.categories),
         label: fitLabel(d.name, w - 8),
         labelX: Math.max(x1, 0) + 4,
-        tooltip: `${formatSpan(d, formatYear)} (${spanLength(d)}) — ${d.name}`,
+        tooltip: `${formatSpan(d, formatYear)} (${spanLength(d)}) — ${d.name}${disputedTag(d)}`,
       }
     })
   })
+}
+
+/** Marks an item historians disagree about in its hover text; its card says what the dispute is. */
+function disputedTag(x: { disputed?: string }): string {
+  return x.disputed ? ' · disputed' : ''
 }
 
 /** The labelled marker under the pointer (its dot or its label): both halves are picked out together. */
@@ -1071,7 +1076,7 @@ const dotCard = computed(() => {
   const text = h.event.description.length > 140 ? h.event.description.slice(0, 139).trimEnd() + '…' : h.event.description
   const left = clamp(h.x + 14, 4, Math.max(4, width.value - DOT_CARD_W - 4))
   const top = h.y > height.value - 130 ? h.y - 120 : h.y + 14
-  return { year: formatEventYear(h.event.year, h.event.approximate), name: h.event.name, text, left, top }
+  return { year: formatEventYear(h.event.year, h.event.approximate), name: h.event.name + disputedTag(h.event), text, left, top }
 })
 
 // ── Spotlight: the current stop, ringed and named ─────────────────────────────

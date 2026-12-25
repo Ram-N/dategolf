@@ -99,13 +99,19 @@ EVENT (something that happened in one year):
                 article if one exists, else the most specific person or topic article.
                 It must be a real article. Write the bare URL, never a Markdown link
                 like [url](url).
+                If the task gives you a book or web page that supports it better, use
+                {"kind": "book" or "web", "title": "Author, Title, chapter or page", "url": "https://..."}
+                (a book's url is optional), or a list of several sources. Never invent one.
   note          REQUIRED. For the reviewer, not players: the exact date if known, where sources
                 disagree, and anything to double-check.
   significance  RECOMMENDED. "Why it matters": 30 to 50 words, plain text. See SIGNIFICANCE below.
+  disputed      OPTIONAL. Only when historians genuinely disagree: one or two plain sentences (max 60
+                words) saying what is disputed and what the views are. Students see it, marked
+                "Disputed". An uncertain date alone is NOT a dispute: use approximate + date_display.
   fills_missing OPTIONAL. The gap-list number this draft fills (from the reference).
 
 SPAN (something that lasted: an empire, dynasty, reign, war or movement):
-  id, name, region, categories, importance, countries, source, note, significance, fills_missing: as above.
+  id, name, region, categories, importance, countries, source, note, significance, disputed, fills_missing: as above.
   kind          REQUIRED. "state" (an empire, kingdom, dynasty or republic) or "period" (a war, reign,
                 movement or age).
   name          A noun phrase, e.g. "Reign of Akbar", "Sur Empire", "Second Punic War".

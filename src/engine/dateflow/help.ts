@@ -60,7 +60,7 @@ export const HELP = {
   },
   event: {
     title: 'An event',
-    text: 'Something that happened at one point in time: a battle, an invention, a coronation. The shape and colour of its marker show its family. "c." before a year means the date is approximate: historians know it only roughly.',
+    text: 'Something that happened at one point in time: a battle, an invention, a coronation. The shape and colour of its marker show its family. "c." before a year means the date is approximate: historians know it only roughly. "Disputed" means historians disagree about it, and the card says how.',
     tip: 'Click it to read why it matters, how it connects to other events, and what was happening elsewhere.',
     see: ['family', 'event-card'],
   },

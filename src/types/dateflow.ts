@@ -14,6 +14,7 @@ export interface Span {
   kind: 'state' | 'period'
   approximate?: boolean // start/end are traditional or disputed dates
   dateDisplay?: string // historians' dates or the dispute, e.g. "traditionally 563–483 BCE; many scholars c. 480–400 BCE"
+  disputed?: string // what historians disagree about (who, when, whether); shown with a "Disputed" tag
   current?: boolean // a Historical Current: drawn as a background band (step 3d)
   phases?: Phase[] // life-cycle phases (Phase 12): contiguous, covering startYear–endYear
   person?: boolean // a person's life, birth to death (Phase 13): drawn in the People row

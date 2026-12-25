@@ -22,6 +22,7 @@ os.environ["DATEGOLF_DB"] = str(TEST_DB)  # must be set before the tools are imp
 sys.path.insert(0, str(HERE))
 
 import ai_drafting  # noqa: E402
+import sources  # noqa: E402
 import common  # noqa: E402
 
 EXAMPLE = json.loads((HERE.parent / "data" / "drafts" / "examples" / "ai_draft_example_akbar.json").read_text())
@@ -106,6 +107,24 @@ class TestCheck(unittest.TestCase):
         self.assertEqual(code, 0, out)
         self.assertIn("will skip the new step akbar-din-i-ilahi", out)
         self.assertIn("remove-links", out)
+
+    def test_sources_can_be_books_and_web_pages(self):
+        wiki = {"kind": "wikipedia", "title": "Akbar", "url": "https://en.wikipedia.org/wiki/Akbar"}
+        book = {"kind": "book", "title": "A. Author, A Book, p. 5", "url": None}
+        self.assertEqual(sources.parse(wiki["url"]), [wiki])
+        self.assertEqual(sources.parse([wiki["url"], {"kind": "book", "title": book["title"]}]), [wiki, book])
+        for bad in ("", [], "A. Author, A Book", {"kind": "book"}, {"kind": "web", "title": "No link"},
+                    {"kind": "web", "title": "x", "url": "http://example.com"}, {"kind": "film", "title": "x"}):
+            with self.assertRaises(ValueError):
+                sources.parse(bad)
+        # Two items citing the same unlinked book share one source row
+        conn = common.connect()
+        for i in [r[0] for r in conn.execute("SELECT entity_id FROM events LIMIT 2").fetchall()]:
+            sources.attach(conn, i, book["title"], None, "proposed", "ai_drafted", kind="book")
+        self.assertEqual(conn.execute("SELECT count(*), (SELECT count(*) FROM entity_sources WHERE source_id = s.id) "
+                                      "FROM sources s WHERE title = ?", (book["title"],)).fetchone()[:], (1, 2))
+        conn.rollback()
+        conn.close()
 
     def test_unwraps_markdown_linked_sources(self):
         b = copy.deepcopy(EXAMPLE)

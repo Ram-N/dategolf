@@ -98,6 +98,8 @@ if not missing_items.empty:
 n_missing = int((missing_items["status"] == "open").sum())
 proposed_sources = (q("SELECT * FROM v_source_review WHERE status = 'proposed'") if has_sources()
                     else q("SELECT NULL AS entity_id WHERE 0"))
+disputes = (q("SELECT entity_id, text FROM entity_disputes").set_index("entity_id")["text"].to_dict()
+            if has_table("entity_disputes") else {})
 has_why = has_table("entity_significance")
 proposed_why = (q("SELECT * FROM v_significance_review WHERE status = 'proposed'") if has_why
                 else q("SELECT NULL AS entity_id WHERE 0"))
@@ -173,6 +175,8 @@ with t_drafts:
                 why = proposed_why.loc[proposed_why["entity_id"] == d["entity_id"], "significance"]
                 if not why.empty:
                     st.markdown(f"**Why it matters** (approved with the draft): {why.iloc[0]}")
+                if (dispute := disputes.get(d["entity_id"])):
+                    st.info(f"⚖ Disputed. Students see: {dispute}")
         ids = picked["entity_id"].tolist()
         c1, c2, _ = bar.columns([1, 1, 4])
         if c1.button(f"Approve ({len(ids)})", key="approve_drafts", disabled=not ids, type="primary"):
@@ -217,6 +221,8 @@ with t_spans:
                 why = proposed_why.loc[proposed_why["entity_id"] == d["entity_id"], "significance"]
                 if not why.empty:
                     st.markdown(f"**Why it matters** (approved with the span): {why.iloc[0]}")
+                if (dispute := disputes.get(d["entity_id"])):
+                    st.info(f"⚖ Disputed. Students see: {dispute}")
                 if d["review_note"]:
                     st.warning(f"Review note: {d['review_note']}")
                 if (wiki := source_links(d["entity_id"])):

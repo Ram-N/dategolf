@@ -47,6 +47,7 @@
             <p v-if="x.approximate" class="approx">
               ≈ Approximate<template v-if="x.dateDisplay"> · {{ x.dateDisplay }}</template>
             </p>
+            <DisputedNote v-if="x.disputed" :text="x.disputed" class="mt-1" />
           </li>
         </ul>
         <p class="text">{{ stop.narration }}</p>
@@ -94,6 +95,7 @@
 </template>
 
 <script setup lang="ts">
+import DisputedNote from '../DisputedNote.vue'
 import { computed, nextTick, ref, watch } from 'vue'
 import { stopRange, type Journey } from '@/engine/dateflow/journeys'
 import type { TourStop } from '@/engine/dateflow/tour'

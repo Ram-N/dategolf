@@ -13,6 +13,7 @@ export interface Event {
   dateflowOnly?: boolean // date too disputed to guess: shown in DateFlow, excluded from DateGolf/DatePick
   approximate?: boolean // "c." date: shown with "c." everywhere; DatePick keeps wrong answers approxMinGap(year) away
   dateDisplay?: string // the true range for an approximate date, e.g. "c. 4000–3500 BCE"
+  disputed?: string // what historians disagree about (who, when, whether); shown with a "Disputed" tag
 }
 
 // ── Hole Result ────────────────────────────────────────────────────────────────

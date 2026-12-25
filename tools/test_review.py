@@ -310,6 +310,27 @@ class TestSpanDrafts(unittest.TestCase):
                          "reviewed")
 
 
+class TestDisputes(unittest.TestCase):
+    def test_dispute_from_a_draft_and_from_the_cli(self):
+        path = TMP / "dispute.json"
+        path.write_text(json.dumps({"origin": "test", "events": [], "spans": [{
+            "id": "test-dispute", "kind": "period", "name": "Test Dispute", "start_year": 1500, "end_year": 1600,
+            "description": "A test span.", "region": "Europe", "importance": 3, "categories": ["Politics"],
+            "disputed": "Scholars disagree about who built it."}]}))
+        quiet(drafts.load, path)
+        spans = lambda: {d["id"]: d for d in json.loads(exporter.render_durations(common.connect()))}
+        self.assertNotIn("test-dispute", spans())  # unpublished until its span is approved
+        quiet(drafts.approve, ["test-dispute"], "test")
+        self.assertEqual(spans()["test-dispute"]["disputed"], "Scholars disagree about who built it.")
+
+        self.assertEqual(quiet(edit.set_disputed, "hijra", "A test dispute.", via="test"), 0)
+        events = {e["id"]: e for e in json.loads(exporter.render_events(common.connect()))}
+        self.assertEqual(events["hijra"]["disputed"], "A test dispute.")
+        self.assertEqual(quiet(edit.set_disputed, "hijra", "", via="test"), 0)
+        self.assertIsNone(db().execute("SELECT 1 FROM entity_disputes WHERE entity_id = 'hijra'").fetchone())
+        self.assertEqual(quiet(edit.set_disputed, "no-such-item", "x", via="test"), 1)
+
+
 class TestPeople(unittest.TestCase):
     def test_person_from_a_draft_and_from_the_cli(self):
         path = TMP / "person.json"

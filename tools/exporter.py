@@ -32,9 +32,17 @@ def significance(conn):
     return dict(conn.execute("SELECT entity_id, text FROM entity_significance WHERE status = 'reviewed'"))
 
 
+def disputes(conn):
+    """What historians disagree about, by entity id (published with its event or span)."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'entity_disputes'").fetchone():
+        return {}
+    return dict(conn.execute("SELECT entity_id, text FROM entity_disputes").fetchall())
+
+
 def render_events(conn):
     out = []
     why = significance(conn)
+    debated = disputes(conn)
     dateflow_only = {r[0] for r in conn.execute("SELECT entity_id FROM dateflow_only_events")}
     for e in conn.execute(f"SELECT * FROM events WHERE {PUBLISHED} "
                           f"ORDER BY year, {NULLS_LAST}, entity_id"):
@@ -60,6 +68,8 @@ def render_events(conn):
             rec["approximate"] = True
             if e["date_display"]:
                 rec["dateDisplay"] = e["date_display"]  # the true range, shown with the "c." year
+        if e["entity_id"] in debated:
+            rec["disputed"] = debated[e["entity_id"]]
         out.append(rec)
     return dumps(out)
 
@@ -67,6 +77,7 @@ def render_events(conn):
 def render_durations(conn):
     out = []
     why = significance(conn)
+    debated = disputes(conn)
     has_currents = conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'historical_currents'").fetchone()
     currents = {r[0] for r in conn.execute("SELECT entity_id FROM historical_currents")} if has_currents else set()
     has_phases = conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'entity_phases'").fetchone()
@@ -91,6 +102,8 @@ def render_durations(conn):
             rec["approximate"] = True
             if s["date_display"]:
                 rec["dateDisplay"] = s["date_display"]  # historians' dates or the dispute, on the span card
+        if s["entity_id"] in debated:
+            rec["disputed"] = debated[s["entity_id"]]
         if has_phases and (life := phases.exported(conn, s["entity_id"])):  # reviewed life-cycle phases (Phase 12)
             rec["phases"] = life
         if s["entity_id"] in people:  # a person's life (Phase 13)

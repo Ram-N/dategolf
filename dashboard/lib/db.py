@@ -126,6 +126,6 @@ def source_links(entity_id: str) -> str:
     """The entity's sources as markdown links ('' if none); proposed ones are marked ⏳."""
     if not has_sources():
         return ""
-    rows = q("SELECT title, url, status FROM v_source_review WHERE entity_id = ? AND url IS NOT NULL", entity_id)
-    return " · ".join(f"📖 [{r.title}]({r.url}){' ⏳' if r.status == 'proposed' else ''}"
+    rows = q("SELECT title, url, status FROM v_source_review WHERE entity_id = ?", entity_id)
+    return " · ".join(f"📖 {f'[{r.title}]({r.url})' if r.url else r.title}{' ⏳' if r.status == 'proposed' else ''}"
                       for r in rows.itertuples())

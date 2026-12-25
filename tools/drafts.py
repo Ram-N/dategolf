@@ -4,16 +4,19 @@ Draft file shape (JSON):
   {"origin": "ai_drafted_from_csv",
    "events": [{id, name, year, categories, region, aliases, description, difficulty,
                importance, csv_event_id?, note?, source?, countries?, fills_missing?,
-               approximate? (or is_approximate), date_display?, date_precision?, significance?}, ...],
+               approximate? (or is_approximate), date_display?, date_precision?, significance?,
+               disputed?}, ...],
    "spans": [{id, kind, name, start_year, end_year, description, region, importance,
               categories, countries?, approximate?, date_display?, note?, source?, significance?,
-              person?: true, role?}, ...],   (person: a life, birth to death; Date Flow's People row)
+              disputed?, person?: true, role?}, ...],   (person: a life, birth to death; Date Flow's People row)
    "significance": [{id, text, note?}, ...],
    "csv_triage": [{csv_event_id, outcome, related_entity_id?, note?}, ...]}
-`source` is a Wikipedia URL. It loads as a proposed source and is approved with its draft.
+`source` is a Wikipedia URL, {"kind": "book" | "web", "title", "url"?}, or a list of these (sources.parse). They load
+as proposed and are approved with their draft.
 `countries` lists ISO codes, primary first, with "/actor" for an actor (e.g. ["IN", "AF/actor"]);
 they load as proposed tags (approve-countries).
 `fills_missing` (an id from missing_entities) marks that item drafted, pointing at this draft.
+`disputed` says what historians disagree about; students see it, marked "Disputed". Published with its draft.
 `significance` ("Why it matters") loads as proposed and is approved with its draft. The top-level
 "significance" list adds texts to existing items (or this batch's); those are reviewed on their own.
 """
@@ -35,6 +38,21 @@ def country_rows(entity_id, codes):
         c, _, role = code.strip().partition("/")
         rows.append((entity_id, i, c.strip().upper(), "actor" if role.strip() == "actor" else "location"))
     return rows
+
+
+def add_dispute(conn, item):
+    if item.get("disputed"):
+        conn.execute("INSERT INTO entity_disputes (entity_id, text) VALUES (?, ?)", (item["id"], item["disputed"].strip()))
+
+
+def attach_sources(conn, item):
+    if item.get("source"):
+        try:
+            parsed = sources.parse(item["source"])
+        except ValueError as exc:
+            raise sqlite3.IntegrityError(f"{item['id']}: {exc}")
+        for src in parsed:
+            sources.attach(conn, item["id"], src["title"], src["url"], "proposed", "ai_drafted", kind=src["kind"])
 
 
 def load(path):
@@ -63,13 +81,10 @@ def load(path):
                 (e["id"], origin, e.get("csv_event_id"), e.get("note")))
             if e.get("fills_missing"):
                 missing.mark_drafted(conn, e["fills_missing"], e["id"])
-            if e.get("source"):
-                if not e["source"].startswith("https://"):
-                    raise sqlite3.IntegrityError(f"{e['id']}: source must be an https URL")
-                sources.attach(conn, e["id"], sources.title_from_url(e["source"]), e["source"],
-                               "proposed", "ai_drafted")
+            attach_sources(conn, e)
             if e.get("significance"):
                 significance.add(conn, e["id"], e["significance"], origin)
+            add_dispute(conn, e)
 
         for t in batch.get("spans", []):
             ins("INSERT INTO entities (id, primary_type, editorial_status) VALUES (?, ?, 'proposed')",
@@ -87,11 +102,10 @@ def load(path):
             ins("INSERT INTO entity_provenance VALUES (?, ?, NULL, ?)", (t["id"], origin, t.get("note")))
             if t.get("fills_missing"):
                 missing.mark_drafted(conn, t["fills_missing"], t["id"])
-            if t.get("source"):
-                sources.attach(conn, t["id"], sources.title_from_url(t["source"]), t["source"],
-                               "proposed", "ai_drafted")
+            attach_sources(conn, t)
             if t.get("significance"):
                 significance.add(conn, t["id"], t["significance"], origin)
+            add_dispute(conn, t)
         significance.load_rows(conn, batch.get("significance", []), origin)
 
         # A re-draft of an already-drafted CSV row keeps its existing triage row.

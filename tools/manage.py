@@ -239,6 +239,11 @@ def main():
     p.add_argument("--display", help='The true range, e.g. "c. 2600–2560 BCE" ("" clears it)')
     p.set_defaults(fn=lambda a: edit.set_event_date(a.id, a.year, a.approximate, a.display))
 
+    p = sub.add_parser("set-disputed", help="Say what historians disagree about on an event or span")
+    p.add_argument("id")
+    p.add_argument("text", help='One or two sentences students read ("" clears it)')
+    p.set_defaults(fn=lambda a: edit.set_disputed(a.id, a.text))
+
     p = sub.add_parser("remove-event", help="Delete a reviewed event with its links and tags (logged, with a reason)")
     p.add_argument("id")
     p.add_argument("--reason", required=True)

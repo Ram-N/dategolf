@@ -412,6 +412,14 @@ CREATE TABLE IF NOT EXISTS entity_significance (
   updated_at TEXT
 );
 
+-- What historians disagree about, in one or two sentences students read: who built it, when, whether it happened.
+-- Separate from date_display, which is only a date's range. Published with its event or span.
+CREATE TABLE IF NOT EXISTS entity_disputes (
+  entity_id  TEXT PRIMARY KEY REFERENCES entities(id) ON DELETE CASCADE,
+  text       TEXT NOT NULL CHECK (trim(text) <> ''),
+  created_at TEXT DEFAULT (datetime('now'))
+);
+
 -- Life-cycle phases of an empire or period (Date Flow Phase 12; tools/phases.py). Contiguous, covering the
 -- span; a neutral kind drives the colour and the title says what happened (never "golden age" / "decline").
 CREATE TABLE IF NOT EXISTS entity_phases (

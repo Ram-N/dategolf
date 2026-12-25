@@ -37,6 +37,8 @@
         </p>
       </div>
 
+      <DisputedNote v-if="duration.disputed" :text="duration.disputed" class="mt-3" />
+
       <!-- People (Phase 13): who else was alive, and for how long their lives overlapped -->
       <section v-if="duration.person && together.length" class="mt-4" aria-label="Alive at the same time">
         <h3 class="text-[11px] font-semibold uppercase tracking-widest secondary mb-2">Alive at the same time</h3>
@@ -109,6 +111,7 @@
 </template>
 
 <script setup lang="ts">
+import DisputedNote from '../DisputedNote.vue'
 import { computed, onMounted, onUnmounted } from 'vue'
 import type { Event } from '@/types'
 import type { Span } from '@/types/dateflow'

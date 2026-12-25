@@ -52,6 +52,7 @@
         <p v-if="current.approximate" class="approx">
           ≈ Approximate date<template v-if="current.dateDisplay"> · historians' dates: {{ current.dateDisplay }}</template>
         </p>
+        <DisputedNote v-if="current.disputed" :text="current.disputed" class="mt-2" />
         <p class="now-text">{{ current.description }}</p>
         <p v-if="current.significance" class="now-why"><strong>Why it matters:</strong> {{ current.significance }}</p>
         <button class="more" @click="emit('open', step!)">Open the full card</button>
@@ -84,6 +85,7 @@
 </template>
 
 <script setup lang="ts">
+import DisputedNote from '../DisputedNote.vue'
 import { computed, nextTick, onUnmounted, ref, watch } from 'vue'
 import { TOUR_SPEEDS, type TourSpeed, type TourStop } from '@/engine/dateflow/tour'
 import { formatEventYear, formatYear } from '@/utils/formatYear'

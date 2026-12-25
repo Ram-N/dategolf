@@ -83,10 +83,42 @@ def wikipedia_resolve(titles):
 resolve = wikipedia_resolve  # tests swap in an offline fake
 
 
+def parse(source):
+    """A draft's `source` as a list of {kind, title, url}: a Wikipedia URL, {"kind": "book"|"web", "title", "url"?},
+    or a list of either. A web page needs a url; a book may do without. Raises ValueError with what's wrong."""
+    out = []
+    for s in source if isinstance(source, list) else [source]:
+        if isinstance(s, str) and s.startswith(WIKI) and len(s) > len(WIKI):
+            out.append({"kind": "wikipedia", "title": title_from_url(s), "url": s})
+            continue
+        if not isinstance(s, dict):
+            raise ValueError(f'source must be an English Wikipedia article URL ({WIKI}...), or '
+                             '{"kind": "book" or "web", "title", "url"}')
+        kind, title, url = s.get("kind"), s.get("title"), s.get("url")
+        if kind not in ("book", "web"):
+            raise ValueError("a source given as an object must have kind book or web")
+        if not (isinstance(title, str) and title.strip()):
+            raise ValueError("a book or web source needs a title (author, title, page or chapter)")
+        if url is None and kind == "web":
+            raise ValueError("a web source needs a url")
+        if url is not None and not (isinstance(url, str) and url.startswith("https://")):
+            raise ValueError("a source url must start with https://")
+        out.append({"kind": kind, "title": title.strip(), "url": url})
+    if not out:
+        raise ValueError("needs at least one source")
+    return out
+
+
 def attach(conn, entity_id, title, url, status, origin, confidence=None, note=None, kind="wikipedia"):
     """Link a source to an entity, creating the source row if it's new. Returns True if newly linked."""
     conn.execute("INSERT OR IGNORE INTO sources (kind, title, url) VALUES (?, ?, ?)", (kind, title, url))
-    source_id = conn.execute("SELECT id FROM sources WHERE url = ?", (url,)).fetchone()[0]
+    if url is None:  # a book without a link: NULL urls never clash, so reuse one with the same title
+        source_id = conn.execute("SELECT min(id) FROM sources WHERE url IS NULL AND kind = ? AND title = ?",
+                                 (kind, title)).fetchone()[0]
+        conn.execute("DELETE FROM sources WHERE url IS NULL AND kind = ? AND title = ? AND id <> ?",
+                     (kind, title, source_id))
+    else:
+        source_id = conn.execute("SELECT id FROM sources WHERE url = ?", (url,)).fetchone()[0]
     cur = conn.execute("INSERT OR IGNORE INTO entity_sources (entity_id, source_id, status, origin, confidence, note) "
                        "VALUES (?, ?, ?, ?, ?, ?)", (entity_id, source_id, status, origin, confidence, note))
     return bool(cur.rowcount)

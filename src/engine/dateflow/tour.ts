@@ -13,6 +13,7 @@ export interface TourStop {
   endYear?: number // spans only
   approximate?: boolean
   dateDisplay?: string // an approximate event's true range, or a span's historians' dates
+  disputed?: string // what historians disagree about
   description: string
   significance?: string
   region: string
@@ -47,6 +48,7 @@ function matches(queryWords: string[], texts: string[]): boolean {
 export function eventStop(e: Event, via?: string): TourStop {
   return {
     id: e.id, kind: 'event', name: e.name, year: e.year, approximate: e.approximate, dateDisplay: e.dateDisplay,
+    disputed: e.disputed,
     description: e.description, significance: e.significance, region: e.region, importance: e.importance,
     ...(via ? { via } : {}),
   }
@@ -55,7 +57,7 @@ export function eventStop(e: Event, via?: string): TourStop {
 export function spanStop(d: Span, via?: string): TourStop {
   return {
     id: d.id, kind: 'span', name: d.name, year: d.startYear, endYear: d.endYear, approximate: d.approximate,
-    dateDisplay: d.dateDisplay, description: d.description, significance: d.significance, region: d.region, importance: d.importance,
+    dateDisplay: d.dateDisplay, disputed: d.disputed, description: d.description, significance: d.significance, region: d.region, importance: d.importance,
     ...(via ? { via } : {}),
   }
 }

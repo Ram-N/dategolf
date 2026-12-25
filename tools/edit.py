@@ -215,6 +215,29 @@ def set_event_date(entity_id, year=None, approximate=None, display=None, via="cl
     return 0
 
 
+def set_disputed(entity_id, text, via="cli"):
+    """Say what historians disagree about on an event or span ("" clears it)."""
+    text = (text or "").strip()
+    conn = connect()
+    ensure_schema(conn)
+    if not conn.execute("SELECT 1 FROM events WHERE entity_id = ? UNION SELECT 1 FROM time_spans "
+                        "WHERE entity_id = ? AND kind <> 'era'", (entity_id, entity_id)).fetchone():
+        print(f"  ✗ no event or span with id {entity_id}")
+        conn.close()
+        return 1
+    if text:
+        conn.execute("INSERT INTO entity_disputes (entity_id, text) VALUES (?, ?) "
+                     "ON CONFLICT (entity_id) DO UPDATE SET text = excluded.text", (entity_id, text))
+    else:
+        conn.execute("DELETE FROM entity_disputes WHERE entity_id = ?", (entity_id,))
+    detail = f"disputed: {text}" if text else "not disputed"
+    log(conn, "set-disputed", entity_id, detail, via=via)
+    conn.commit()
+    conn.close()
+    print(f"  ✓ {entity_id}: {detail}")
+    return 0
+
+
 def set_current(ids, remove=False, via="cli"):
     """Mark spans as Historical Currents (DateFlow's background bands), or unmark them."""
     conn = connect()

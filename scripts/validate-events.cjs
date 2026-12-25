@@ -108,6 +108,8 @@ pass('Non-empty name/id check passed')
 
 // 7b. Optional "Why it matters": a non-empty string when present
 events.forEach(e => {
+  if (e.disputed !== undefined && (typeof e.disputed !== 'string' || !e.disputed.trim()))
+    fail(`Empty or non-text disputed on: ${e.id}`)
   if (e.significance !== undefined && (typeof e.significance !== 'string' || !e.significance.trim()))
     fail(`Empty or non-text significance on: ${e.id}`)
 })
