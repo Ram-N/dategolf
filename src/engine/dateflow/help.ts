@@ -168,7 +168,7 @@ export const HELP = {
   },
   minimap: {
     title: 'The history overview',
-    text: 'All of history at a glance. Each little bar shows how many events DateFlow has in that stretch of time; the box is what is on screen, and the shaded wedge shows it opening out into the timeline below.',
+    text: 'All of history at a glance. Each little bar shows how many events DateFlow has in that stretch of time; the box is what is on screen, and the shaded wedge shows it opening out into the timeline below. In a journey, the dotted box is the whole journey, with a tick where each stop starts.',
     tip: 'Click anywhere on it to jump there, or drag the box.',
     see: ['zoom', 'view-range'],
   },

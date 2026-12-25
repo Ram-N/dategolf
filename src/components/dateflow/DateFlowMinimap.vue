@@ -46,16 +46,15 @@
         {{ t.label }}
       </text>
 
-      <!-- Dim everything outside the current view, then outline the view -->
-      <rect x="0" y="0" :width="box.x" :height="BAR_BASE" class="dim" pointer-events="none" />
-      <rect
-        :x="box.x + box.w"
-        y="0"
-        :width="Math.max(0, width - box.x - box.w)"
-        :height="BAR_BASE"
-        class="dim"
-        pointer-events="none"
-      />
+      <!-- Dim everything outside the current view (and the open journey), then outline the view -->
+      <rect v-for="d in dims" :key="d.key" :x="d.x" y="0" :width="d.w" :height="BAR_BASE" class="dim" pointer-events="none" />
+      <!-- The open journey's whole extent, dotted, with a tick where each stop starts: it stays put while the
+           view's box moves from stop to stop inside it -->
+      <g v-if="extent" class="journey" pointer-events="none">
+        <rect :x="extent.x" y="1" :width="extent.w" :height="BAR_BASE - 1" rx="2" class="journey-box" />
+        <line v-for="t in extent.ticks" :key="t.i" :x1="t.x" :x2="t.x" y1="2" :y2="t.current ? 13 : 8"
+              class="journey-tick" :class="{ current: t.current }" />
+      </g>
       <rect :x="box.x" y="1" :width="box.w" :height="BAR_BASE - 1" rx="2" class="viewport" pointer-events="none" />
       </g>
     </svg>
@@ -68,7 +67,12 @@ import { FULL_VIEW, formatTick, xToYear, yearToX, type View } from '@/engine/dat
 import { densityBins } from '@/engine/dateflow/density'
 import { formatYear } from '@/utils/formatYear'
 
-const props = defineProps<{ years: number[]; view: View }>()
+const props = defineProps<{
+  years: number[]
+  view: View
+  journey?: { start: number; end: number; stops: { start: number }[] } | null // the open journey
+  step?: number | null // its current stop
+}>()
 const emit = defineEmits<{ centerAt: [year: number, animate: boolean] }>()
 
 const TOP = 13 // the strip above the overview for the box's years
@@ -128,12 +132,39 @@ const box = computed(() => {
   return { x: Math.min(Math.max(0, (x1 + x2) / 2 - w / 2), width.value - w), w }
 })
 
+/** The open journey's extent, and where each of its stops starts (the current one last, drawn on top). */
+const extent = computed(() => {
+  const j = props.journey
+  if (!j) return null
+  const x1 = toX(j.start)
+  const x2 = toX(j.end)
+  const w = Math.max(MIN_BOX_PX, x2 - x1)
+  const x = Math.min(Math.max(0, (x1 + x2) / 2 - w / 2), width.value - w)
+  const ticks = j.stops
+    .map((s, i) => ({ i, x: Math.min(Math.max(toX(s.start), x + 1), x + w - 1), current: i === props.step }))
+    .sort((a, b) => Number(a.current) - Number(b.current))
+  return { x, w, ticks }
+})
+
+/** What's dimmed: all of history but the view's box and the open journey. */
+const dims = computed(() => {
+  const clear = [box.value, ...(extent.value ? [extent.value] : [])].sort((a, b) => a.x - b.x)
+  const out: { key: string; x: number; w: number }[] = []
+  let from = 0
+  for (const c of clear) {
+    if (c.x > from) out.push({ key: `${out.length}`, x: from, w: c.x - from })
+    from = Math.max(from, c.x + c.w)
+  }
+  if (from < width.value) out.push({ key: 'end', x: from, w: width.value - from })
+  return out
+})
+
 const funnel = computed(() => {
   const { x, w } = box.value
   return `${x},${BAR_BASE} ${x + w},${BAR_BASE} ${width.value},${HEIGHT} 0,${HEIGHT}`
 })
 
-const YEAR_CHAR_W = 6 // rough width of a character of the box years
+const YEAR_CHAR_W = 7 // rough width of a character of the box years, on the generous side: they must not be cut off
 const boxLabels = computed(() => {
   const a = formatYear(Math.round(props.view.start))
   const b = formatYear(Math.round(props.view.end))
@@ -221,6 +252,22 @@ function onPointerUp(e: PointerEvent) {
 .dim {
   fill: var(--df-bg);
   opacity: 0.55;
+}
+.journey-box {
+  fill: var(--df-spot);
+  fill-opacity: 0.08;
+  stroke: var(--df-spot);
+  stroke-width: 1.25;
+  stroke-dasharray: 2 3;
+}
+.journey-tick {
+  stroke: var(--df-spot);
+  stroke-width: 1;
+  opacity: 0.7;
+}
+.journey-tick.current {
+  stroke-width: 3;
+  opacity: 1;
 }
 .viewport {
   fill: none;

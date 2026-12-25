@@ -32,7 +32,8 @@
       @reset="store.reset()"
       @show-era="store.showEra"
     />
-    <DateFlowMinimap v-if="!store.isLoading" data-help="minimap" :years="eventYears" :view="store.view" @center-at="store.centerAt" />
+    <DateFlowMinimap v-if="!store.isLoading" data-help="minimap" :years="eventYears" :view="store.view"
+      :journey="store.currentJourney" :step="store.journeyStep" @center-at="store.centerAt" />
     <DateFlowViewBar
       :mode="store.mode"
       :track-axis="store.trackAxis"
