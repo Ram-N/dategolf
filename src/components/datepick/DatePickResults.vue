@@ -116,7 +116,7 @@ const openedChoice = computed(() => {
   return q && sel !== null && sel !== undefined ? formatEventYear(q.choices[sel] ?? 0, q.eventApproximate) : undefined
 })
 
-const shareStatus = ref<'idle' | 'shared' | 'copied' | 'error'>('idle')
+const shareStatus = ref<'idle' | 'shared' | 'cancelled' | 'copied' | 'error'>('idle')
 const copyLabel = ref('Copy Results')
 
 const score = computed(() => props.gameState.answers.filter((a) => a.isCorrect).length)

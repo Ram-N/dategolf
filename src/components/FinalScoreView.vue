@@ -123,6 +123,7 @@ const scoreLabel = computed(() => {
 
 async function onShare() {
   const outcome = await shareResult(props.gameState)
+  if (outcome === 'cancelled') return
   if (outcome === 'copied') {
     shareLabel.value = 'Copied!'
     setTimeout(() => (shareLabel.value = 'Share Result'), 2000)

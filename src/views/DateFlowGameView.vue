@@ -132,7 +132,8 @@ import {
   type Question,
   type RevealItem,
 } from '@/engine/dateflow/games/rounds'
-import { buildGameShareText, saveDailyScore, shareGameResult } from '@/services/dateflowGames'
+import { gameShareOptions, saveDailyScore } from '@/services/dateflowGames'
+import { shareResult } from '@/services/genwiseShare'
 import RevealTimeline from '@/components/dateflow/games/RevealTimeline.vue'
 import { formatEventYear } from '@/utils/formatYear'
 
@@ -248,13 +249,7 @@ function explore(items: RevealItem[]) {
 
 async function share() {
   if (!game.value) return
-  const text = buildGameShareText(
-    game.value.title,
-    practice.value ? 'Practice' : today,
-    results.value,
-    `${window.location.origin}/dateflow/play`,
-  )
-  const result = await shareGameResult(text)
+  const result = await shareResult(gameShareOptions(game.value.title, practice.value ? null : today, results.value))
   shareStatus.value = result === 'copied' ? 'Copied to clipboard!' : result === 'error' ? "Couldn't share — try again." : ''
 }
 

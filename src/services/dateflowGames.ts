@@ -1,4 +1,4 @@
-import { copyText } from '@/services/sharing'
+import type { ShareOptions } from '@/services/genwiseShare'
 import type { GameId } from '@/engine/dateflow/games/rounds'
 
 // DateFlow games: today's daily scores (no streaks yet) and share text.
@@ -23,23 +23,14 @@ export function saveDailyScore(game: GameId, date: string, score: number) {
   }
 }
 
-export function buildGameShareText(title: string, label: string, results: boolean[], url: string): string {
+/** One DateFlow round in the standard GenWise share format. */
+export function gameShareOptions(title: string, date: string | null, results: boolean[]): ShareOptions {
   const score = results.filter(Boolean).length
-  return [
-    `🌊 DateFlow · ${title} · ${label}`,
-    `${results.map((r) => (r ? '✅' : '❌')).join('')}  ${score}/${results.length}`,
-    url,
-  ].join('\n')
-}
-
-export async function shareGameResult(text: string): Promise<'shared' | 'copied' | 'error'> {
-  if (navigator.share) {
-    try {
-      await navigator.share({ text })
-      return 'shared'
-    } catch {
-      // cancelled or unsupported — fall through to clipboard
-    }
+  return {
+    game: 'dateflow',
+    date: date ?? undefined,
+    score: `${title}${date ? '' : ' (practice)'}: ${score}/${results.length}`,
+    perfect: score === results.length,
+    grid: results.map((r) => (r ? '🟩' : '🟥')).join(''),
   }
-  return (await copyText(text)) ? 'copied' : 'error'
 }

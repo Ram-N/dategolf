@@ -1,40 +1,18 @@
 import type { DatePickGameState } from '@/types/datepick'
-import { copyText } from '@/services/sharing'
+import { copyResult as copy, shareResult as share, shareText, type ShareOptions } from '@/services/genwiseShare'
 
-export const PLAY_URL = 'https://datepick.genwise.in/datepick'
-
-export function buildShareText(state: DatePickGameState): string {
+export function shareOptions(state: DatePickGameState): ShareOptions {
   const score = state.answers.filter((a) => a.isCorrect).length
   const total = state.questions.length
-  const icons = state.answers.map((a) => (a.isCorrect ? '✅' : '❌')).join(' ')
-
-  return [
-    `📅 DatePick ${state.challengeDate}`,
-    `My score: ${score} / ${total}`,
-    icons,
-    '',
-    `Can you beat me? Play today's challenge:`,
-    PLAY_URL,
-  ].join('\n')
-}
-
-export async function copyResult(state: DatePickGameState): Promise<boolean> {
-  return copyText(buildShareText(state))
-}
-
-export async function shareResult(
-  state: DatePickGameState,
-): Promise<'shared' | 'copied' | 'error'> {
-  const text = buildShareText(state)
-
-  if (navigator.share) {
-    try {
-      await navigator.share({ text })
-      return 'shared'
-    } catch {
-      // User cancelled or error — fall through to clipboard
-    }
+  return {
+    game: 'datepick',
+    date: state.challengeDate,
+    score: `${score}/${total}`,
+    perfect: score === total,
+    grid: state.answers.map((a) => (a.isCorrect ? '🟩' : '🟥')).join(''),
   }
-
-  return (await copyText(text)) ? 'copied' : 'error'
 }
+
+export const buildShareText = (state: DatePickGameState) => shareText(shareOptions(state))
+export const copyResult = (state: DatePickGameState) => copy(shareOptions(state))
+export const shareResult = (state: DatePickGameState) => share(shareOptions(state))
