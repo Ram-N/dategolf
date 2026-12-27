@@ -8,6 +8,8 @@ export interface ShareOptions {
   date?: string
   grid?: string
   perfect?: boolean
+  /** Current daily streak; share.js shows it from 2 days up */
+  streak?: number
   lines?: string[]
   url?: string
 }
@@ -22,6 +24,21 @@ declare global {
       copy(o: ShareOptions): Promise<boolean>
     }
   }
+}
+
+// Signed-in players' streaks come from their account, fetched when the results screen opens:
+// awaiting a fetch inside the Share tap would cost the tap's user activation on iPhones.
+const accountStreaks: Partial<Record<ShareOptions['game'], number>> = {}
+
+export function prefetchStreak(game: ShareOptions['game']) {
+  window.genwiseAuth?.streak?.(game)
+    .then((n) => { if (n != null) accountStreaks[game] = n })
+    .catch(() => {})
+}
+
+/** Adds the account streak if known, else this device's. */
+export function withStreak(o: ShareOptions, localStreak?: number): ShareOptions {
+  return { ...o, streak: accountStreaks[o.game] ?? localStreak }
 }
 
 export function shareText(o: ShareOptions): string {

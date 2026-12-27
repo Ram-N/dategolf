@@ -91,6 +91,9 @@ export interface ResultLearning {
   note: string | null
   clues: string[]
 }
+
+// The account streak, ready before the Share tap
+prefetchStreak('datepick')
 </script>
 
 <script setup lang="ts">
@@ -98,6 +101,7 @@ import { formatEventYear } from '@/utils/formatYear'
 import { computed, ref } from 'vue'
 import type { DatePickGameState, DatePickStats } from '@/types/datepick'
 import { copyResult, shareResult } from '@/services/datepickSharing'
+import { prefetchStreak } from '@/services/genwiseShare'
 import EventInfoCard from '@/components/EventInfoCard.vue'
 import GuessFeedback from './GuessFeedback.vue'
 
@@ -133,13 +137,13 @@ const scoreLabel = computed(() => {
 
 
 async function share() {
-  const result = await shareResult(props.gameState)
+  const result = await shareResult(props.gameState, props.stats?.streak)
   shareStatus.value = result
   setTimeout(() => (shareStatus.value = 'idle'), 2500)
 }
 
 async function copy() {
-  copyLabel.value = (await copyResult(props.gameState)) ? 'Copied!' : 'Could not copy'
+  copyLabel.value = (await copyResult(props.gameState, props.stats?.streak)) ? 'Copied!' : 'Could not copy'
   setTimeout(() => (copyLabel.value = 'Copy Results'), 2500)
 }
 </script>

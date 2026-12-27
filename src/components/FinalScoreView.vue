@@ -84,6 +84,7 @@ import { ref, computed } from 'vue'
 import type { HoleResult, PlayerStats, ScoreStatus } from '@/types'
 import type { GameState } from '@/types'
 import { copyResult, shareResult } from '@/services/sharing'
+import { prefetchStreak } from '@/services/genwiseShare'
 import { penaltyTextClass } from '@/utils/penaltyTier'
 import { isGolden } from '@/engine/gameEngine'
 import { formatEventYear } from '@/utils/formatYear'
@@ -122,7 +123,7 @@ const scoreLabel = computed(() => {
 })
 
 async function onShare() {
-  const outcome = await shareResult(props.gameState)
+  const outcome = await shareResult(props.gameState, props.stats?.streak)
   if (outcome === 'cancelled') return
   if (outcome === 'copied') {
     shareLabel.value = 'Copied!'
@@ -137,7 +138,10 @@ async function onShare() {
 }
 
 async function onCopy() {
-  copyLabel.value = (await copyResult(props.gameState)) ? 'Copied!' : 'Could not copy'
+  copyLabel.value = (await copyResult(props.gameState, props.stats?.streak)) ? 'Copied!' : 'Could not copy'
   setTimeout(() => (copyLabel.value = 'Copy Results'), 2000)
 }
+
+// The account streak, ready before the Share tap
+prefetchStreak('dategolf')
 </script>

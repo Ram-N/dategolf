@@ -1,7 +1,7 @@
 import type { GameState } from '@/types'
 import { penaltyTier, TIER_EMOJI } from '@/utils/penaltyTier'
 import { isGolden } from '@/engine/gameEngine'
-import { copyResult as copy, shareResult as share, shareText, type ShareOptions } from '@/services/genwiseShare'
+import { copyResult as copy, shareResult as share, shareText, withStreak, type ShareOptions } from '@/services/genwiseShare'
 
 // copyText moved to genwiseShare; re-exported for the DateFlow panels that copy links
 export { copyText } from '@/services/genwiseShare'
@@ -22,5 +22,5 @@ export function shareOptions(state: GameState): ShareOptions {
 }
 
 export const buildShareText = (state: GameState) => shareText(shareOptions(state))
-export const copyResult = (state: GameState) => copy(shareOptions(state))
-export const shareResult = (state: GameState) => share(shareOptions(state))
+export const copyResult = (state: GameState, streak?: number) => copy(withStreak(shareOptions(state), streak))
+export const shareResult = (state: GameState, streak?: number) => share(withStreak(shareOptions(state), streak))

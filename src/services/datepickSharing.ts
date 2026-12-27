@@ -1,5 +1,5 @@
 import type { DatePickGameState } from '@/types/datepick'
-import { copyResult as copy, shareResult as share, shareText, type ShareOptions } from '@/services/genwiseShare'
+import { copyResult as copy, shareResult as share, shareText, withStreak, type ShareOptions } from '@/services/genwiseShare'
 
 export function shareOptions(state: DatePickGameState): ShareOptions {
   const score = state.answers.filter((a) => a.isCorrect).length
@@ -14,5 +14,5 @@ export function shareOptions(state: DatePickGameState): ShareOptions {
 }
 
 export const buildShareText = (state: DatePickGameState) => shareText(shareOptions(state))
-export const copyResult = (state: DatePickGameState) => copy(shareOptions(state))
-export const shareResult = (state: DatePickGameState) => share(shareOptions(state))
+export const copyResult = (state: DatePickGameState, streak?: number) => copy(withStreak(shareOptions(state), streak))
+export const shareResult = (state: DatePickGameState, streak?: number) => share(withStreak(shareOptions(state), streak))
