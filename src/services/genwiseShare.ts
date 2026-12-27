@@ -1,6 +1,6 @@
-// The standard GenWise share message comes from games-api's share.js (window.genwiseShare),
-// so every game's message has the same shape and links back to games.genwise.in.
-// Without the script (tests, offline) a bare-bones text keeps sharing working.
+// The standard GenWise share message and its Share + Copy buttons (<genwise-share>) come from
+// games-api's share.js, so every game shares the same way and links back to games.genwise.in.
+import { reactive } from 'vue'
 
 export interface ShareOptions {
   game: 'dategolf' | 'datepick' | 'dateflow'
@@ -14,21 +14,15 @@ export interface ShareOptions {
   url?: string
 }
 
-export type ShareOutcome = 'shared' | 'cancelled' | 'copied' | 'error'
-
 declare global {
   interface Window {
-    genwiseShare?: {
-      text(o: ShareOptions): string
-      share(o: ShareOptions): Promise<ShareOutcome>
-      copy(o: ShareOptions): Promise<boolean>
-    }
+    genwiseShare?: { text(o: ShareOptions): string }
   }
 }
 
-// Signed-in players' streaks come from their account, fetched when the results screen opens:
-// awaiting a fetch inside the Share tap would cost the tap's user activation on iPhones.
-const accountStreaks: Partial<Record<ShareOptions['game'], number>> = {}
+// Signed-in players' streaks come from their account, fetched when the results screen opens
+// (reactive, so the buttons' options pick it up when it arrives).
+const accountStreaks = reactive<Partial<Record<ShareOptions['game'], number>>>({})
 
 export function prefetchStreak(game: ShareOptions['game']) {
   window.genwiseAuth?.streak?.(game)
@@ -41,17 +35,9 @@ export function withStreak(o: ShareOptions, localStreak?: number): ShareOptions 
   return { ...o, streak: accountStreaks[o.game] ?? localStreak }
 }
 
+/** share.js's text, or a bare-bones one without it (tests, offline). */
 export function shareText(o: ShareOptions): string {
   return window.genwiseShare?.text(o) ?? [o.score, o.grid, ...(o.lines ?? []), o.url].filter(Boolean).join('\n')
-}
-
-export async function shareResult(o: ShareOptions): Promise<ShareOutcome> {
-  if (window.genwiseShare) return window.genwiseShare.share(o)
-  return (await copyText(shareText(o))) ? 'copied' : 'error'
-}
-
-export async function copyResult(o: ShareOptions): Promise<boolean> {
-  return window.genwiseShare ? window.genwiseShare.copy(o) : copyText(shareText(o))
 }
 
 export async function copyText(text: string): Promise<boolean> {

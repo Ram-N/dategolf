@@ -104,14 +104,14 @@
         <div class="text-5xl font-black tabular-nums">{{ score }}<span class="text-2xl secondary"> / {{ ROUND_LENGTH }}</span></div>
         <div class="text-2xl mt-2 tracking-widest" aria-hidden="true">{{ results.map((r) => (r ? '✅' : '❌')).join('') }}</div>
         <p class="text-sm secondary mt-2">{{ verdict }}</p>
-        <div class="flex flex-wrap justify-center gap-2 mt-6">
-          <button class="btn primary" @click="share">Share result</button>
+        <!-- Standard GenWise Share + Copy (games-api share.js) -->
+        <genwise-share v-if="game" class="mt-6 mx-auto max-w-sm" :options.prop="shareOpts" />
+        <div class="flex flex-wrap justify-center gap-2 mt-3">
           <RouterLink :to="{ path: route.path, query: { mode: 'practice', r: Date.now() } }" class="btn">
             {{ practice ? 'Another practice round' : 'Practice round' }}
           </RouterLink>
           <RouterLink to="/dateflow/play" class="btn">All games</RouterLink>
         </div>
-        <p v-if="shareStatus" class="text-xs secondary mt-3">{{ shareStatus }}</p>
       </section>
     </div>
   </div>
@@ -133,7 +133,6 @@ import {
   type RevealItem,
 } from '@/engine/dateflow/games/rounds'
 import { gameShareOptions, saveDailyScore } from '@/services/dateflowGames'
-import { shareResult } from '@/services/genwiseShare'
 import RevealTimeline from '@/components/dateflow/games/RevealTimeline.vue'
 import { formatEventYear } from '@/utils/formatYear'
 
@@ -151,7 +150,6 @@ const results = ref<boolean[]>([])
 const phase = ref<'question' | 'reveal' | 'done'>('question')
 const picked = ref<number | null>(null)
 const order = ref<string[]>([])
-const shareStatus = ref('')
 
 const q = computed(() => questions.value[index.value])
 const score = computed(() => results.value.filter(Boolean).length)
@@ -192,7 +190,6 @@ async function start() {
   phase.value = 'question'
   picked.value = null
   order.value = []
-  shareStatus.value = ''
 }
 watch(() => route.fullPath, start, { immediate: true })
 
@@ -247,11 +244,9 @@ function explore(items: RevealItem[]) {
   router.push('/dateflow')
 }
 
-async function share() {
-  if (!game.value) return
-  const result = await shareResult(gameShareOptions(game.value.title, practice.value ? null : today, results.value))
-  shareStatus.value = result === 'copied' ? 'Copied to clipboard!' : result === 'error' ? "Couldn't share — try again." : ''
-}
+const shareOpts = computed(() =>
+  game.value ? gameShareOptions(game.value.title, practice.value ? null : today, results.value) : null,
+)
 
 // Keyboard: 1–4 answer, Enter moves on.
 function onKey(e: KeyboardEvent) {

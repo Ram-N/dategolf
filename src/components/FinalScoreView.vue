@@ -54,20 +54,8 @@
 
     <!-- Actions -->
     <div class="px-4 pb-8 space-y-3 w-full max-w-sm mx-auto">
-      <div class="flex gap-3">
-        <button
-          class="flex-1 py-4 rounded-xl bg-white text-gray-900 font-bold text-lg hover:bg-gray-100 transition-colors"
-          @click="onShare"
-        >
-          {{ shareLabel }}
-        </button>
-        <button
-          class="flex-1 py-4 rounded-xl border border-gray-600 text-white font-bold text-lg hover:bg-gray-800 transition-colors"
-          @click="onCopy"
-        >
-          {{ copyLabel }}
-        </button>
-      </div>
+      <!-- Standard GenWise Share + Copy (games-api share.js) -->
+      <genwise-share class="text-white" :options.prop="shareOpts" />
       <button
         class="w-full py-3 rounded-xl border border-gray-700 text-gray-400 text-sm hover:border-gray-500 hover:text-white transition-colors"
         @click="emit('back')"
@@ -80,11 +68,11 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed } from 'vue'
+import { computed } from 'vue'
 import type { HoleResult, PlayerStats, ScoreStatus } from '@/types'
 import type { GameState } from '@/types'
-import { copyResult, shareResult } from '@/services/sharing'
-import { prefetchStreak } from '@/services/genwiseShare'
+import { shareOptions } from '@/services/sharing'
+import { prefetchStreak, withStreak } from '@/services/genwiseShare'
 import { penaltyTextClass } from '@/utils/penaltyTier'
 import { isGolden } from '@/engine/gameEngine'
 import { formatEventYear } from '@/utils/formatYear'
@@ -99,8 +87,6 @@ const props = defineProps<{
 
 const emit = defineEmits<{ back: [] }>()
 
-const shareLabel = ref('Share Result')
-const copyLabel = ref('Copy Results')
 
 function formatYear(y: number) {
   return y < 0 ? `${Math.abs(y)} BCE` : String(y)
@@ -122,25 +108,7 @@ const scoreLabel = computed(() => {
   return 'History is hard. You\'ll do better tomorrow!'
 })
 
-async function onShare() {
-  const outcome = await shareResult(props.gameState, props.stats?.streak)
-  if (outcome === 'cancelled') return
-  if (outcome === 'copied') {
-    shareLabel.value = 'Copied!'
-    setTimeout(() => (shareLabel.value = 'Share Result'), 2000)
-  } else if (outcome === 'shared') {
-    shareLabel.value = 'Shared!'
-    setTimeout(() => (shareLabel.value = 'Share Result'), 2000)
-  } else {
-    shareLabel.value = 'Could not share'
-    setTimeout(() => (shareLabel.value = 'Share Result'), 2000)
-  }
-}
-
-async function onCopy() {
-  copyLabel.value = (await copyResult(props.gameState, props.stats?.streak)) ? 'Copied!' : 'Could not copy'
-  setTimeout(() => (copyLabel.value = 'Copy Results'), 2000)
-}
+const shareOpts = computed(() => withStreak(shareOptions(props.gameState), props.stats?.streak))
 
 // The account streak, ready before the Share tap
 prefetchStreak('dategolf')

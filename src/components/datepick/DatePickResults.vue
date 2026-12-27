@@ -64,21 +64,8 @@
       />
     </EventInfoCard>
 
-    <!-- Share / copy buttons -->
-    <div class="flex gap-3">
-      <button
-        class="flex-1 py-3 rounded-xl bg-white text-black font-bold text-sm hover:bg-zinc-200 active:scale-95 transition-all"
-        @click="share"
-      >
-        {{ shareStatus === 'copied' ? 'Copied!' : shareStatus === 'shared' ? 'Shared!' : 'Share Result' }}
-      </button>
-      <button
-        class="flex-1 py-3 rounded-xl border border-zinc-600 text-white font-bold text-sm hover:bg-zinc-800 active:scale-95 transition-all"
-        @click="copy"
-      >
-        {{ copyLabel }}
-      </button>
-    </div>
+    <!-- Standard GenWise Share + Copy (games-api share.js) -->
+    <genwise-share class="text-white" :options.prop="shareOpts" />
   </div>
 </template>
 
@@ -91,17 +78,14 @@ export interface ResultLearning {
   note: string | null
   clues: string[]
 }
-
-// The account streak, ready before the Share tap
-prefetchStreak('datepick')
 </script>
 
 <script setup lang="ts">
 import { formatEventYear } from '@/utils/formatYear'
 import { computed, ref } from 'vue'
 import type { DatePickGameState, DatePickStats } from '@/types/datepick'
-import { copyResult, shareResult } from '@/services/datepickSharing'
-import { prefetchStreak } from '@/services/genwiseShare'
+import { shareOptions } from '@/services/datepickSharing'
+import { prefetchStreak, withStreak } from '@/services/genwiseShare'
 import EventInfoCard from '@/components/EventInfoCard.vue'
 import GuessFeedback from './GuessFeedback.vue'
 
@@ -120,8 +104,6 @@ const openedChoice = computed(() => {
   return q && sel !== null && sel !== undefined ? formatEventYear(q.choices[sel] ?? 0, q.eventApproximate) : undefined
 })
 
-const shareStatus = ref<'idle' | 'shared' | 'cancelled' | 'copied' | 'error'>('idle')
-const copyLabel = ref('Copy Results')
 
 const score = computed(() => props.gameState.answers.filter((a) => a.isCorrect).length)
 const total = computed(() => props.gameState.questions.length)
@@ -136,16 +118,10 @@ const scoreLabel = computed(() => {
 })
 
 
-async function share() {
-  const result = await shareResult(props.gameState, props.stats?.streak)
-  shareStatus.value = result
-  setTimeout(() => (shareStatus.value = 'idle'), 2500)
-}
+const shareOpts = computed(() => withStreak(shareOptions(props.gameState), props.stats?.streak))
 
-async function copy() {
-  copyLabel.value = (await copyResult(props.gameState, props.stats?.streak)) ? 'Copied!' : 'Could not copy'
-  setTimeout(() => (copyLabel.value = 'Copy Results'), 2500)
-}
+// The account streak, ready before the Share tap
+prefetchStreak('datepick')
 </script>
 
 <style scoped>
