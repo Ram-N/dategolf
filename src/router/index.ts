@@ -60,6 +60,11 @@ const router = createRouter({
 
 router.afterEach((to) => {
   if (to.meta.title) document.title = to.meta.title as string
+  // Each game's own icon from the GenWise family; DateFlow has none yet, so the GenWise one
+  const section = to.path.split('/')[1]
+  const icon = section === 'dategolf' || section === 'datepick' ? section : 'genwise'
+  document.getElementById('favicon')?.setAttribute('href', `/icons/icon-${icon}.svg`)
+  document.getElementById('touch-icon')?.setAttribute('href', `/icons/apple-touch-icon-${icon}.png`)
 })
 
 export default router

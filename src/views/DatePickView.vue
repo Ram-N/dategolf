@@ -9,6 +9,8 @@
       <!-- Landing -->
       <div v-if="store.phase === 'landing'" class="flex-1 flex flex-col items-center justify-center px-6 gap-8">
         <div class="text-center">
+          <!-- Every GenWise splash starts with the brand -->
+          <img src="/brand/genwise-games-on-dark.svg" alt="GenWise Games" class="h-7 mx-auto mb-8">
           <div class="text-xs uppercase tracking-widest text-zinc-500 mb-2">Daily Challenge</div>
           <h1 class="text-4xl font-black text-white tracking-tight">DatePick</h1>
           <p class="mt-3 text-zinc-400 text-sm max-w-xs mx-auto leading-relaxed">

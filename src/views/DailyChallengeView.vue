@@ -10,6 +10,8 @@
     <template v-else-if="store.phase === 'landing'">
       <div class="flex-1 flex flex-col items-center justify-center px-6 text-center bg-gray-950">
 
+        <!-- Every GenWise splash starts with the brand -->
+        <img src="/brand/genwise-games-on-dark.svg" alt="GenWise Games" class="h-7 mb-8">
         <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">Daily Challenge</p>
         <h1 class="text-4xl font-black text-white mb-1">DateGolf</h1>
         <p class="text-sm text-gray-500 mb-10">Match events to target years. Lowest penalty wins.</p>

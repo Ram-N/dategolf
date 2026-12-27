@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <mask id="gap-datepick"><rect width="256" height="256" fill="#fff"/><rect x="10" y="44" width="202" height="202" rx="48" fill="#000"/></mask>
+  <rect x="52" y="18" width="186" height="186" rx="40" fill="#F5B400" transform="rotate(8 145 111)" mask="url(#gap-datepick)"/>
+  <rect x="18" y="52" width="186" height="186" rx="40" fill="#E53935"/>
+  <g transform="translate(111 145) scale(0.85) translate(-128 -128)">
+  <rect x="72" y="82" width="112" height="100" rx="14" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M72,114 L184,114 M100,70 L100,92 M156,70 L156,92" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="148" cy="148" r="12" fill="#FFFFFF"/>
+  </g>
+</svg>
